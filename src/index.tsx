@@ -34,10 +34,14 @@ import { EXPANSION_EN_PAGES } from './foreign-seo-expansion-en'
 import { EXPANSION_JA_PAGES } from './foreign-seo-expansion-ja'
 import { EXPANSION_ZH_PAGES } from './foreign-seo-expansion-zh'
 import { ENC_ENRICH_DATE } from './data/enc-enrich'
-import { applyGoogleHide } from './google-hide'
+import { applyGoogleHide, isGoogleCrawler, isGoogleHiddenPath } from './google-hide'
+import { installGoogleSitemap } from './google-sitemap'
 
 type Bindings = { DB: D1Database; R2: R2Bucket; OPENAI_API_KEY?: string; OPENAI_BASE_URL?: string; AUTO_BLOG_SECRET?: string }
 const app = new Hono<{ Bindings: Bindings }>()
+
+// ===== 구글용 사이트맵 정리 (2026-12-09) — 구글 크롤러에는 가린 주소를 뺀 사이트맵, /sitemap-cleanup.xml 은 서치 콘솔 제출용. 설명은 src/google-sitemap.ts =====
+installGoogleSitemap(app, { isCrawler: isGoogleCrawler, isHidden: isGoogleHiddenPath, hiddenSince: '2026-11-10' })
 
 // ===== 구글 전용 검색 제외 — 기준·범위·되돌리는 법은 src/google-hide.ts (2026-11-10) =====
 app.use('*', async (c, next) => {
