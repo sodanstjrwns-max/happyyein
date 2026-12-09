@@ -14,10 +14,10 @@ export const EXPANSION_JA_PAGES: ForeignPage[] = [
     slug: 'ja/wisdom-tooth-extraction-seoul',
     lang: 'ja', heroEmoji: '🦷',
     title: 'ソウルで親知らず抜歯｜当日対応・日本語案内｜ハッピーイェイン歯科 明洞',
-    metaDesc: 'ソウル旅行中に親知らずが痛む？ハッピーイェイン歯科は明洞・会賢駅徒歩2分。当日CT撮影・診断・抜歯対応。認定専門医が診療。日本より50-70%お得。',
+    metaDesc: 'ソウル旅行中に親知らずが痛む？ハッピーイェイン歯科は明洞・会賢駅徒歩6分。当日CT撮影・診断・抜歯対応。認定専門医が診療。',
     h1: 'ソウルで親知らず抜歯 — 当日対応可能',
     keywords: '親知らず 抜歯 ソウル, 親知らず 痛い 韓国旅行, 韓国 歯科 親知らず, 明洞 歯医者 抜歯, ソウル 歯科 外国人 親知らず',
-    introParagraph: `旅行中に<strong>親知らずが急に痛み出した</strong>方へ。ハッピーイェイン歯科は明洞の中心、会賢駅1番出口から徒歩2分。<strong>当日CT撮影・診断・抜歯</strong>に対応しています。慶熙大学校・延世大学校で研鑽を積んだ認定専門医が安全に施術します。韓国での親知らず抜歯は<strong>日本の約半額</strong>。`,
+    introParagraph: `旅行中に<strong>親知らずが急に痛み出した</strong>方へ。ハッピーイェイン歯科は明洞の中心、会賢駅から徒歩6分。<strong>当日CT撮影・診断・抜歯</strong>に対応しています。慶熙大学校・延世大学校で研鑽を積んだ認定専門医が安全に施術します。`,
     sections: [
       { heading: '🔍 こんな症状がある方', content: `<ul>
 <li><strong>奥歯の痛み・腫れ</strong> — 親知らずの炎症の可能性</li>
@@ -39,15 +39,14 @@ export const EXPANSION_JA_PAGES: ForeignPage[] = [
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">単純抜歯</td><td style="padding:8px 12px;">₩100,000〜200,000</td><td style="padding:8px 12px;">約11,000〜22,000円</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">埋伏歯の外科的抜歯</td><td style="padding:8px 12px;">₩200,000〜400,000</td><td style="padding:8px 12px;">約22,000〜44,000円</td></tr>
 <tr><td style="padding:8px 12px;">CT撮影 + 診察</td><td style="padding:8px 12px;">₩50,000〜80,000</td><td style="padding:8px 12px;">約5,500〜8,800円</td></tr>
-</table>
-<p style="font-size:0.85rem;color:#aaa;">※ 日本での親知らず抜歯（自費）: 約15,000〜50,000円。韓国は同等以下の費用で対応。</p>` },
+</table>` },
       { heading: '✈️ 抜歯後のフライトについて', content: `<ul>
 <li><strong>単純抜歯</strong> — 24〜48時間後のフライトは通常問題なし</li>
 <li><strong>外科的抜歯</strong> — 可能であれば48〜72時間お待ちください</li>
 <li><strong>帰国時の備品</strong> — 予備のガーゼ、痛み止め、英文の術後ケアシートをお渡しします</li>
 </ul>` },
       { heading: '📍 アクセス', content: `<p><strong>ソウル市中区南大門路9キル51 ヒョドクビル3F</strong></p>
-<p>🚇 会賢駅1番出口 徒歩2分 ｜ 明洞駅 徒歩5分</p>
+<p>🚇 会賢駅 徒歩6分 ｜ 明洞駅 徒歩8分</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
@@ -65,21 +64,21 @@ export const EXPANSION_JA_PAGES: ForeignPage[] = [
   {
     slug: 'ja/teeth-whitening-myeongdong',
     lang: 'ja', heroEmoji: '✨',
-    title: '明洞でホワイトニング｜1時間で完了・韓国価格でお得｜ハッピーイェイン歯科',
-    metaDesc: '明洞でプロのホワイトニング。1時間で4-8トーン白く。日本の半額以下の韓国価格。K-beauty体験の仕上げに最適！予約不要・当日OK。ハッピーイェイン歯科。',
+    title: '明洞でホワイトニング｜約1時間・₩150,000〜｜ハッピーイェイン歯科',
+    metaDesc: '明洞でプロのホワイトニング。所要時間は約1時間、₩150,000〜。効果には個人差があります。K-beauty体験の仕上げに。予約不要・当日OK。ハッピーイェイン歯科。',
     h1: '明洞でホワイトニング — K-beautyスマイル',
-    keywords: 'ホワイトニング 明洞, 韓国 ホワイトニング 安い, ソウル 歯 ホワイトニング, 明洞 歯科 ホワイトニング, K-beauty ホワイトニング 韓国',
-    introParagraph: `K-beautyの本場・明洞で<strong>スマイルもアップグレード</strong>しませんか？ハッピーイェイン歯科のプロフェッショナルホワイトニングは<strong>わずか1時間</strong>で4〜8トーン白く。日本の歯科ホワイトニング料金の<strong>約半額以下</strong>。ショッピングの合間に、白く輝く笑顔を手に入れましょう。`,
+    keywords: 'ホワイトニング 明洞, ソウル 歯 ホワイトニング, 明洞 歯科 ホワイトニング, K-beauty ホワイトニング 韓国',
+    introParagraph: `K-beautyの本場・明洞で<strong>スマイルもアップグレード</strong>しませんか？ハッピーイェイン歯科のプロフェッショナルホワイトニングは所要時間<strong>約1時間</strong>。効果には個人差があります。ショッピングの合間にお立ち寄りいただけます。`,
     sections: [
       { heading: '💎 ホワイトニングメニュー', content: `<div style="display:grid;gap:12px;">
 <div style="background:rgba(247,186,24,0.04);border:1px solid rgba(247,186,24,0.12);padding:16px;border-radius:12px;">
-<strong style="color:#F7BA18;">⚡ エクスプレス ホワイトニング</strong> — 30分、2〜4トーンアップ<br>
+<strong style="color:#F7BA18;">⚡ エクスプレス ホワイトニング</strong> — 30分<br>
 お時間のない方に最適。<br>
 <span style="color:#F7BA18;font-weight:700;">₩150,000（約16,500円）</span>
 </div>
 <div style="background:rgba(247,186,24,0.04);border:1px solid rgba(247,186,24,0.12);padding:16px;border-radius:12px;">
-<strong style="color:#F7BA18;">✨ プレミアム ホワイトニング</strong> — 60分、4〜8トーンアップ<br>
-LED照射による本格的ホワイトニング。最大効果。<br>
+<strong style="color:#F7BA18;">✨ プレミアム ホワイトニング</strong> — 60分<br>
+LED照射による本格的ホワイトニング。<br>
 <span style="color:#F7BA18;font-weight:700;">₩300,000（約33,000円）</span>
 </div>
 <div style="background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);padding:16px;border-radius:12px;">
@@ -88,7 +87,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <span style="color:#F7BA18;font-weight:700;">₩200,000（約22,000円）</span>
 </div>
 </div>
-<p style="font-size:0.85rem;color:#aaa;margin-top:12px;">※ 日本のオフィスホワイトニング相場: 30,000〜80,000円。韓国なら半額以下！</p>` },
+<p style="font-size:0.85rem;color:#aaa;margin-top:12px;">※ 効果には個人差があります。</p>` },
       { heading: '⏱️ 施術の流れ', content: `<ol>
 <li><strong>カウンセリング</strong> — 現在のシェード確認（10分）</li>
 <li><strong>クリーニング</strong> — 表面の汚れを除去（15分）</li>
@@ -102,7 +101,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <li>効果は適切なケアで6〜12ヶ月持続</li>
 </ul>` },
       { heading: '📍 明洞のど真ん中！', content: `<p><strong>ソウル市中区南大門路9キル51 ヒョドクビル3F</strong></p>
-<p>🚇 会賢駅1番出口 徒歩2分 ｜ K-beauty ショッピングの合間に！</p>
+<p>🚇 会賢駅 徒歩6分 ｜ K-beauty ショッピングの合間に！</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
@@ -121,10 +120,10 @@ LED照射による本格的ホワイトニング。最大効果。<br>
     slug: 'ja/dental-checkup-cleaning-seoul',
     lang: 'ja', heroEmoji: '🔍',
     title: 'ソウルで歯科検診・クリーニング｜デジタルX線込み ₩80,000〜｜明洞',
-    metaDesc: 'ソウル旅行中に歯科検診。パノラマX線・歯石除去込みで₩80,000〜。日本の半額以下。結果は英文レポートでお渡し。予約不要。ハッピーイェイン歯科 明洞。',
+    metaDesc: 'ソウル旅行中に歯科検診。パノラマX線・歯石除去込みで₩80,000〜。所要時間30〜45分。結果は英文レポートでお渡し。予約不要。ハッピーイェイン歯科 明洞。',
     h1: 'ソウルで歯科検診・プロのクリーニング',
-    keywords: '歯科検診 ソウル, 歯石除去 韓国, スケーリング 明洞, 歯科クリーニング 韓国 安い, 旅行中 歯科検診 ソウル',
-    introParagraph: `韓国の<strong>驚くほどお手頃な歯科医療</strong>を賢く活用しませんか？ハッピーイェイン歯科での総合検診 + クリーニングは日本の<strong>約半額以下</strong>。デジタルX線による精密診断と英文レポート付き。明洞観光の合間に30〜45分で完了します。`,
+    keywords: '歯科検診 ソウル, 歯石除去 韓国, スケーリング 明洞, 旅行中 歯科検診 ソウル',
+    introParagraph: `ハッピーイェイン歯科の総合検診 + クリーニングは、デジタルX線による精密診断と英文レポート付き。明洞観光の合間に30〜45分で完了します。`,
     sections: [
       { heading: '📋 検診内容', content: `<ul>
 <li><strong>総合口腔検査</strong> — 歯・歯茎・噛み合わせ・顎関節</li>
@@ -135,27 +134,26 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <li><strong>ポリッシング</strong> — 歯面を滑らかに仕上げ</li>
 <li><strong>英文レポート</strong> — 帰国後かかりつけ医に見せられます</li>
 </ul>` },
-      { heading: '💰 検診料金 — 日本より断然お得', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
+      { heading: '💰 検診料金', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">メニュー</th><th style="padding:10px 12px;text-align:left;">費用</th><th style="padding:10px 12px;text-align:left;">日本円目安</th></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">診察 + パノラマX線</td><td style="padding:8px 12px;">₩30,000〜50,000</td><td style="padding:8px 12px;">約3,300〜5,500円</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">スケーリング（歯石除去）</td><td style="padding:8px 12px;">₩50,000〜100,000</td><td style="padding:8px 12px;">約5,500〜11,000円</td></tr>
 <tr><td style="padding:8px 12px;"><strong>検診 + クリーニング パッケージ</strong></td><td style="padding:8px 12px;"><strong>₩80,000〜150,000</strong></td><td style="padding:8px 12px;"><strong>約8,800〜16,500円</strong></td></tr>
 </table>` },
       { heading: '💡 ソウルで検診をお勧めする理由', content: `<ul>
-<li>🦷 帰国前に虫歯を発見 → 日本で高額治療になる前に対処</li>
-<li>💰 同じ品質で日本の半額以下</li>
+<li>🦷 帰国前に虫歯を早期発見</li>
 <li>🏥 CT・デジタルX線など最新設備</li>
 <li>📄 英文レポート付きでかかりつけ医への共有も簡単</li>
 <li>⏱️ 30〜45分で完了 — 観光の合間にサクッと</li>
 </ul>` },
       { heading: '📍 予約不要・当日OK', content: `<p><strong>ソウル市中区南大門路9キル51 ヒョドクビル3F</strong></p>
-<p>月〜金: 09:30–18:30 ｜ 水: 09:30–20:00 ｜ 土: 09:30–14:00</p>
-<p>🚇 会賢駅1番出口 徒歩2分</p>` }
+<p>月〜金: 09:30–18:30 ｜ 水: 09:30–20:00 ｜ 土・日・祝: 休診</p>
+<p>🚇 会賢駅 徒歩6分</p>` }
     ],
     faq: [
       { q: '検診にどれくらい時間がかかりますか？', a: '検診 + クリーニングで約30〜45分です。CT撮影が必要な場合は+10〜15分。' },
       { q: '結果を日本の歯科医に見せられますか？', a: 'はい！英文の所見レポートとX線画像データをお渡しします。帰国後にかかりつけ医に共有いただけます。' },
-      { q: '虫歯が見つかった場合は？', a: 'X線で説明し、治療オプションと費用をお伝えします。韓国で治療（日本より安い）するか、レポートを持ち帰って日本で治療するかお選びいただけます。' }
+      { q: '虫歯が見つかった場合は？', a: 'X線で説明し、治療オプションと費用をお伝えします。韓国で治療するか、レポートを持ち帰って日本で治療するかお選びいただけます。' }
     ],
     ctaText: '検診を予約する',
     ctaSubtext: '検診+クリーニング ₩80,000〜 · 予約不要',
@@ -166,11 +164,11 @@ LED照射による本格的ホワイトニング。最大効果。<br>
   {
     slug: 'ja/dental-implant-seoul',
     lang: 'ja', heroEmoji: '🔩',
-    title: 'ソウルでインプラント｜日本の半額・認定専門医｜ハッピーイェイン歯科',
-    metaDesc: 'ソウルでインプラント治療。Osstem・Straumann・Nobel Biocare対応。1本₩1,200,000〜。日本の約半額。歯学博士・認定専門医が担当。明洞 会賢駅徒歩2分。',
-    h1: 'ソウルでインプラント — 日本の半額で世界水準の治療',
-    keywords: 'インプラント ソウル, 韓国 インプラント 費用, インプラント 韓国 安い, 明洞 インプラント, 韓国 歯科 インプラント ツーリズム',
-    introParagraph: `韓国は<strong>世界で最もインプラントが普及している国</strong>。人口あたりのインプラント埋入数は世界一で、豊富な経験を持つ専門医が揃っています。ハッピーイェイン歯科では、<strong>慶熙大学校歯学博士・統合歯科認定専門医</strong>がOsstem・Straumann・Nobel Biocareなどの世界的システムを使用。日本の<strong>約半額〜3分の1</strong>の費用で同等以上の治療を受けられます。`,
+    title: 'ソウルでインプラント｜1本₩1,200,000〜・認定専門医｜ハッピーイェイン歯科',
+    metaDesc: 'ソウルでインプラント治療。Osstem・Straumann・Nobel Biocare対応。1本₩1,200,000〜。歯学博士・認定専門医が担当。明洞 会賢駅徒歩6分。',
+    h1: 'ソウルでインプラント — 費用と治療の流れ',
+    keywords: 'インプラント ソウル, 韓国 インプラント 費用, 明洞 インプラント, 韓国 歯科 インプラント ツーリズム',
+    introParagraph: `ハッピーイェイン歯科では、<strong>慶熙大学校歯学博士・統合歯科認定専門医</strong>がOsstem・Straumann・Nobel Biocareのインプラントシステムを使用して治療します。費用は下の表をご覧ください。`,
     sections: [
       { heading: '💎 インプラント費用', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">システム</th><th style="padding:10px 12px;text-align:left;">費用（1本）</th><th style="padding:10px 12px;text-align:left;">日本円目安</th></tr>
@@ -178,14 +176,11 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Straumann（スイス）</td><td style="padding:8px 12px;">₩1,800,000〜2,200,000</td><td style="padding:8px 12px;">約198,000〜242,000円</td></tr>
 <tr><td style="padding:8px 12px;">Nobel Biocare（スウェーデン）</td><td style="padding:8px 12px;">₩2,000,000〜2,500,000</td><td style="padding:8px 12px;">約220,000〜275,000円</td></tr>
 </table>
-<p style="font-size:0.85rem;color:#aaa;">※ 日本のインプラント相場: 1本 約300,000〜500,000円。韓国は同等品質で約半額です。</p>
 <p><strong>費用に含まれるもの:</strong> インプラント体 + アバットメント + クラウン + CT撮影 + 全てのフォローアップ</p>` },
       { heading: '🏆 なぜ韓国でインプラント？', content: `<ul>
-<li><strong>世界一の実績</strong> — 韓国は人口あたりインプラント数が世界最多</li>
 <li><strong>Osstemは韓国生まれ</strong> — 世界第3位のインプラントメーカー</li>
 <li><strong>最新技術</strong> — CTガイド手術、デジタルプランニング</li>
 <li><strong>認定専門医</strong> — 慶熙大学校・延世大学校で研鑽</li>
-<li><strong>約半額の費用</strong> — 航空券・ホテル代を含めても大幅節約</li>
 </ul>` },
       { heading: '📅 旅行者向けスケジュール', content: `<div style="display:grid;gap:12px;">
 <div style="background:rgba(247,186,24,0.04);padding:16px;border-radius:12px;border:1px solid rgba(247,186,24,0.12);">
@@ -198,7 +193,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 </div>
 </div>` },
       { heading: '📍 アクセス', content: `<p><strong>ソウル市中区南大門路9キル51 ヒョドクビル3F</strong></p>
-<p>🚇 会賢駅1番出口 徒歩2分 ｜ 明洞駅 徒歩5分</p>
+<p>🚇 会賢駅 徒歩6分 ｜ 明洞駅 徒歩8分</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
@@ -216,30 +211,24 @@ LED照射による本格的ホワイトニング。最大効果。<br>
   {
     slug: 'ja/dental-cost-korea-guide',
     lang: 'ja', heroEmoji: '💰',
-    title: '韓国の歯科治療費ガイド｜日本 vs 韓国 完全比較 2026年版',
-    metaDesc: '韓国と日本の歯科治療費を完全比較。インプラント・クラウン・ホワイトニング・根管治療が韓国で50-70%安い理由と料金表。2026年最新版。ハッピーイェイン歯科。',
-    h1: '韓国vs日本 歯科治療費 完全比較ガイド 2026',
-    keywords: '韓国 歯科 費用, 韓国 歯医者 安い, 韓国 インプラント 費用 比較, 韓国 歯科ツーリズム, ソウル 歯科 料金表',
-    introParagraph: `「韓国の歯科は安い」と聞いたことはありませんか？<strong>実際にどれくらいお得なのか</strong>、日本の相場と完全比較します。結論: ハッピーイェイン歯科（明洞）では、日本の<strong>50〜70%オフ</strong>で同等以上の治療を受けられます。`,
+    title: '韓国の歯科治療費ガイド｜ハッピーイェイン歯科 料金表 2026年版',
+    metaDesc: 'ハッピーイェイン歯科（ソウル明洞）の自費診療の料金ガイド。検診・スケーリング・充填・根管治療・クラウン・インプラント・ホワイトニングの料金表。2026年6月現在。',
+    h1: '韓国の歯科治療費 料金ガイド 2026',
+    keywords: '韓国 歯科 費用, 韓国 インプラント 費用, 韓国 歯科ツーリズム, ソウル 歯科 料金表, 明洞 歯科 料金',
+    introParagraph: `ハッピーイェイン歯科（明洞）の<strong>自費診療の料金</strong>を治療内容ごとにまとめました。治療前に費用をご提示します。`,
     sections: [
-      { heading: '📊 治療費 完全比較表', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.85rem;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 8px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">治療内容</th><th style="padding:10px 8px;text-align:center;">🇰🇷 韓国</th><th style="padding:10px 8px;text-align:center;">🇯🇵 日本（自費）</th><th style="padding:10px 8px;text-align:center;">節約率</th></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">検診 + X線</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩30,000〜50,000</td><td style="padding:8px;text-align:center;">5,000〜15,000円</td><td style="padding:8px;text-align:center;">約30-50%</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">スケーリング</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩50,000〜100,000</td><td style="padding:8px;text-align:center;">8,000〜20,000円</td><td style="padding:8px;text-align:center;">約30-50%</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">コンポジット充填</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩80,000〜200,000</td><td style="padding:8px;text-align:center;">10,000〜50,000円</td><td style="padding:8px;text-align:center;">約30-60%</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">根管治療</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩200,000〜400,000</td><td style="padding:8px;text-align:center;">30,000〜100,000円</td><td style="padding:8px;text-align:center;">約30-50%</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">セラミッククラウン</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩400,000〜600,000</td><td style="padding:8px;text-align:center;">80,000〜150,000円</td><td style="padding:8px;text-align:center;">約40-60%</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">インプラント</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩1,200,000〜2,500,000</td><td style="padding:8px;text-align:center;">300,000〜500,000円</td><td style="padding:8px;text-align:center;">約50-60%</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">ホワイトニング</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩150,000〜300,000</td><td style="padding:8px;text-align:center;">30,000〜80,000円</td><td style="padding:8px;text-align:center;">約40-60%</td></tr>
-<tr><td style="padding:8px;">ラミネートベニア（1本）</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩500,000〜800,000</td><td style="padding:8px;text-align:center;">80,000〜150,000円</td><td style="padding:8px;text-align:center;">約40-50%</td></tr>
+      { heading: '📊 治療費 料金表', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.85rem;">
+<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 8px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">治療内容</th><th style="padding:10px 8px;text-align:center;">費用（ウォン）</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">検診 + X線</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩30,000〜50,000</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">スケーリング</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩50,000〜100,000</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">コンポジット充填</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩80,000〜200,000</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">根管治療</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩200,000〜400,000</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">セラミッククラウン</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩400,000〜600,000</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">インプラント</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩1,200,000〜2,500,000</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">ホワイトニング</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩150,000〜300,000</td></tr>
+<tr><td style="padding:8px;">ラミネートベニア（1本）</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩500,000〜800,000</td></tr>
 </table>
-<p style="font-size:0.8rem;color:#aaa;">※ 韓国の料金はハッピーイェイン歯科の自費診療価格。日本は自費診療の一般的な相場。2026年6月現在。</p>` },
-      { heading: '✈️ 歯科ツーリズムは本当にお得？', content: `<p><strong>インプラント2本</strong>の場合で計算:</p>
-<div style="background:rgba(247,186,24,0.04);border:1px solid rgba(247,186,24,0.12);padding:20px;border-radius:12px;margin:12px 0;">
-<p><strong>日本:</strong> 2本 × 400,000円 = <span style="color:#ff6b6b;">800,000円</span></p>
-<p><strong>韓国:</strong> 2本 × 150,000円 + 航空券(30,000円) + ホテル3泊(30,000円) = <span style="color:#F7BA18;">360,000円</span></p>
-<p style="font-size:1.1rem;font-weight:700;color:#F7BA18;margin-top:12px;">💰 約440,000円の節約 — 旅費込みでも半額以下！</p>
-</div>` },
+<p style="font-size:0.8rem;color:#aaa;">※ ハッピーイェイン歯科の自費診療価格（目安）。2026年6月現在。</p>` },
       { heading: '🏥 ハッピーイェイン歯科の強み', content: `<ul>
 <li>✅ <strong>慶熙大学校・延世大学校出身の認定専門医チーム</strong></li>
 <li>✅ <strong>CT・デジタルX線・手術用マイクロスコープ</strong>完備</li>
@@ -252,8 +241,6 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
-      { q: 'なぜ韓国の歯科はこんなに安いのですか？', a: '運営コストの低さ、政府による基本治療の価格規制、歯科クリニックの激しい競争、そしてOsstemなど世界的歯科メーカーが国内にあることが要因です。品質は世界トップクラスです。' },
-      { q: '品質は日本と同等ですか？', a: '韓国は医療品質で世界トップ5に常にランクインしています。当院の医師は慶熙大学校・延世大学校出身の認定専門医で、世界と同じ材料・機器を使用しています。' },
       { q: '日本語は通じますか？', a: '治療説明、費用説明の際に日本語サポートがあります。詳細な書類は英文で発行します。' },
       { q: '海外旅行保険は使えますか？', a: '英文の領収書・診断書を発行しますので、帰国後に保険会社に請求できます。補償範囲はご加入の保険によります。' }
     ],
@@ -266,7 +253,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
     slug: 'ja/dental-abscess-swollen-face',
     lang: 'ja', heroEmoji: '🔴',
     title: '歯の膿瘍・顔の腫れ ソウルで緊急治療｜明洞 当日対応',
-    metaDesc: 'ソウルで歯が腫れた・膿がある？ハッピーイェイン歯科で緊急対応。当日の切開排膿・抗生物質処方・痛み止め。明洞 会賢駅徒歩2分。予約不要・優先対応。',
+    metaDesc: 'ソウルで歯が腫れた・膿がある？ハッピーイェイン歯科で緊急対応。当日の切開排膿・抗生物質処方・痛み止め。明洞 会賢駅徒歩6分。予約不要・優先対応。',
     h1: '歯の膿瘍・顔の腫れ — ソウルで緊急治療',
     keywords: '歯 膿 ソウル, 顔 腫れ 歯科 韓国, 歯の膿瘍 治療 明洞, 歯茎 腫れ 韓国旅行, 歯科感染 緊急 ソウル',
     introParagraph: `<strong>歯の膿瘍</strong>は最も深刻な歯科緊急事態の一つ。顔が腫れて激痛があり、感染が広がる危険性も。<strong>すぐにご来院ください。</strong>ハッピーイェイン歯科では<strong>当日の切開排膿、抗生物質処方、痛み止め</strong>に対応。膿瘍の患者さんは優先対応します。`,
@@ -310,20 +297,21 @@ LED照射による本格的ホワイトニング。最大効果。<br>
   {
     slug: 'ja/saturday-dentist-myeongdong',
     lang: 'ja', heroEmoji: '📅',
-    title: '明洞の土曜日の歯医者｜09:30-14:00営業｜予約不要',
-    metaDesc: '土曜日に歯医者をお探しですか？ハッピーイェイン歯科は毎週土曜09:30-14:00営業。明洞・会賢駅徒歩2分。応急処置・検診・ホワイトニング対応。予約不要。',
-    h1: '明洞で土曜日の歯科 — 09:30〜14:00',
-    keywords: '土曜日 歯医者 明洞, 週末 歯科 ソウル, 土曜 歯医者 韓国, 明洞 歯科 土曜日, ソウル 歯医者 週末',
-    introParagraph: `<strong>土曜日の明洞</strong>はショッピングで大賑わい。そんな時に歯のトラブルが起きたら？ハッピーイェイン歯科は毎週土曜日 <strong>09:30〜14:00</strong> に営業中。予約不要、当日対応可能です。`,
+    title: '明洞の歯科 土曜日は休診｜平日18:30・水曜20時まで診療',
+    metaDesc: 'ハッピーイェイン歯科は土曜・日曜・祝日は休診です。診療は月・火・木・金 09:30〜18:30、水曜は20:00まで夜間診療（昼休み13:00〜14:00）。明洞エリア、会賢駅徒歩6分。',
+    h1: '明洞の歯科 — 土曜日は休診です',
+    keywords: '土曜日 歯医者 明洞, 明洞 歯科 診療時間, 明洞 歯科 休診日, 水曜 夜間 歯科 明洞, ソウル 歯医者 平日',
+    introParagraph: `土曜日に明洞で歯科をお探しの方へ。ハッピーイェイン歯科は<strong>土曜日・日曜日・祝日は休診</strong>です。診療は<strong>月・火・木・金 09:30〜18:30</strong>、<strong>水曜日は20:00まで夜間診療</strong>を行っています（昼休み 13:00〜14:00）。`,
     sections: [
       { heading: '⏰ 診療時間', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">曜日</th><th style="padding:10px 12px;text-align:left;">診療時間</th><th style="padding:10px 12px;text-align:left;">備考</th></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">月・火・木・金</td><td style="padding:8px 12px;">09:30 – 18:30</td><td style="padding:8px 12px;">通常診療</td></tr>
 <tr style="background:rgba(247,186,24,0.04);"><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);"><strong>水曜日</strong></td><td style="padding:8px 12px;"><strong>09:30 – 20:00</strong></td><td style="padding:8px 12px;color:#F7BA18;font-weight:700;">🌙 夜間診療！</td></tr>
-<tr style="background:rgba(247,186,24,0.04);"><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);"><strong>土曜日</strong></td><td style="padding:8px 12px;"><strong>09:30 – 14:00</strong></td><td style="padding:8px 12px;color:#F7BA18;font-weight:700;">✅ 営業中！</td></tr>
+<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">土曜日</td><td style="padding:8px 12px;">休診</td><td style="padding:8px 12px;">—</td></tr>
 <tr><td style="padding:8px 12px;">日・祝日</td><td style="padding:8px 12px;">休診</td><td style="padding:8px 12px;">—</td></tr>
-</table>` },
-      { heading: '🦷 土曜日に対応可能な治療', content: `<ul>
+</table>
+<p>昼休み: 13:00 – 14:00</p>` },
+      { heading: '🦷 平日・水曜夜間に対応可能な治療', content: `<ul>
 <li>🚨 <strong>応急処置</strong> — 歯痛・歯の破損・被せ物の脱離</li>
 <li>🔍 <strong>検診・クリーニング</strong> — 総合検診 + スケーリング</li>
 <li>🦷 <strong>詰め物・修復</strong> — コンポジット充填、仮歯</li>
@@ -331,15 +319,15 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <li>💊 <strong>痛み止め処方</strong></li>
 </ul>` },
       { heading: '📍 アクセス', content: `<p><strong>ソウル市中区南大門路9キル51 ヒョドクビル3F</strong></p>
-<p>🚇 会賢駅1番出口 徒歩2分 ｜ 南大門市場・明洞のすぐそば</p>
+<p>🚇 会賢駅 徒歩6分 ｜ 南大門市場・明洞のすぐそば</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
-      { q: '土曜日は予約が必要ですか？', a: '予約不要です。ただし土曜は14:00までと短いため、お電話いただけると確実です。' },
-      { q: '日曜に歯が痛くなったら？', a: '日曜は休診です。可能であれば土曜午前中のご来院をお勧めします。緊急の場合はソウルの24時間救急歯科をご案内します。' }
+      { q: '土曜日は診療していますか？', a: 'いいえ、土曜日・日曜日・祝日は休診です。月・火・木・金は09:30〜18:30、水曜日は09:30〜20:00に診療しています（昼休み13:00〜14:00）。' },
+      { q: '週末に歯が痛くなったら？', a: '土曜・日曜は休診です。緊急の場合はソウルの24時間救急歯科をご利用ください。' }
     ],
-    ctaText: '土曜日にご来院ください',
-    ctaSubtext: '09:30〜14:00 · 予約不要 · 明洞',
+    ctaText: '平日・水曜夜間にご来院ください',
+    ctaSubtext: '月・火・木・金 09:30〜18:30 · 水曜 20:00まで · 土日祝 休診',
   },
 
   // ===== 8. 水曜夜間 (Wednesday Night) =====
@@ -347,7 +335,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
     slug: 'ja/night-dentist-wednesday',
     lang: 'ja', heroEmoji: '🌙',
     title: '明洞の夜間歯科｜水曜20時まで営業｜ハッピーイェイン歯科',
-    metaDesc: '仕事の後や夕食の後に歯医者に行きたい？ハッピーイェイン歯科は毎週水曜20時まで夜間診療。明洞・会賢駅徒歩2分。予約不要・緊急対応OK。',
+    metaDesc: '仕事の後や夕食の後に歯医者に行きたい？ハッピーイェイン歯科は毎週水曜20時まで夜間診療。明洞・会賢駅徒歩6分。予約不要・緊急対応OK。',
     h1: '明洞の夜間歯科 — 水曜20時まで',
     keywords: '夜間 歯医者 明洞, 夜間診療 歯科 ソウル, 水曜 夜 歯科 韓国, 遅くまで開いてる歯医者 ソウル',
     introParagraph: `一日中ソウル観光を楽しんだ後に歯が痛くなった？日中は忙しくて歯医者に行けなかった？ハッピーイェイン歯科は<strong>毎週水曜日は20時まで夜間診療</strong>。仕事帰りや夕食後でも大丈夫です。`,
@@ -365,7 +353,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <li>📋 <strong>インプラント・矯正の相談</strong></li>
 </ul>` },
       { heading: '📍 アクセス', content: `<p><strong>ソウル市中区南大門路9キル51 ヒョドクビル3F</strong></p>
-<p>🚇 会賢駅1番出口 徒歩2分 ｜ 明洞駅 徒歩5分</p>
+<p>🚇 会賢駅 徒歩6分 ｜ 明洞駅 徒歩8分</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
@@ -381,7 +369,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
     slug: 'ja/lost-crown-filling-seoul',
     lang: 'ja', heroEmoji: '👑',
     title: 'ソウルで被せ物・詰め物が取れた｜20分で再接着｜明洞の歯医者',
-    metaDesc: '韓国旅行中に被せ物が取れた？詰め物が外れた？ハッピーイェイン歯科は明洞で20分の再接着に対応。予約不要・当日対応・外国人歓迎。会賢駅徒歩2分。',
+    metaDesc: '韓国旅行中に被せ物が取れた？詰め物が外れた？ハッピーイェイン歯科は明洞で20分の再接着に対応。予約不要・当日対応・外国人歓迎。会賢駅徒歩6分。',
     h1: '被せ物・詰め物が取れた？20分で再接着',
     keywords: '被せ物 取れた ソウル, クラウン 外れた 韓国, 詰め物 取れた 明洞, 被せ物 再接着 韓国旅行, 歯科 修復 明洞',
     introParagraph: `旅行中に<strong>被せ物（クラウン）が取れた</strong>、<strong>詰め物が外れた</strong> — 焦りますよね。でもご安心ください。ハッピーイェイン歯科では<strong>20分で再接着</strong>対応。予約不要です。`,
@@ -406,7 +394,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <tr><td style="padding:8px 12px;">コンポジット充填</td><td style="padding:8px 12px;">₩80,000〜200,000</td><td style="padding:8px 12px;">約8,800〜22,000円</td></tr>
 </table>` },
       { heading: '📍 予約不要', content: `<p><strong>ソウル市中区南大門路9キル51 ヒョドクビル3F</strong></p>
-<p>🚇 会賢駅1番出口 徒歩2分</p>
+<p>🚇 会賢駅 徒歩6分</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
@@ -457,7 +445,7 @@ LED照射による本格的ホワイトニング。最大効果。<br>
 <li><strong>クリニックでお支払い</strong> — 多くの旅行保険は立替払い→後日精算方式</li>
 <li><strong>帰国後に保険請求</strong> — 書類を保険会社に提出（通常30-90日以内）</li>
 </ol>` },
-      { heading: '💰 保険がなくても安心の料金', content: `<p>保険適用外でも、韓国の歯科料金は非常にリーズナブル:</p>
+      { heading: '💰 保険適用外の場合の料金', content: `<p>保険適用外の場合の料金の目安:</p>
 <ul>
 <li>緊急診察 + X線: ₩30,000〜50,000（約3,300〜5,500円）</li>
 <li>詰め物: ₩80,000〜200,000（約8,800〜22,000円）</li>

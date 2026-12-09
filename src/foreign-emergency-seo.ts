@@ -10,8 +10,8 @@ const CLINIC = {
   address: { ko: '서울 중구 남대문로9길 51 효덕빌딩 3층 301호', en: '3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul', ja: 'ソウル市中区南大門路9キル51 ヒョドクビル3F', zh: '首尔市中区南大门路9街51号 孝德大厦3楼' },
   tel: '02-756-2828',
   intlTel: '+82-2-756-2828',
-  hours: { weekday: '09:30–18:30', wed: '09:30–20:00 (Night)', sat: '09:30–14:00', sunHoliday: 'Closed' },
-  directions: { en: '2-min walk from Hoehyeon Station Exit 1 (Line 4), 5-min walk from Myeongdong Station', ja: '会賢駅1番出口 徒歩2分(4号線), 明洞駅 徒歩5分', zh: '会贤站1号出口步行2分钟(4号线), 明洞站步行5分钟' },
+  hours: { weekday: '09:30–18:30', wed: '09:30–20:00 (Night)', sat: 'Closed', sunHoliday: 'Closed' },
+  directions: { en: '6-min walk from Hoehyeon Station (Line 4), 8-min walk from Myeongdong Station', ja: '会賢駅 徒歩6分(4号線), 明洞駅 徒歩8分', zh: '会贤站步行6分钟(4号线), 明洞站步行8分钟' },
   coords: { lat: 37.566849, lng: 126.979398 },
   nearbyLandmarks: { en: 'Myeongdong, Seoul Station, Namdaemun Market, Euljiro', ja: '明洞, ソウル駅, 南大門市場, 乙支路', zh: '明洞, 首尔站, 南大门市场, 乙支路' }
 }
@@ -45,10 +45,10 @@ const BASE_PAGES: ForeignPage[] = [
     slug: 'emergency-dentist-myeongdong',
     lang: 'en', heroEmoji: '🚨',
     title: 'Emergency Dentist in Myeongdong Seoul — Walk-In Same-Day Care',
-    metaDesc: 'Dental emergency in Myeongdong? Happy Yein Dental Clinic offers same-day walk-in care for tourists. Broken tooth, lost crown, severe toothache — English-speaking staff, 2 min from Hoehyeon Station.',
+    metaDesc: 'Dental emergency in Myeongdong? Happy Yein Dental Clinic offers same-day walk-in care for tourists. Broken tooth, lost crown, severe toothache — English-speaking staff, 6 min from Hoehyeon Station.',
     h1: 'Emergency Dentist in Myeongdong, Seoul',
     keywords: 'emergency dentist myeongdong, dental emergency seoul, walk-in dentist myeongdong, english speaking dentist seoul, urgent dental care korea',
-    introParagraph: `Having a dental emergency while traveling in Seoul? Don't panic — <strong>Happy Yein Dental Clinic</strong> is located in the heart of Myeongdong, just a 2-minute walk from Hoehyeon Station (Line 4). We provide <strong>same-day emergency dental care</strong> for tourists and expats with English-speaking assistance. Whether you've broken a tooth eating Korean BBQ, lost a crown while exploring Namdaemun Market, or have a sudden severe toothache — we can help you <strong>today</strong>.`,
+    introParagraph: `Having a dental emergency while traveling in Seoul? Don't panic — <strong>Happy Yein Dental Clinic</strong> is located in the heart of Myeongdong, a 6-minute walk from Hoehyeon Station (Line 4). We provide <strong>same-day emergency dental care</strong> for tourists and expats with English-speaking assistance. Whether you've broken a tooth eating Korean BBQ, lost a crown while exploring Namdaemun Market, or have a sudden severe toothache — we can help you <strong>today</strong>.`,
     sections: [
       { heading: '🦷 Common Dental Emergencies We Treat', content: `<ul>
 <li><strong>Broken or chipped tooth</strong> — from hard food, accidents, or falls</li>
@@ -65,8 +65,7 @@ const BASE_PAGES: ForeignPage[] = [
 <li><strong>Same-day treatment</strong> — Most emergency procedures completed in one visit</li>
 <li><strong>Aftercare instructions</strong> — Written in English, with emergency contact number</li>
 </ol>` },
-      { heading: '💰 Emergency Dental Cost in Seoul (Affordable!)', content: `<p>Korea's dental care is <strong>significantly cheaper</strong> than the US, UK, Australia, or Japan — even without Korean insurance:</p>
-<table style="width:100%;border-collapse:collapse;margin:16px 0;">
+      { heading: '💰 Emergency Dental Cost in Seoul', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Treatment</th><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Approx. Cost (KRW)</th><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Approx. USD</th></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Emergency consultation + X-ray</td><td style="padding:8px 12px;">₩30,000 – ₩50,000</td><td style="padding:8px 12px;">$22 – $37</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Temporary filling</td><td style="padding:8px 12px;">₩30,000 – ₩80,000</td><td style="padding:8px 12px;">$22 – $60</td></tr>
@@ -79,9 +78,9 @@ const BASE_PAGES: ForeignPage[] = [
       { heading: '📍 Location — In the Heart of Myeongdong', content: `<p>${CLINIC.address.en}</p>
 <p><strong>Nearest stations:</strong></p>
 <ul>
-<li>🚇 <strong>Hoehyeon Station</strong> (Line 4) — Exit 1, 2-min walk</li>
-<li>🚇 <strong>Myeongdong Station</strong> (Line 4) — Exit 5, 5-min walk</li>
-<li>🚇 <strong>Seoul Station</strong> (Line 1/4/KTX) — 10-min walk or 1 subway stop</li>
+<li>🚇 <strong>Hoehyeon Station</strong> (Line 4) — 6-min walk</li>
+<li>🚇 <strong>Myeongdong Station</strong> (Line 4) — Exit 3, 8-min walk</li>
+<li>🚇 <strong>Seoul Station</strong> (Line 1/4/KTX) — 12-min walk or 1 subway stop</li>
 </ul>
 <p>We're right next to <strong>Namdaemun Market</strong> and a short walk from <strong>Myeongdong Shopping Street</strong>.</p>` },
       { heading: '🏥 Why Choose Happy Yein Dental Clinic?', content: `<ul>
@@ -98,10 +97,10 @@ const BASE_PAGES: ForeignPage[] = [
       { q: 'Do I need an appointment for emergency dental care?', a: 'No appointment is needed for dental emergencies. Walk in during our office hours, or call ahead at +82-2-756-2828 so we can prepare for your visit.' },
       { q: 'Do you have English-speaking staff?', a: 'Yes, we have staff who can communicate in English to explain your diagnosis, treatment options, and costs clearly.' },
       { q: 'Can you treat me the same day?', a: 'Yes! Most emergency treatments — fillings, crown re-cementation, extractions, and pain relief — are completed in a single visit.' },
-      { q: 'How much does emergency dental care cost without Korean insurance?', a: 'Emergency consultation with X-ray typically costs ₩30,000–50,000 (about $22–37 USD). Treatment costs vary but are significantly lower than Western countries. We provide a cost estimate before any treatment.' },
+      { q: 'How much does emergency dental care cost without Korean insurance?', a: 'Emergency consultation with X-ray typically costs ₩30,000–50,000 (about $22–37 USD). Treatment costs vary. We provide a cost estimate before any treatment.' },
       { q: 'I broke my tooth — what should I do right now?', a: 'Save any broken pieces, rinse your mouth with warm water, and come to our clinic as soon as possible. Apply a cold compress to reduce swelling. Avoid chewing on that side.' },
       { q: 'Do you accept travel insurance?', a: 'We provide detailed receipts and documentation in English that you can submit to your travel insurance company for reimbursement.' },
-      { q: 'Where exactly is the clinic?', a: `We're at ${CLINIC.address.en} — a 2-minute walk from Hoehyeon Station Exit 1 (Line 4), in the Myeongdong/Namdaemun area.` }
+      { q: 'Where exactly is the clinic?', a: `We're at ${CLINIC.address.en} — a 6-minute walk from Hoehyeon Station (Line 4), in the Myeongdong/Namdaemun area.` }
     ],
     ctaText: 'Call Now for Emergency Care',
     ctaSubtext: 'Walk-ins welcome · Same-day treatment · English assistance',
@@ -114,7 +113,7 @@ const BASE_PAGES: ForeignPage[] = [
     metaDesc: 'Broke a tooth in Seoul? Happy Yein Dental near Myeongdong offers same-day broken tooth repair for tourists. Composite bonding, crowns, emergency extraction. English-speaking dentist.',
     h1: 'Broke a Tooth in Seoul? We Can Fix It Today',
     keywords: 'broken tooth seoul, chipped tooth repair korea, cracked tooth myeongdong, dental bonding seoul, same day crown korea',
-    introParagraph: `It happens more often than you'd think — biting into <strong>fried chicken</strong>, slipping on a wet street in Myeongdong, or cracking a tooth on a <strong>hard Korean snack</strong>. If you've broken, chipped, or cracked a tooth while visiting Seoul, <strong>Happy Yein Dental Clinic</strong> can repair it the same day. We're located just 2 minutes from Hoehyeon Station in the Myeongdong area.`,
+    introParagraph: `It happens more often than you'd think — biting into <strong>fried chicken</strong>, slipping on a wet street in Myeongdong, or cracking a tooth on a <strong>hard Korean snack</strong>. If you've broken, chipped, or cracked a tooth while visiting Seoul, <strong>Happy Yein Dental Clinic</strong> can repair it the same day. We're located 6 minutes from Hoehyeon Station in the Myeongdong area.`,
     sections: [
       { heading: '🔍 Types of Broken Tooth Damage', content: `<ul>
 <li><strong>Minor chip</strong> — Cosmetic repair with composite bonding (30 min, from ₩80,000)</li>
@@ -137,11 +136,11 @@ const BASE_PAGES: ForeignPage[] = [
 <li><strong>Come see us</strong> — Walk in or call <a href="tel:${CLINIC.intlTel}" style="color:#F7BA18;font-weight:700;">${CLINIC.intlTel}</a></li>
 </ol>` },
       { heading: '📍 Easy to Find Near Myeongdong', content: `<p>${CLINIC.address.en}</p>
-<p>Just <strong>2 minutes from Hoehyeon Station Exit 1</strong> — right in the heart of Myeongdong's tourist district. Near Namdaemun Market and Lotte Department Store.</p>` }
+<p><strong>6 minutes from Hoehyeon Station</strong> — right in the heart of Myeongdong's tourist district. Near Namdaemun Market and Lotte Department Store.</p>` }
     ],
     faq: [
       { q: 'Can a broken tooth be fixed in one visit?', a: 'Yes! Minor chips can be repaired with composite bonding in about 30 minutes. Larger breaks may need a temporary crown placed same-day.' },
-      { q: 'How much does broken tooth repair cost in Korea?', a: 'Composite bonding starts at ₩80,000 (~$60 USD). Crowns range from ₩300,000–600,000 (~$225–450 USD) — much cheaper than in the US or Europe.' },
+      { q: 'How much does broken tooth repair cost in Korea?', a: 'Composite bonding starts at ₩80,000 (~$60 USD). Crowns range from ₩300,000–600,000 (~$225–450 USD).' },
       { q: 'I found the broken piece — can you reattach it?', a: 'In some cases, yes! Bring the piece stored in milk or saliva. The sooner you come, the better the chance of successful re-bonding.' },
       { q: 'Will it hurt?', a: 'We use effective local anesthesia so you won\'t feel pain during treatment. Post-treatment discomfort is minimal and managed with over-the-counter painkillers.' }
     ],
@@ -153,7 +152,7 @@ const BASE_PAGES: ForeignPage[] = [
     slug: 'lost-crown-filling-seoul',
     lang: 'en', heroEmoji: '👑',
     title: 'Lost a Crown or Filling in Seoul? Quick Re-cementation Near Myeongdong',
-    metaDesc: 'Lost a dental crown or filling while traveling in Seoul? Happy Yein Dental near Myeongdong offers same-day crown re-cementation. Walk-in, English-speaking dentist, affordable prices.',
+    metaDesc: 'Lost a dental crown or filling while traveling in Seoul? Happy Yein Dental near Myeongdong offers same-day crown re-cementation. Walk-in, English-speaking dentist.',
     h1: 'Lost a Crown or Filling in Seoul? We\'ll Fix It Fast',
     keywords: 'lost crown seoul, dental crown fell off korea, filling fell out myeongdong, crown recement seoul, temporary crown tourist korea',
     introParagraph: `There's nothing worse than having a <strong>crown fall off</strong> or a <strong>filling come loose</strong> in the middle of your trip. It's uncomfortable, embarrassing, and you're worried about making it worse. <strong>Good news</strong> — Happy Yein Dental Clinic in Myeongdong can re-cement your crown or replace your filling <strong>within the hour</strong>. No appointment needed.`,
@@ -173,8 +172,8 @@ const BASE_PAGES: ForeignPage[] = [
 <li><strong>Temporary dental cement</strong> — available at some pharmacies, but it's best to come in ASAP</li>
 </ol>` },
       { heading: '📍 Location & Hours', content: `<p><strong>${CLINIC.address.en}</strong></p>
-<p>Mon–Fri: ${CLINIC.hours.weekday} | Wed: ${CLINIC.hours.wed} | Sat: ${CLINIC.hours.sat}</p>
-<p>🚇 Hoehyeon Station Exit 1 (Line 4) — 2 min walk</p>
+<p>Mon–Fri: ${CLINIC.hours.weekday} | Wed: ${CLINIC.hours.wed} | Sat, Sun & holidays: ${CLINIC.hours.sunHoliday}</p>
+<p>🚇 Hoehyeon Station (Line 4) — 6 min walk</p>
 <p>📞 <a href="tel:${CLINIC.intlTel}" style="color:#F7BA18;font-weight:700;">${CLINIC.intlTel}</a></p>` }
     ],
     faq: [
@@ -190,7 +189,7 @@ const BASE_PAGES: ForeignPage[] = [
     slug: 'english-speaking-dentist-myeongdong',
     lang: 'en', heroEmoji: '🌍',
     title: 'English-Speaking Dentist in Myeongdong Seoul — Happy Yein Dental',
-    metaDesc: 'Looking for an English-speaking dentist near Myeongdong, Seoul? Happy Yein Dental offers complete dental care with English assistance. Walk-in welcome, affordable prices, board-certified specialists.',
+    metaDesc: 'Looking for an English-speaking dentist near Myeongdong, Seoul? Happy Yein Dental offers complete dental care with English assistance. Walk-in welcome, board-certified specialists.',
     h1: 'English-Speaking Dentist Near Myeongdong Station',
     keywords: 'english speaking dentist myeongdong, dentist near myeongdong english, english dental clinic seoul, foreigner dentist korea, expat dentist seoul',
     introParagraph: `Finding a <strong>reliable English-speaking dentist</strong> in Seoul can be stressful — especially when you're in pain. Happy Yein Dental Clinic is located in the Myeongdong/Hoehyeon area, one of Seoul's most foreigner-friendly neighborhoods. Our doctors are board-certified specialists trained at <strong>Kyung Hee University and Yonsei University</strong> and have years of experience treating international patients.`,
@@ -228,17 +227,16 @@ Specialties: Clear aligners, Braces, Bite correction
 <li>✅ Korean National Health Insurance accepted (for covered residents)</li>
 </ul>` },
       { heading: '📍 Easy Access from Myeongdong', content: `<p><strong>${CLINIC.address.en}</strong></p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min walk | 🚇 Myeongdong Station Exit 5 — 5 min walk</p>
+<p>🚇 Hoehyeon Station — 6 min walk | 🚇 Myeongdong Station Exit 3 — 8 min walk</p>
 <p>Right next to Namdaemun Market, near Lotte Department Store and Myeongdong Shopping Street.</p>` }
     ],
     faq: [
       { q: 'Does the dentist speak English?', a: 'Our clinical staff can communicate in English for consultations, treatment explanations, and aftercare instructions.' },
-      { q: 'Can foreigners get dental treatment in Korea?', a: 'Absolutely! Korea is one of the world\'s top destinations for dental tourism. Our clinic regularly treats tourists, expats, and international students.' },
-      { q: 'Do I need to make an appointment?', a: 'Walk-ins are welcome, especially for emergencies. For non-urgent treatments, calling ahead at +82-2-756-2828 helps us prepare for your visit.' },
-      { q: 'Are dental prices in Korea really cheaper?', a: 'Yes! Dental implants, crowns, and cosmetic procedures in Korea cost 50-80% less than the US, UK, or Australia, with world-class quality.' }
+      { q: 'Can foreigners get dental treatment in Korea?', a: 'Yes. Our clinic regularly treats tourists, expats, and international students.' },
+      { q: 'Do I need to make an appointment?', a: 'Walk-ins are welcome, especially for emergencies. For non-urgent treatments, calling ahead at +82-2-756-2828 helps us prepare for your visit.' }
     ],
     ctaText: 'Book Your Visit Today',
-    ctaSubtext: 'English assistance · Walk-ins welcome · Affordable care',
+    ctaSubtext: 'English assistance · Walk-ins welcome',
   },
   {
     slug: 'toothache-seoul-tourist',
@@ -271,11 +269,11 @@ Specialties: Clear aligners, Braces, Bite correction
 </ul>` },
       { heading: '📍 Find Us Near Myeongdong', content: `<p><strong>${CLINIC.address.en}</strong></p>
 <p>📞 <a href="tel:${CLINIC.intlTel}" style="color:#F7BA18;font-weight:700;">${CLINIC.intlTel}</a></p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min walk · Myeongdong Station — 5 min walk</p>` }
+<p>🚇 Hoehyeon Station — 6 min walk · Myeongdong Station — 8 min walk</p>` }
     ],
     faq: [
-      { q: 'What should I do if I have a toothache at night?', a: 'Take ibuprofen for pain relief, use a cold compress, and visit us first thing when we open. If it\'s extremely severe, Seoul has 24-hour emergency dental clinics, but they tend to be more expensive.' },
-      { q: 'How much does toothache treatment cost?', a: 'Simple filling: ₩80,000–200,000. Root canal: ₩200,000–400,000. Prices are much more affordable than in most Western countries.' },
+      { q: 'What should I do if I have a toothache at night?', a: 'Take ibuprofen for pain relief, use a cold compress, and visit us first thing when we open. If it\'s extremely severe, Seoul has 24-hour emergency dental clinics.' },
+      { q: 'How much does toothache treatment cost?', a: 'Simple filling: ₩80,000–200,000. Root canal: ₩200,000–400,000.' },
       { q: 'I\'m leaving Seoul tomorrow — can you help today?', a: 'Yes! We can provide emergency treatment same-day. For complex issues, we\'ll stabilize the situation and provide documentation for follow-up treatment at home.' }
     ],
     ctaText: 'Get Pain Relief Now',
@@ -288,10 +286,10 @@ Specialties: Clear aligners, Braces, Bite correction
     slug: 'ja/emergency-dentist-myeongdong',
     lang: 'ja', heroEmoji: '🚨',
     title: '明洞の緊急歯科｜当日対応・外国人OK｜ハッピーイェイン歯科',
-    metaDesc: '明洞で急な歯のトラブル？ハッピーイェイン歯科は会賢駅徒歩2分。歯が折れた・被せ物が取れた・激しい歯痛に当日対応。予約不要・外国人歓迎・日本語案内あり。',
+    metaDesc: '明洞で急な歯のトラブル？ハッピーイェイン歯科は会賢駅徒歩6分。歯が折れた・被せ物が取れた・激しい歯痛に当日対応。予約不要・外国人歓迎・日本語案内あり。',
     h1: '明洞エリアの緊急歯科治療',
     keywords: '明洞 歯医者 緊急, ソウル 歯科 日本語, 明洞 歯が折れた, 韓国 歯医者 外国人, ソウル 歯科 当日',
-    introParagraph: `ソウル旅行中に<strong>歯のトラブル</strong>が起きてしまった方へ — <strong>ハッピーイェイン歯科</strong>は明洞の中心、会賢駅1番出口から徒歩2分の場所にあります。<strong>予約なしの当日治療</strong>に対応しており、旅行中の急な歯の痛み、歯の欠け、被せ物の脱離などを迅速に治療いたします。`,
+    introParagraph: `ソウル旅行中に<strong>歯のトラブル</strong>が起きてしまった方へ — <strong>ハッピーイェイン歯科</strong>は明洞の中心、会賢駅から徒歩6分の場所にあります。<strong>予約なしの当日治療</strong>に対応しており、旅行中の急な歯の痛み、歯の欠け、被せ物の脱離などを迅速に治療いたします。`,
     sections: [
       { heading: '🦷 対応可能な緊急症状', content: `<ul>
 <li><strong>歯が折れた・欠けた</strong> — 食事中や転倒による破損</li>
@@ -301,7 +299,7 @@ Specialties: Clear aligners, Braces, Bite correction
 <li><strong>歯茎の腫れ・膿</strong> — 感染対策・抗生物質処方</li>
 <li><strong>親知らずの痛み</strong> — 診断・必要に応じて抜歯</li>
 </ul>` },
-      { heading: '💰 韓国の歯科治療費（日本よりお手頃！）', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
+      { heading: '💰 治療費の目安', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">治療内容</th><th style="padding:10px 12px;text-align:left;">費用（ウォン）</th><th style="padding:10px 12px;text-align:left;">日本円（目安）</th></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">緊急診察 + レントゲン</td><td style="padding:8px 12px;">₩30,000〜50,000</td><td style="padding:8px 12px;">約3,300〜5,500円</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">クラウン再接着</td><td style="padding:8px 12px;">₩50,000〜100,000</td><td style="padding:8px 12px;">約5,500〜11,000円</td></tr>
@@ -309,8 +307,8 @@ Specialties: Clear aligners, Braces, Bite correction
 <tr><td style="padding:8px 12px;">根管治療</td><td style="padding:8px 12px;">₩200,000〜400,000</td><td style="padding:8px 12px;">約22,000〜44,000円</td></tr>
 </table>` },
       { heading: '📍 アクセス', content: `<p><strong>${CLINIC.address.ja}</strong></p>
-<p>🚇 <strong>会賢（フェヒョン）駅</strong> 1番出口 徒歩2分（4号線）</p>
-<p>🚇 <strong>明洞駅</strong> 5番出口 徒歩5分</p>
+<p>🚇 <strong>会賢（フェヒョン）駅</strong> 徒歩6分（4号線）</p>
+<p>🚇 <strong>明洞駅</strong> 3番出口 徒歩8分</p>
 <p>📞 <a href="tel:${CLINIC.intlTel}" style="color:#F7BA18;font-weight:700;">${CLINIC.intlTel}</a></p>` },
       { heading: '🏥 当院の特徴', content: `<ul>
 <li>✅ 慶熙大学校・延世大学校で研鑽を積んだ専門医チーム</li>
@@ -338,7 +336,7 @@ Specialties: Clear aligners, Braces, Bite correction
     metaDesc: 'ソウル旅行中に歯が折れてしまった？明洞近くのハッピーイェイン歯科で当日修復可能。コンポジットボンディング、仮歯、応急処置。外国人対応。',
     h1: 'ソウルで歯が折れた？当日修復します',
     keywords: 'ソウル 歯 折れた, 韓国 歯 欠けた 旅行, 明洞 歯科 修復, ソウル 歯 応急処置',
-    introParagraph: `韓国料理の<strong>チキンの骨</strong>を噛んでしまった、明洞の石畳で転んでしまった — 旅行中に<strong>歯が折れる</strong>のは珍しいことではありません。ハッピーイェイン歯科は会賢駅から徒歩2分、<strong>当日中に応急修復</strong>が可能です。`,
+    introParagraph: `韓国料理の<strong>チキンの骨</strong>を噛んでしまった、明洞の石畳で転んでしまった — 旅行中に<strong>歯が折れる</strong>のは珍しいことではありません。ハッピーイェイン歯科は会賢駅から徒歩6分、<strong>当日中に応急修復</strong>が可能です。`,
     sections: [
       { heading: '🔍 歯の損傷の種類と治療法', content: `<ul>
 <li><strong>小さな欠け</strong> — コンポジットボンディング（約30分、₩80,000〜）</li>
@@ -354,7 +352,7 @@ Specialties: Clear aligners, Braces, Bite correction
 <li><strong>すぐにお越しください</strong> — 📞 <a href="tel:${CLINIC.intlTel}" style="color:#F7BA18;">${CLINIC.intlTel}</a></li>
 </ol>` },
       { heading: '📍 アクセス情報', content: `<p><strong>${CLINIC.address.ja}</strong></p>
-<p>🚇 会賢駅1番出口 徒歩2分 · 明洞駅 徒歩5分</p>` }
+<p>🚇 会賢駅 徒歩6分 · 明洞駅 徒歩8分</p>` }
     ],
     faq: [
       { q: '折れた歯は1回の通院で治りますか？', a: 'はい、小さな欠けはコンポジットボンディングで約30分で修復できます。大きな破損は仮歯を即日装着します。' },
@@ -370,10 +368,10 @@ Specialties: Clear aligners, Braces, Bite correction
     slug: 'zh/emergency-dentist-myeongdong',
     lang: 'zh', heroEmoji: '🚨',
     title: '明洞紧急牙科｜当天治疗・外国人欢迎｜幸福艺人牙科',
-    metaDesc: '在明洞遇到牙齿急症？幸福艺人牙科距会贤站步行2分钟。牙齿断裂、牙冠脱落、剧烈牙痛当天处理。无需预约、外国人友好、价格实惠。',
+    metaDesc: '在明洞遇到牙齿急症？幸福艺人牙科距会贤站步行6分钟。牙齿断裂、牙冠脱落、剧烈牙痛当天处理。无需预约、外国人友好。',
     h1: '明洞地区紧急牙科治疗',
     keywords: '明洞 牙科 急诊, 首尔 牙医 中文, 明洞 牙齿断了, 韩国 牙科 外国人, 首尔 牙科 当天',
-    introParagraph: `在首尔旅游时突然<strong>牙齿出问题</strong>？别担心——<strong>幸福艺人牙科</strong>位于明洞中心地带，距会贤站1号出口仅2分钟步行路程。我们提供<strong>当天紧急牙科治疗</strong>，无需预约，外国人欢迎。无论是吃烤肉时牙齿断裂、牙冠脱落还是突然剧烈牙痛，我们都能<strong>当天解决</strong>。`,
+    introParagraph: `在首尔旅游时突然<strong>牙齿出问题</strong>？别担心——<strong>幸福艺人牙科</strong>位于明洞中心地带，距会贤站6分钟步行路程。我们提供<strong>当天紧急牙科治疗</strong>，无需预约，外国人欢迎。无论是吃烤肉时牙齿断裂、牙冠脱落还是突然剧烈牙痛，我们都能<strong>当天解决</strong>。`,
     sections: [
       { heading: '🦷 可处理的紧急症状', content: `<ul>
 <li><strong>牙齿断裂/碎裂</strong> — 进食或意外导致的损伤</li>
@@ -383,7 +381,7 @@ Specialties: Clear aligners, Braces, Bite correction
 <li><strong>牙龈肿胀/脓肿</strong> — 感染控制、抗生素处方</li>
 <li><strong>智齿疼痛</strong> — 诊断及必要时拔除</li>
 </ul>` },
-      { heading: '💰 韩国牙科治疗费用（比中国更实惠！）', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
+      { heading: '💰 治疗费用参考', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">治疗项目</th><th style="padding:10px 12px;text-align:left;">费用（韩元）</th><th style="padding:10px 12px;text-align:left;">人民币（参考）</th></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">急诊检查 + X光</td><td style="padding:8px 12px;">₩30,000~50,000</td><td style="padding:8px 12px;">约150~250元</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">牙冠重新粘合</td><td style="padding:8px 12px;">₩50,000~100,000</td><td style="padding:8px 12px;">约250~500元</td></tr>
@@ -391,8 +389,8 @@ Specialties: Clear aligners, Braces, Bite correction
 <tr><td style="padding:8px 12px;">根管治疗</td><td style="padding:8px 12px;">₩200,000~400,000</td><td style="padding:8px 12px;">约1,000~2,000元</td></tr>
 </table>` },
       { heading: '📍 交通指南', content: `<p><strong>${CLINIC.address.zh}</strong></p>
-<p>🚇 <strong>会贤站</strong> 1号出口 步行2分钟（4号线）</p>
-<p>🚇 <strong>明洞站</strong> 5号出口 步行5分钟</p>
+<p>🚇 <strong>会贤站</strong> 步行6分钟（4号线）</p>
+<p>🚇 <strong>明洞站</strong> 3号出口 步行8分钟</p>
 <p>📞 <a href="tel:${CLINIC.intlTel}" style="color:#F7BA18;font-weight:700;">${CLINIC.intlTel}</a></p>` },
       { heading: '🏥 为什么选择我们？', content: `<ul>
 <li>✅ 庆熙大学·延世大学背景的专科医生团队</li>
@@ -420,7 +418,7 @@ Specialties: Clear aligners, Braces, Bite correction
     metaDesc: '在首尔旅游时牙齿断裂？明洞附近的幸福艺人牙科提供当天修复服务。树脂修复、临时牙冠、紧急拔牙。外国人友好，价格透明。',
     h1: '首尔旅行中牙齿碎了？当天修复',
     keywords: '首尔 牙齿碎了, 韩国 牙断了 旅游, 明洞 牙科 修复, 首尔 牙齿 急诊',
-    introParagraph: `在韩国旅行中咬到<strong>炸鸡骨头</strong>、在明洞街头不小心摔倒——旅途中<strong>牙齿断裂</strong>并不罕见。幸福艺人牙科距会贤站仅步行2分钟，可以<strong>当天完成应急修复</strong>。`,
+    introParagraph: `在韩国旅行中咬到<strong>炸鸡骨头</strong>、在明洞街头不小心摔倒——旅途中<strong>牙齿断裂</strong>并不罕见。幸福艺人牙科距会贤站步行6分钟，可以<strong>当天完成应急修复</strong>。`,
     sections: [
       { heading: '🔍 牙齿损伤类型与治疗方案', content: `<ul>
 <li><strong>小缺口</strong> — 树脂修复（约30分钟，₩80,000起）</li>
@@ -436,7 +434,7 @@ Specialties: Clear aligners, Braces, Bite correction
 <li><strong>尽快来院</strong> — 📞 <a href="tel:${CLINIC.intlTel}" style="color:#F7BA18;">${CLINIC.intlTel}</a></li>
 </ol>` },
       { heading: '📍 交通信息', content: `<p><strong>${CLINIC.address.zh}</strong></p>
-<p>🚇 会贤站1号出口步行2分钟 · 明洞站步行5分钟</p>` }
+<p>🚇 会贤站步行6分钟 · 明洞站步行8分钟</p>` }
     ],
     faq: [
       { q: '断牙可以一次治好吗？', a: '可以！小的缺口用树脂修复约30分钟。大的断裂当天安装临时牙冠。' },
@@ -506,8 +504,7 @@ export function renderForeignSeoPage(slug: string): string | null {
     "geo": { "@type": "GeoCoordinates", "latitude": CLINIC.coords.lat, "longitude": CLINIC.coords.lng },
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Thursday","Friday"], "opens": "09:30", "closes": "18:30" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:30", "closes": "20:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "14:00" }
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:30", "closes": "20:00" }
     ],
     "availableLanguage": [
       { "@type": "Language", "name": "Korean" },
@@ -854,8 +851,7 @@ export function foreignEmergencyIndexPage(): string {
     "geo": { "@type": "GeoCoordinates", "latitude": 37.566849, "longitude": 126.979398 },
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Thursday","Friday"], "opens": "09:30", "closes": "18:30" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:30", "closes": "20:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "14:00" }
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:30", "closes": "20:00" }
     ],
     "availableLanguage": [{ "@type": "Language", "name": "Korean" }, { "@type": "Language", "name": "English" }],
     "medicalSpecialty": ["Dentistry", "Emergency Medicine"]

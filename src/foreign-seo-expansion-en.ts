@@ -18,7 +18,7 @@ export const EXPANSION_EN_PAGES: ForeignPage[] = [
     metaDesc: 'Wisdom tooth pain in Seoul? Happy Yein Dental offers same-day wisdom tooth extraction near Myeongdong. Impacted, infected, or painful wisdom teeth treated by board-certified specialist dentists.',
     h1: 'Wisdom Tooth Extraction in Seoul',
     keywords: 'wisdom tooth extraction seoul, wisdom tooth removal korea, impacted wisdom tooth myeongdong, wisdom teeth pain seoul tourist, oral surgery korea foreigner',
-    introParagraph: `A <strong>painful wisdom tooth</strong> can turn your Seoul trip into a nightmare. Whether it's suddenly flaring up or you've been putting off extraction back home, <strong>Happy Yein Dental Clinic</strong> offers same-day wisdom tooth assessment and extraction. Our board-certified specialists, trained at <strong>Kyung Hee University and Yonsei University</strong>, perform hundreds of extractions yearly — including difficult <strong>impacted wisdom teeth</strong>. Located 2 minutes from Hoehyeon Station in Myeongdong.`,
+    introParagraph: `A <strong>painful wisdom tooth</strong> can turn your Seoul trip into a nightmare. Whether it's suddenly flaring up or you've been putting off extraction back home, <strong>Happy Yein Dental Clinic</strong> offers same-day wisdom tooth assessment and extraction. Our board-certified specialists, trained at <strong>Kyung Hee University and Yonsei University</strong>, perform hundreds of extractions yearly — including difficult <strong>impacted wisdom teeth</strong>. Located 6 minutes from Hoehyeon Station in Myeongdong.`,
     sections: [
       { heading: '🔍 Do You Need Wisdom Tooth Extraction?', content: `<ul>
 <li><strong>Pain or swelling</strong> at the back of your jaw</li>
@@ -41,8 +41,7 @@ export const EXPANSION_EN_PAGES: ForeignPage[] = [
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Simple extraction</td><td style="padding:8px 12px;">₩100,000 – ₩200,000</td><td style="padding:8px 12px;">$75 – $150</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Surgical extraction (impacted)</td><td style="padding:8px 12px;">₩200,000 – ₩400,000</td><td style="padding:8px 12px;">$150 – $300</td></tr>
 <tr><td style="padding:8px 12px;">CT scan + consultation</td><td style="padding:8px 12px;">₩50,000 – ₩80,000</td><td style="padding:8px 12px;">$37 – $60</td></tr>
-</table>
-<p style="font-size:0.85rem;color:#aaa;">Compare: US wisdom tooth extraction costs $300–$800+ per tooth. Korea is 60-70% cheaper!</p>` },
+</table>` },
       { heading: '✈️ Can I Fly After Wisdom Tooth Extraction?', content: `<p>This is the #1 question from tourists:</p>
 <ul>
 <li><strong>Simple extraction</strong> — You can fly after 24-48 hours in most cases</li>
@@ -51,7 +50,7 @@ export const EXPANSION_EN_PAGES: ForeignPage[] = [
 </ul>
 <p>If you're flying the same day, we'll discuss timing with you and provide special aftercare instructions.</p>` },
       { heading: '📍 Location — Myeongdong Area', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min walk | 🚇 Myeongdong Station — 5 min walk</p>
+<p>🚇 Hoehyeon Station — 6 min walk | 🚇 Myeongdong Station — 8 min walk</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
@@ -70,20 +69,20 @@ export const EXPANSION_EN_PAGES: ForeignPage[] = [
     slug: 'teeth-whitening-myeongdong',
     lang: 'en', heroEmoji: '✨',
     title: 'Teeth Whitening in Myeongdong Seoul — Professional In-Office, 1 Hour',
-    metaDesc: 'Get professional teeth whitening in Myeongdong, Seoul. In-office whitening done in 1 hour. K-beauty smile upgrade! Affordable prices, walk-in welcome. Happy Yein Dental near Hoehyeon Station.',
+    metaDesc: 'Get professional teeth whitening in Myeongdong, Seoul. In-office whitening done in 1 hour. K-beauty smile upgrade! Walk-in welcome. Happy Yein Dental near Hoehyeon Station.',
     h1: 'Teeth Whitening in Myeongdong — K-Beauty Smile Upgrade',
     keywords: 'teeth whitening myeongdong, teeth whitening seoul, professional whitening korea, k-beauty teeth whitening, dental whitening tourist seoul, zoom whitening korea',
-    introParagraph: `You came to Seoul for K-beauty — now <strong>complete the look with a brighter smile</strong>! Professional teeth whitening at <strong>Happy Yein Dental Clinic</strong> takes just <strong>1 hour</strong> and delivers results 4-8 shades whiter. Located in Myeongdong, the K-beauty capital — upgrade your smile between shopping and sightseeing. Walk-in friendly, no appointment needed.`,
+    introParagraph: `You came to Seoul for K-beauty — now <strong>complete the look with a brighter smile</strong>! Professional teeth whitening at <strong>Happy Yein Dental Clinic</strong> takes about <strong>1 hour</strong>. Results vary by individual. Located in Myeongdong, the K-beauty capital — upgrade your smile between shopping and sightseeing. Walk-in friendly, no appointment needed.`,
     sections: [
       { heading: '💎 Our Whitening Options', content: `<div style="display:grid;gap:12px;">
 <div style="background:rgba(247,186,24,0.04);border:1px solid rgba(247,186,24,0.12);padding:16px;border-radius:12px;">
-<strong style="color:#F7BA18;">⚡ Express Whitening</strong> — 30 min, 2-4 shades<br>
-Perfect if you're short on time. Quick application, immediate results.<br>
+<strong style="color:#F7BA18;">⚡ Express Whitening</strong> — 30 min<br>
+For when you're short on time. Quick application.<br>
 <span style="color:#F7BA18;font-weight:700;">₩150,000 (~$112 USD)</span>
 </div>
 <div style="background:rgba(247,186,24,0.04);border:1px solid rgba(247,186,24,0.12);padding:16px;border-radius:12px;">
-<strong style="color:#F7BA18;">✨ Premium Whitening</strong> — 60 min, 4-8 shades<br>
-Full professional whitening with LED activation. Maximum whitening effect.<br>
+<strong style="color:#F7BA18;">✨ Premium Whitening</strong> — 60 min<br>
+Full professional whitening with LED activation.<br>
 <span style="color:#F7BA18;font-weight:700;">₩300,000 (~$225 USD)</span>
 </div>
 <div style="background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);padding:16px;border-radius:12px;">
@@ -93,7 +92,6 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 </div>
 </div>` },
       { heading: '🌟 Why Seoul for Teeth Whitening?', content: `<ul>
-<li><strong>60-80% cheaper</strong> than US/UK/Australia (US average: $500-$1,000+)</li>
 <li><strong>Same professional-grade products</strong> — we use the same whitening agents used worldwide</li>
 <li><strong>Done in 1 hour</strong> — fit it between Myeongdong shopping and Namdaemun Market</li>
 <li><strong>Instagram-worthy results</strong> — thousands of tourists whiten their teeth while visiting Korea</li>
@@ -113,13 +111,13 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <li>Not recommended if you have unfilled cavities (we'll check first)</li>
 </ul>` },
       { heading: '📍 Location & Walk-In', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min | In the heart of Myeongdong K-beauty district</p>
+<p>🚇 Hoehyeon Station — 6 min | In the heart of Myeongdong K-beauty district</p>
 <p>No appointment needed — walk in and ask about same-day whitening!</p>` }
     ],
     faq: [
       { q: 'How long does teeth whitening take?', a: 'Express whitening takes 30 minutes, premium whitening takes about 1 hour. You can walk in and get it done between shopping!' },
-      { q: 'Is teeth whitening in Korea safe?', a: 'Absolutely. We use the same FDA-approved whitening agents used worldwide, applied by licensed dentists. Professional whitening is much safer than DIY kits.' },
-      { q: 'How many shades whiter will my teeth get?', a: 'Typically 4-8 shades whiter with premium whitening. Results depend on your original shade and tooth condition. We\'ll show you a shade guide before starting.' },
+      { q: 'Is teeth whitening in Korea safe?', a: 'We use the same FDA-approved whitening agents used worldwide, applied by licensed dentists. Professional whitening is much safer than DIY kits.' },
+      { q: 'How many shades whiter will my teeth get?', a: 'Results vary by individual and depend on your original shade and tooth condition. We\'ll show you a shade guide before starting.' },
       { q: 'Can I eat Korean BBQ after whitening?', a: 'We recommend waiting 48 hours before eating heavily pigmented foods like kimchi, gochujang, or drinking coffee. Plain rice, tofu, and light foods are fine immediately after.' }
     ],
     ctaText: 'Get Your K-Beauty Smile Today',
@@ -131,11 +129,11 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
   {
     slug: 'dental-checkup-cleaning-seoul',
     lang: 'en', heroEmoji: '🔍',
-    title: 'Dental Check-Up & Cleaning in Seoul — Affordable for Tourists',
+    title: 'Dental Check-Up & Cleaning in Seoul — For Tourists & Expats',
     metaDesc: 'Get a comprehensive dental check-up and professional cleaning in Seoul near Myeongdong. Digital X-ray included, from ₩50,000. Walk-in welcome, English-speaking dentist. Happy Yein Dental.',
     h1: 'Dental Check-Up & Professional Cleaning in Seoul',
-    keywords: 'dental checkup seoul tourist, teeth cleaning korea, dental scaling myeongdong, affordable dental exam seoul, preventive dentistry korea foreigner',
-    introParagraph: `Smart travelers take advantage of Korea's <strong>incredibly affordable dental care</strong>. A comprehensive dental check-up with professional cleaning at <strong>Happy Yein Dental Clinic</strong> costs a fraction of what you'd pay back home — and you get <strong>state-of-the-art diagnostics</strong> including digital X-rays and CT scanning. Located in Myeongdong, perfect for a quick health stop during your Seoul trip.`,
+    keywords: 'dental checkup seoul tourist, teeth cleaning korea, dental scaling myeongdong, preventive dentistry korea foreigner',
+    introParagraph: `<strong>Happy Yein Dental Clinic</strong> offers a comprehensive dental check-up with professional cleaning, with diagnostics including <strong>digital X-rays and CT scanning</strong>. Located in Myeongdong, for a quick health stop during your Seoul trip.`,
     sections: [
       { heading: '📋 What\'s Included', content: `<ul>
 <li><strong>Comprehensive oral examination</strong> — teeth, gums, bite, jaw joint</li>
@@ -146,30 +144,28 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <li><strong>Polishing</strong> — smooth, clean tooth surfaces</li>
 <li><strong>Written report in English</strong> — take it home for your regular dentist</li>
 </ul>` },
-      { heading: '💰 Check-Up Pricing — Seriously Affordable', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
+      { heading: '💰 Check-Up Pricing', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Service</th><th style="padding:10px 12px;text-align:left;">Cost (KRW)</th><th style="padding:10px 12px;text-align:left;">Approx. USD</th></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Consultation + panoramic X-ray</td><td style="padding:8px 12px;">₩30,000 – ₩50,000</td><td style="padding:8px 12px;">$22 – $37</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Professional scaling (cleaning)</td><td style="padding:8px 12px;">₩50,000 – ₩100,000</td><td style="padding:8px 12px;">$37 – $75</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">CT scan (3D, if needed)</td><td style="padding:8px 12px;">₩50,000 – ₩100,000</td><td style="padding:8px 12px;">$37 – $75</td></tr>
 <tr><td style="padding:8px 12px;"><strong>Complete check-up + cleaning package</strong></td><td style="padding:8px 12px;"><strong>₩80,000 – ₩150,000</strong></td><td style="padding:8px 12px;"><strong>$60 – $112</strong></td></tr>
-</table>
-<p style="font-size:0.85rem;color:#aaa;">US average: Check-up + cleaning = $200-$400. You save 60-70% in Korea!</p>` },
+</table>` },
       { heading: '💡 Why Get a Check-Up in Seoul?', content: `<ul>
-<li>🦷 Catch cavities before they become expensive emergencies at home</li>
-<li>💰 Save money — same quality for a fraction of the price</li>
-<li>🏥 Access advanced diagnostics (CT, digital X-ray) often not included in basic check-ups elsewhere</li>
+<li>🦷 Catch cavities before they become emergencies</li>
+<li>🏥 CT and digital X-ray diagnostics available</li>
 <li>📄 Get a dental report to bring home — your dentist will appreciate the detailed records</li>
 <li>⏱️ Takes only 30-45 minutes — easy to fit into your travel schedule</li>
 </ul>` },
       { heading: '📍 Walk-In Friendly', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>Mon–Fri: 09:30–18:30 | Wed: 09:30–20:00 | Sat: 09:30–14:00</p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min | No appointment needed for check-ups</p>` }
+<p>Mon–Fri: 09:30–18:30 | Wed: 09:30–20:00 | Sat, Sun & holidays: Closed</p>
+<p>🚇 Hoehyeon Station — 6 min | No appointment needed for check-ups</p>` }
     ],
     faq: [
       { q: 'How long does a dental check-up and cleaning take?', a: 'About 30-45 minutes for a complete check-up with cleaning. If additional X-rays or CT scan are needed, add 10-15 minutes.' },
       { q: 'Can I get a dental report in English?', a: 'Yes! We provide written findings and X-ray images that you can share with your dentist back home.' },
       { q: 'Do I need to fast before a dental check-up?', a: 'No fasting needed. Just brush your teeth normally before your visit.' },
-      { q: 'What if you find cavities during the check-up?', a: 'We\'ll explain what we found, show you on the X-ray, and discuss treatment options with pricing. You can choose to treat it here (often much cheaper than back home) or take the report to your regular dentist.' }
+      { q: 'What if you find cavities during the check-up?', a: 'We\'ll explain what we found, show you on the X-ray, and discuss treatment options with pricing. You can choose to treat it here or take the report to your regular dentist.' }
     ],
     ctaText: 'Book a Check-Up Today',
     ctaSubtext: 'Full exam + cleaning from ₩80,000 · Walk-in welcome',
@@ -180,11 +176,11 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
   {
     slug: 'dental-implant-seoul-korea',
     lang: 'en', heroEmoji: '🔩',
-    title: 'Dental Implants in Seoul Korea — World-Class, 50% Cheaper Than US',
+    title: 'Dental Implants in Seoul, Korea — From ₩1,200,000 per Tooth',
     metaDesc: 'Dental implants in Seoul, Korea from ₩1,200,000 ($900). Board-certified Integrated Dentistry specialist (PhD). Osstem, Straumann, Nobel Biocare available. Happy Yein Dental Myeongdong.',
-    h1: 'Dental Implants in Seoul — World-Class at Half the Price',
-    keywords: 'dental implant seoul, dental implant korea cost, tooth implant myeongdong, osstem implant korea, dental implant tourism korea, best implant dentist seoul',
-    introParagraph: `Korea is the <strong>world's #1 dental implant market</strong> — and for good reason. Korean dentists place more implants per capita than any other country, meaning unmatched expertise. At <strong>Happy Yein Dental Clinic</strong>, our implant dentist, a board-certified specialist trained at <strong>Kyung Hee University</strong>, has placed thousands of implants. We use premium systems (Osstem, Straumann, Nobel Biocare) at prices <strong>50-70% lower than the US or Europe</strong>.`,
+    h1: 'Dental Implants in Seoul — Implant Options & Fees',
+    keywords: 'dental implant seoul, dental implant korea cost, tooth implant myeongdong, osstem implant korea, dental implant tourism korea',
+    introParagraph: `At <strong>Happy Yein Dental Clinic</strong>, our implant dentist, a board-certified specialist trained at <strong>Kyung Hee University</strong>, has placed thousands of implants. We use Osstem, Straumann and Nobel Biocare implant systems.`,
     sections: [
       { heading: '💎 Implant Options & Pricing', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Implant System</th><th style="padding:10px 12px;text-align:left;">Cost per Tooth (KRW)</th><th style="padding:10px 12px;text-align:left;">Approx. USD</th></tr>
@@ -192,14 +188,11 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Straumann (Swiss)</td><td style="padding:8px 12px;">₩1,800,000 – ₩2,200,000</td><td style="padding:8px 12px;">$1,350 – $1,650</td></tr>
 <tr><td style="padding:8px 12px;">Nobel Biocare (Swedish)</td><td style="padding:8px 12px;">₩2,000,000 – ₩2,500,000</td><td style="padding:8px 12px;">$1,500 – $1,875</td></tr>
 </table>
-<p style="font-size:0.85rem;color:#aaa;">US average: $3,000–$6,000 per implant. UK: £2,000–£3,500. Australia: AUD $4,000–$6,000.</p>
 <p><strong>Price includes:</strong> implant fixture + abutment + crown + CT scan + all follow-up visits.</p>` },
       { heading: '🏆 Why Korea for Dental Implants?', content: `<ul>
-<li><strong>#1 in the world</strong> for implant volume — Korean dentists have unmatched experience</li>
 <li><strong>Osstem is Korean</strong> — the world's 3rd largest implant manufacturer, born here</li>
 <li><strong>Latest technology</strong> — CT-guided surgery, digital planning, immediate loading available</li>
 <li><strong>Board-certified specialists</strong> — trained at Kyung Hee University and Yonsei University</li>
-<li><strong>50-70% cost savings</strong> — even including flights and hotel, you save thousands</li>
 </ul>` },
       { heading: '📅 Treatment Timeline for Tourists', content: `<p>Implant treatment typically requires <strong>2 visits to Seoul</strong>:</p>
 <div style="display:grid;gap:12px;">
@@ -214,14 +207,14 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 </div>
 <p style="margin-top:12px;"><strong>Same-day implant</strong> (immediate loading) may be possible for select cases — ask during consultation.</p>` },
       { heading: '📍 Located in Myeongdong — Easy Access', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min walk | Close to major hotels and tourist areas</p>
+<p>🚇 Hoehyeon Station — 6 min walk | Close to major hotels and tourist areas</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
       { q: 'Can I get a dental implant during a short trip to Seoul?', a: 'The implant placement (surgery) takes about 1-2 hours and can be done on day 1. However, the final crown is placed after 3-6 months of healing. Plan for 2 trips to Seoul, or ask about same-day immediate loading options.' },
-      { q: 'Which implant brand do you recommend?', a: 'For most patients, Osstem offers excellent quality at the best value. For premium cases, Straumann or Nobel Biocare are available. Our doctors will recommend the best option based on your bone condition and needs.' },
+      { q: 'Which implant brand do you recommend?', a: 'Many patients choose Osstem. Straumann or Nobel Biocare are also available. Our doctors will recommend an option based on your bone condition and needs.' },
       { q: 'Is dental implant surgery painful?', a: 'The surgery is done under local anesthesia — you won\'t feel pain during the procedure. Post-surgery discomfort is mild and managed with painkillers for 2-3 days.' },
-      { q: 'Do you offer full-mouth implant reconstruction?', a: 'Yes! Our director, Dr. Han, specializes in full-mouth rehabilitation. All-on-4 and All-on-6 solutions are available at significantly lower costs than Western countries.' }
+      { q: 'Do you offer full-mouth implant reconstruction?', a: 'Yes! Our director, Dr. Han, specializes in full-mouth rehabilitation. All-on-4 and All-on-6 solutions are available.' }
     ],
     ctaText: 'Get a Free Implant Consultation',
     ctaSubtext: 'CT scan · Treatment plan · Cost estimate — in one visit',
@@ -233,21 +226,18 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
     slug: 'dental-veneers-seoul-korea',
     lang: 'en', heroEmoji: '😁',
     title: 'Dental Veneers in Seoul Korea — Celebrity Smile from ₩500,000',
-    metaDesc: 'Get porcelain veneers in Seoul, Korea at 50-70% less than US prices. Natural-looking, custom-made veneers by board-certified specialists. Perfect for dental tourists. Happy Yein Dental.',
+    metaDesc: 'Get porcelain veneers in Seoul, Korea from ₩500,000 per tooth. Natural-looking, custom-made veneers by board-certified specialists. Perfect for dental tourists. Happy Yein Dental.',
     h1: 'Dental Veneers in Seoul — Your Celebrity Smile Awaits',
     keywords: 'dental veneers seoul, porcelain veneers korea, laminate veneers myeongdong, smile makeover korea, cosmetic dentistry seoul tourist, veneer cost korea',
-    introParagraph: `K-pop stars, K-drama actors, and now YOU — get the <strong>perfect Korean celebrity smile</strong> with porcelain veneers at <strong>Happy Yein Dental Clinic</strong>. Veneers in Korea cost <strong>50-70% less than in the US or UK</strong>, with the same premium materials and craftsmanship. Our cosmetic dentists design natural-looking, beautiful smiles customized to your face shape and preferences.`,
+    introParagraph: `K-pop stars, K-drama actors, and now YOU — get the <strong>perfect Korean celebrity smile</strong> with porcelain veneers at <strong>Happy Yein Dental Clinic</strong>. Our cosmetic dentists design natural-looking, beautiful smiles customized to your face shape and preferences.`,
     sections: [
       { heading: '💎 Veneer Options', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Type</th><th style="padding:10px 12px;text-align:left;">Cost per Tooth</th><th style="padding:10px 12px;text-align:left;">Duration</th></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Composite veneer (direct)</td><td style="padding:8px 12px;">₩200,000 – ₩350,000 (~$150-$260)</td><td style="padding:8px 12px;">Same-day, 1 visit</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Porcelain veneer (traditional)</td><td style="padding:8px 12px;">₩500,000 – ₩800,000 (~$375-$600)</td><td style="padding:8px 12px;">2 visits, 5-7 days</td></tr>
 <tr><td style="padding:8px 12px;">Minimal prep / no-prep veneer</td><td style="padding:8px 12px;">₩600,000 – ₩1,000,000 (~$450-$750)</td><td style="padding:8px 12px;">2 visits, 5-7 days</td></tr>
-</table>
-<p style="font-size:0.85rem;color:#aaa;">US porcelain veneers: $1,500–$3,000 per tooth. UK: £500–£1,000. You save 50-70%!</p>` },
+</table>` },
       { heading: '🌟 Why Veneers in Korea?', content: `<ul>
-<li>🎬 <strong>K-beauty standard</strong> — Korean labs create the most natural-looking veneers in Asia</li>
-<li>💰 <strong>Huge savings</strong> — 8 veneers in Korea = cost of 2-3 veneers in the US</li>
 <li>🔬 <strong>Advanced technology</strong> — digital smile design, shade matching, same-day temporaries</li>
 <li>👨‍⚕️ <strong>Expert cosmetic dentists</strong> — board-certified, trained at Kyung Hee and Yonsei Universities</li>
 <li>📸 <strong>Instagram-worthy results</strong> — perfect for before/after photos!</li>
@@ -278,32 +268,25 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
   {
     slug: 'dental-cost-korea-vs-usa-guide',
     lang: 'en', heroEmoji: '💰',
-    title: 'Dental Cost in Korea vs USA/UK/Australia — 2026 Price Comparison',
-    metaDesc: 'Complete dental cost comparison: Korea vs USA, UK, Australia. See how much you can save on implants, crowns, whitening, root canals in Seoul. Updated 2026 prices. Happy Yein Dental Myeongdong.',
-    h1: 'Dental Costs in Korea vs USA/UK/Australia — Full 2026 Price Guide',
-    keywords: 'dental cost korea, dentist price korea vs usa, dental tourism korea cost, cheap dental care seoul, dental treatment price comparison korea, dental implant cost korea vs us',
-    introParagraph: `Everyone's heard that dental care in Korea is cheap — but <strong>how much cheaper?</strong> This comprehensive guide compares real 2026 prices across Korea, the US, UK, and Australia. Spoiler: you can <strong>save 50-80%</strong> on most treatments at <strong>Happy Yein Dental Clinic</strong> in Myeongdong, Seoul — even without Korean health insurance.`,
+    title: 'Dental Fees in Seoul, Korea — 2026 Fee Guide | Happy Yein Dental',
+    metaDesc: 'Self-pay dental fee guide from Happy Yein Dental Clinic in Myeongdong, Seoul: check-ups, cleaning, fillings, root canals, crowns, implants, whitening. Updated June 2026.',
+    h1: 'Dental Fees in Seoul, Korea — 2026 Fee Guide',
+    keywords: 'dental cost korea, dentist price seoul, dental tourism korea cost, dental fee guide korea, dental implant cost korea',
+    introParagraph: `This guide lists approximate 2026 self-pay fees at <strong>Happy Yein Dental Clinic</strong> in Myeongdong, Seoul, for patients without Korean health insurance. You receive a written estimate before any treatment begins.`,
     sections: [
-      { heading: '📊 Complete Price Comparison Table', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.85rem;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 8px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Treatment</th><th style="padding:10px 8px;text-align:center;">🇰🇷 Korea</th><th style="padding:10px 8px;text-align:center;">🇺🇸 USA</th><th style="padding:10px 8px;text-align:center;">🇬🇧 UK</th><th style="padding:10px 8px;text-align:center;">🇦🇺 Australia</th></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Check-up + X-ray</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$22-37</td><td style="padding:8px;text-align:center;">$150-300</td><td style="padding:8px;text-align:center;">£50-150</td><td style="padding:8px;text-align:center;">A$200-400</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Professional cleaning</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$37-75</td><td style="padding:8px;text-align:center;">$100-200</td><td style="padding:8px;text-align:center;">£50-100</td><td style="padding:8px;text-align:center;">A$150-300</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Composite filling</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$60-150</td><td style="padding:8px;text-align:center;">$200-500</td><td style="padding:8px;text-align:center;">£100-250</td><td style="padding:8px;text-align:center;">A$200-500</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Root canal</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$150-300</td><td style="padding:8px;text-align:center;">$700-1,500</td><td style="padding:8px;text-align:center;">£250-500</td><td style="padding:8px;text-align:center;">A$800-1,500</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Porcelain crown</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$225-450</td><td style="padding:8px;text-align:center;">$1,000-2,000</td><td style="padding:8px;text-align:center;">£400-800</td><td style="padding:8px;text-align:center;">A$1,200-2,000</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Dental implant</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$900-1,875</td><td style="padding:8px;text-align:center;">$3,000-6,000</td><td style="padding:8px;text-align:center;">£2,000-3,500</td><td style="padding:8px;text-align:center;">A$4,000-6,000</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Teeth whitening</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$112-225</td><td style="padding:8px;text-align:center;">$500-1,000</td><td style="padding:8px;text-align:center;">£200-500</td><td style="padding:8px;text-align:center;">A$500-1,000</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Porcelain veneer (per tooth)</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$375-600</td><td style="padding:8px;text-align:center;">$1,500-3,000</td><td style="padding:8px;text-align:center;">£500-1,000</td><td style="padding:8px;text-align:center;">A$1,200-2,500</td></tr>
-<tr><td style="padding:8px;">Wisdom tooth extraction</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$75-300</td><td style="padding:8px;text-align:center;">$300-800</td><td style="padding:8px;text-align:center;">£150-400</td><td style="padding:8px;text-align:center;">A$300-600</td></tr>
+      { heading: '📊 Fee Table (Self-Pay)', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.85rem;">
+<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 8px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Treatment</th><th style="padding:10px 8px;text-align:center;">Fee (approx. USD)</th></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Check-up + X-ray</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$22-37</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Professional cleaning</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$37-75</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Composite filling</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$60-150</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Root canal</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$150-300</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Porcelain crown</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$225-450</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Dental implant</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$900-1,875</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Teeth whitening</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$112-225</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Porcelain veneer (per tooth)</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$375-600</td></tr>
+<tr><td style="padding:8px;">Wisdom tooth extraction</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$75-300</td></tr>
 </table>
-<p style="font-size:0.8rem;color:#aaa;">* All prices approximate for self-pay patients. Korea prices based on Happy Yein Dental Clinic rates. Updated June 2026.</p>` },
-      { heading: '✈️ Is Dental Tourism to Korea Worth It?', content: `<p>Let's do the math for a common scenario — <strong>2 dental implants</strong>:</p>
-<div style="background:rgba(247,186,24,0.04);border:1px solid rgba(247,186,24,0.12);padding:20px;border-radius:12px;margin:12px 0;">
-<p><strong>In the USA:</strong> 2 implants × $4,500 = <span style="color:#ff6b6b;">$9,000</span></p>
-<p><strong>In Korea:</strong> 2 implants × $1,200 + flights ($800) + hotel 5 nights ($500) = <span style="color:#F7BA18;">$3,900</span></p>
-<p style="font-size:1.1rem;font-weight:700;color:#F7BA18;margin-top:12px;">💰 You save $5,100 — even including travel!</p>
-</div>
-<p>For bigger treatments (multiple implants, full-mouth rehab, smile makeover), the savings are even more dramatic.</p>` },
+<p style="font-size:0.8rem;color:#aaa;">* All prices approximate for self-pay patients, based on Happy Yein Dental Clinic rates. Updated June 2026.</p>` },
       { heading: '🏥 Why Happy Yein Dental?', content: `<ul>
 <li>✅ <strong>Board-certified specialist doctors</strong> — trained at Kyung Hee University and Yonsei University</li>
 <li>✅ <strong>CT scanner, surgical microscope, digital X-ray</strong> — advanced diagnostics</li>
@@ -316,8 +299,6 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
-      { q: 'Why is dental care so cheap in Korea?', a: 'Lower operating costs, government-regulated pricing for basic treatments, high competition among clinics, and a large dental materials manufacturing industry (Osstem, etc.) all contribute to lower prices — without sacrificing quality.' },
-      { q: 'Is the quality as good as in Western countries?', a: 'Korea consistently ranks among the top 5 countries globally for healthcare quality. Our doctors are board-certified specialists trained at Kyung Hee University and Yonsei University, and we use the same materials and equipment as top clinics worldwide.' },
       { q: 'Do I need to speak Korean to visit a dentist?', a: 'No! At Happy Yein Dental, we provide English-language assistance for consultations, treatment explanations, cost estimates, and aftercare instructions.' },
       { q: 'Can I use my travel insurance for dental treatment in Korea?', a: 'We provide detailed English receipts and documentation for insurance claims. Coverage depends on your specific policy — contact your insurer before treatment.' }
     ],
@@ -364,14 +345,13 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <li><strong>Submit your claim</strong> — send documents to your insurance within their deadline (usually 30-90 days)</li>
 </ol>
 <p><strong>💡 Pro tip:</strong> Take photos of all documents and email them to yourself as backup.</p>` },
-      { heading: '💰 Costs Are Affordable Even Without Insurance', content: `<p>Even if your insurance doesn't cover dental treatment, Korea's prices are extremely affordable:</p>
+      { heading: '💰 Costs Without Insurance', content: `<p>If your insurance doesn't cover dental treatment, these are our approximate self-pay costs:</p>
 <ul>
 <li>Emergency consultation + X-ray: ₩30,000–50,000 ($22–37 USD)</li>
 <li>Filling: ₩80,000–200,000 ($60–150 USD)</li>
 <li>Crown re-cementation: ₩50,000–100,000 ($37–75 USD)</li>
 <li>Root canal: ₩200,000–400,000 ($150–300 USD)</li>
-</ul>
-<p>Many patients find it's <strong>cheaper to pay out of pocket in Korea</strong> than to meet their insurance deductible back home!</p>` },
+</ul>` },
       { heading: '📍 Visit Us', content: `<p><strong>Happy Yein Dental Clinic — Myeongdong</strong></p>
 <p>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
@@ -380,7 +360,7 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
       { q: 'Do I need to pay upfront or can you bill my insurance directly?', a: 'In most cases, you pay at the clinic and submit documents to your insurance for reimbursement. Direct billing is not available for most international travel insurance policies.' },
       { q: 'How quickly can I get insurance documents?', a: 'We provide all documents (receipt, diagnosis letter, X-rays) on the day of treatment. No waiting period.' },
       { q: 'My insurance asks for specific forms — can you help?', a: 'Yes! Bring any forms your insurance company requires, and we\'ll help fill in the medical sections.' },
-      { q: 'What if my insurance denies the claim?', a: 'This is between you and your insurer. However, our detailed documentation in English maximizes your chance of successful claims. The medical necessity letter we provide helps justify emergency treatment.' }
+      { q: 'What if my insurance denies the claim?', a: 'This is between you and your insurer. However, we provide detailed documentation in English to support your claim. The medical necessity letter we provide helps justify emergency treatment.' }
     ],
     ctaText: 'Get Emergency Care + Insurance Docs',
     ctaSubtext: 'English receipts · Diagnosis letter · X-ray copies included',
@@ -390,38 +370,38 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
   {
     slug: 'saturday-dentist-myeongdong',
     lang: 'en', heroEmoji: '📅',
-    title: 'Saturday Dentist Near Myeongdong Seoul — Open Until 2PM',
-    metaDesc: 'Need a dentist on Saturday in Seoul? Happy Yein Dental is open Saturdays 09:30-14:00, near Myeongdong. Walk-in welcome, English-speaking staff, emergency and regular dental care available.',
-    h1: 'Saturday Dentist in Myeongdong — Open 09:30–14:00',
-    keywords: 'saturday dentist myeongdong, weekend dentist seoul, dentist open saturday seoul, dental care saturday korea, walk-in dentist saturday myeongdong',
-    introParagraph: `Most tourists are out <strong>shopping in Myeongdong on Saturday</strong> — and that's exactly when dental problems love to strike. Good news: <strong>Happy Yein Dental Clinic</strong> is open every Saturday from <strong>09:30 to 14:00</strong>. Walk-in welcome, English assistance available. Whether it's an emergency or you want to squeeze in a check-up between shopping trips, we've got you covered.`,
+    title: 'Saturday Dentist Near Myeongdong? Closed Sat — Open Weekdays',
+    metaDesc: 'Happy Yein Dental near Myeongdong is closed on Saturdays, Sundays and public holidays. Open Mon, Tue, Thu, Fri 09:30–18:30 and Wednesdays until 20:00.',
+    h1: 'Saturday Dentist in Myeongdong? We Are Closed on Saturdays',
+    keywords: 'saturday dentist myeongdong, dentist hours myeongdong, weekday dentist seoul, wednesday night dentist seoul, dental clinic hours myeongdong',
+    introParagraph: `Looking for a dentist in Myeongdong on a Saturday? Please note that <strong>Happy Yein Dental Clinic is closed on Saturdays, Sundays and public holidays</strong>. We are open <strong>Monday, Tuesday, Thursday and Friday 09:30–18:30</strong>, and on <strong>Wednesdays until 20:00</strong> (night clinic). Lunch break is 13:00–14:00.`,
     sections: [
       { heading: '⏰ Our Full Schedule', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Day</th><th style="padding:10px 12px;text-align:left;">Hours</th><th style="padding:10px 12px;text-align:left;">Note</th></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Monday, Tuesday, Thursday, Friday</td><td style="padding:8px 12px;">09:30 – 18:30</td><td style="padding:8px 12px;">Regular hours</td></tr>
 <tr style="background:rgba(247,186,24,0.04);"><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);"><strong>Wednesday</strong></td><td style="padding:8px 12px;"><strong>09:30 – 20:00</strong></td><td style="padding:8px 12px;color:#F7BA18;font-weight:700;">🌙 Night hours!</td></tr>
-<tr style="background:rgba(247,186,24,0.04);"><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);"><strong>Saturday</strong></td><td style="padding:8px 12px;"><strong>09:30 – 14:00</strong></td><td style="padding:8px 12px;color:#F7BA18;font-weight:700;">✅ Open!</td></tr>
+<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Saturday</td><td style="padding:8px 12px;">Closed</td><td style="padding:8px 12px;">—</td></tr>
 <tr><td style="padding:8px 12px;">Sunday & Holidays</td><td style="padding:8px 12px;">Closed</td><td style="padding:8px 12px;">—</td></tr>
-</table>` },
-      { heading: '🦷 Services Available on Saturday', content: `<ul>
+</table>
+<p>Lunch break: 13:00 – 14:00</p>` },
+      { heading: '🦷 Care Available on Weekdays & Wednesday Evenings', content: `<ul>
 <li>🚨 <strong>Emergency care</strong> — toothache, broken tooth, lost crown</li>
 <li>🔍 <strong>Check-up & cleaning</strong> — comprehensive exam with X-ray</li>
 <li>🦷 <strong>Fillings & restorations</strong> — composite fillings, temporary crowns</li>
 <li>✨ <strong>Teeth whitening</strong> — in-office whitening in 1 hour</li>
 <li>💊 <strong>Pain relief</strong> — medication and temporary treatment</li>
-</ul>
-<p>For complex procedures (implant surgery, extractions requiring CT), Saturday consultation + treatment planned for a weekday may be recommended.</p>` },
+</ul>` },
       { heading: '📍 Myeongdong Location', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min walk | Right next to Saturday shopping at Namdaemun Market & Myeongdong</p>
+<p>🚇 Hoehyeon Station — 6 min walk | Next to Namdaemun Market & Myeongdong</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
-      { q: 'Do I need an appointment for Saturday?', a: 'Walk-ins are welcome, especially for emergencies. For non-urgent care, calling ahead is helpful since Saturday hours are shorter (09:30-14:00).' },
-      { q: 'Is the Saturday dentist the same quality?', a: 'Absolutely — the same board-certified specialist doctors work on Saturdays. Same equipment, same quality.' },
-      { q: 'What if I have an emergency on Sunday?', a: 'We are closed on Sundays. For Sunday dental emergencies, Seoul has 24-hour emergency dental clinics. Call us on Monday or visit Saturday morning instead if possible.' }
+      { q: 'Are you open on Saturdays?', a: 'No. We are closed on Saturdays, Sundays and public holidays. We are open Monday, Tuesday, Thursday and Friday 09:30–18:30 and Wednesday 09:30–20:00, with a lunch break from 13:00 to 14:00.' },
+      { q: 'When can I visit if I am busy during the day?', a: 'Every Wednesday we run a night clinic until 20:00.' },
+      { q: 'What if I have a dental emergency on the weekend?', a: 'We are closed on Saturdays and Sundays. For weekend dental emergencies, Seoul has 24-hour emergency dental clinics. For follow-up care, call us on Monday.' }
     ],
-    ctaText: 'Visit Us This Saturday',
-    ctaSubtext: 'Open 09:30–14:00 · Walk-in welcome · Myeongdong',
+    ctaText: 'Visit Us on a Weekday',
+    ctaSubtext: 'Mon·Tue·Thu·Fri 09:30–18:30 · Wed until 20:00 · Closed Sat & Sun',
   },
 
   // ===== 9. WEDNESDAY NIGHT DENTIST =====
@@ -453,7 +433,7 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <li>🚶 Walk-ins with unexpected dental problems after dinner</li>
 </ul>` },
       { heading: '📍 Location', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min | Myeongdong Station — 5 min</p>
+<p>🚇 Hoehyeon Station — 6 min | Myeongdong Station — 8 min</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
@@ -556,8 +536,8 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <li><strong>Root canal</strong> — typically needed later (we can schedule or refer to your home dentist)</li>
 </ol>` },
       { heading: '📍 We\'re in Myeongdong — Get Here Fast', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>🚇 Hoehyeon Station Exit 1 — 2 min walk</p>
-<p>🚕 Tell taxi driver: "회현역 1번출구" (Hoehyeon-yeok 1-beon chulgu)</p>
+<p>🚇 Hoehyeon Station — 6 min walk</p>
+<p>🚕 Tell taxi driver: "회현역" (Hoehyeon-yeok)</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;font-size:1.2rem;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
@@ -578,7 +558,7 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
     metaDesc: 'Need a dental crown in Seoul? Happy Yein Dental near Myeongdong offers premium crowns with fast turnaround. Perfect for tourists — consultation to crown in minimal visits.',
     h1: 'Same-Day Dental Crown in Seoul — Perfect for Tourists',
     keywords: 'same day crown seoul, one day crown korea, dental crown myeongdong tourist, fast crown restoration seoul, porcelain crown seoul same day',
-    introParagraph: `Need a <strong>dental crown</strong> but only in Seoul for a few days? At <strong>Happy Yein Dental Clinic</strong>, we provide rapid crown services — from consultation to crown placement in as few visits as possible. Our lab works fast, and we use premium materials (zirconia, porcelain) at prices <strong>50-70% lower than Western countries</strong>.`,
+    introParagraph: `Need a <strong>dental crown</strong> but only in Seoul for a few days? At <strong>Happy Yein Dental Clinic</strong>, we provide rapid crown services — from consultation to crown placement in as few visits as possible. Our lab works fast, and we use premium materials (zirconia, porcelain).`,
     sections: [
       { heading: '💎 Crown Options & Pricing', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
 <tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Crown Type</th><th style="padding:10px 12px;text-align:left;">Cost (KRW)</th><th style="padding:10px 12px;text-align:left;">Approx. USD</th></tr>
@@ -586,8 +566,7 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">All-ceramic (e.max) crown</td><td style="padding:8px 12px;">₩400,000 – ₩600,000</td><td style="padding:8px 12px;">$300 – $450</td></tr>
 <tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">PFM (porcelain-fused-to-metal)</td><td style="padding:8px 12px;">₩300,000 – ₩400,000</td><td style="padding:8px 12px;">$225 – $300</td></tr>
 <tr><td style="padding:8px 12px;">Temporary crown (same-day)</td><td style="padding:8px 12px;">₩100,000 – ₩200,000</td><td style="padding:8px 12px;">$75 – $150</td></tr>
-</table>
-<p style="font-size:0.85rem;color:#aaa;">US crown cost: $1,000–$2,000. You save 50-70% in Korea!</p>` },
+</table>` },
       { heading: '⏱️ Tourist-Friendly Timeline', content: `<p><strong>For short-stay tourists (1-3 days):</strong></p>
 <ol>
 <li>Day 1: Consultation + preparation + temporary crown</li>
@@ -637,7 +616,7 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <li>✅ <strong>Extractions</strong> — covered</li>
 <li>✅ <strong>Root canal</strong> — partially covered</li>
 <li>✅ <strong>Check-up & X-ray</strong> — covered</li>
-<li>ℹ️ <strong>Crowns, implants, whitening, veneers</strong> — NOT covered by NHI (but still very affordable)</li>
+<li>ℹ️ <strong>Crowns, implants, whitening, veneers</strong> — NOT covered by NHI</li>
 </ul>` },
       { heading: '📅 Recommended Schedule for Expats', content: `<ul>
 <li>Every 6 months: Check-up + professional cleaning (scaling)</li>
@@ -646,11 +625,11 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 </ul>
 <p>We keep your <strong>complete dental records</strong> in our system — no need to explain your history every visit.</p>` },
       { heading: '📍 Location & Contact', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>Mon–Fri: 09:30–18:30 | Wed: 09:30–20:00 (evening!) | Sat: 09:30–14:00</p>
+<p>Mon–Fri: 09:30–18:30 | Wed: 09:30–20:00 (evening!) | Sat, Sun & holidays: Closed</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
-      { q: 'Do I need Korean NHI to visit?', a: 'No! We welcome all patients. NHI holders get covered rates for eligible treatments, but self-pay patients are also welcome at very affordable prices.' },
+      { q: 'Do I need Korean NHI to visit?', a: 'No! We welcome all patients. NHI holders get covered rates for eligible treatments, but self-pay patients are also welcome.' },
       { q: 'Can you transfer my dental records to my next dentist?', a: 'Yes! We provide X-rays (digital), treatment records, and a summary letter in English that you can bring to your next dentist when you leave Korea.' },
       { q: 'I\'m an English teacher — do you see many English speakers?', a: 'Yes! We regularly treat English teachers, corporate expats, embassy staff, and international students. English communication is available for all appointments.' },
       { q: 'Can my children come too?', a: 'Absolutely. We provide family dental care including pediatric check-ups, cavity treatment, and orthodontic assessments for children.' }
@@ -663,26 +642,25 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
   {
     slug: 'dentist-near-seoul-station',
     lang: 'en', heroEmoji: '🚂',
-    title: 'Dentist Near Seoul Station — 10-Min Walk, English-Speaking',
-    metaDesc: 'Need a dentist near Seoul Station? Happy Yein Dental is just 10 min walk (1 subway stop) from Seoul Station. KTX/AREX connected. English-speaking, walk-in, affordable dental care.',
+    title: 'Dentist Near Seoul Station — 12-Min Walk, English-Speaking',
+    metaDesc: 'Need a dentist near Seoul Station? Happy Yein Dental is a 12 min walk (1 subway stop) from Seoul Station. KTX/AREX connected. English-speaking, walk-in dental care.',
     h1: 'Dentist Near Seoul Station — Just 1 Subway Stop Away',
     keywords: 'dentist near seoul station, dental clinic seoul station, teeth doctor near KTX station, dentist hoehyeon station, dental care near arex seoul',
-    introParagraph: `Just arrived at Seoul Station by <strong>KTX, AREX (airport express), or subway</strong>? Need dental care before or after your journey? <strong>Happy Yein Dental Clinic</strong> is just <strong>1 subway stop from Seoul Station</strong> (take Line 4 one stop to Hoehyeon) or a <strong>10-minute walk</strong>. Perfect for travelers who need quick dental care near a major transit hub.`,
+    introParagraph: `Just arrived at Seoul Station by <strong>KTX, AREX (airport express), or subway</strong>? Need dental care before or after your journey? <strong>Happy Yein Dental Clinic</strong> is just <strong>1 subway stop from Seoul Station</strong> (take Line 4 one stop to Hoehyeon) or a <strong>12-minute walk</strong>. Perfect for travelers who need quick dental care near a major transit hub.`,
     sections: [
       { heading: '🚇 How to Get Here from Seoul Station', content: `<div style="display:grid;gap:12px;">
 <div style="background:rgba(247,186,24,0.04);padding:16px;border-radius:12px;border:1px solid rgba(247,186,24,0.12);">
 <strong style="color:#F7BA18;">🚇 By Subway (Fastest):</strong><br>
-Seoul Station → Line 4 → 1 stop → Hoehyeon Station → Exit 1 → 2 min walk<br>
-<span style="font-size:0.85rem;color:#aaa;">Total: 5-7 minutes</span>
+Seoul Station → Line 4 → 1 stop → Hoehyeon Station → 6 min walk
 </div>
 <div style="background:rgba(255,255,255,0.02);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);">
 <strong>🚶 Walking:</strong><br>
 Seoul Station Gate 4 → Walk south along Namdaemun-ro → Turn right at Namdaemun-ro 9-gil → Hyodeok Building 3F<br>
-<span style="font-size:0.85rem;color:#aaa;">Total: 10-12 minutes</span>
+<span style="font-size:0.85rem;color:#aaa;">Total: about 12 minutes</span>
 </div>
 <div style="background:rgba(255,255,255,0.02);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);">
 <strong>🚕 By Taxi:</strong><br>
-Tell driver: "회현역 1번출구" (Hoehyeon-yeok 1-beon chulgu)<br>
+Tell driver: "회현역" (Hoehyeon-yeok)<br>
 <span style="font-size:0.85rem;color:#aaa;">₩4,000-5,000 from Seoul Station</span>
 </div>
 </div>` },
@@ -693,7 +671,7 @@ Tell driver: "회현역 1번출구" (Hoehyeon-yeok 1-beon chulgu)<br>
 <li>⏰ <strong>Quick visits possible</strong> — check-up in 30 min, whitening in 1 hour</li>
 </ul>` },
       { heading: '📍 Clinic Details', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>Mon–Fri: 09:30–18:30 | Wed: 09:30–20:00 | Sat: 09:30–14:00</p>
+<p>Mon–Fri: 09:30–18:30 | Wed: 09:30–20:00 | Sat, Sun & holidays: Closed</p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
