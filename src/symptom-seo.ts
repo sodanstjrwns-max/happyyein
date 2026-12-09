@@ -967,7 +967,7 @@ ${relatedSymptomData.length > 0 ? `
   <div class="page-inner">
     <h2 class="sec-title rv" style="margin-bottom:20px;">${s.ctaText}<br><em>행복한예인치과</em></h2>
     <p class="rv rv-d1" style="font-family:var(--font-kr);font-size:0.92rem;color:var(--gray);line-height:2;max-width:500px;margin:0 auto 20px;">
-      시청역 4번 출구 도보 5분 · 명동역 8분 · 을지로입구역 7분<br>
+      시청역 4번 출구 도보 5분 · 명동역 8분 · 을지로입구역 3분<br>
       전문의 3인 협진 · 수요일 야간진료(20시)
     </p>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-bottom:24px;" class="rv rv-d2">

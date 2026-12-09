@@ -236,12 +236,12 @@ app.get('/', (c) => {
   //    기존: 스키마 전용 70문항(화면과 다른 문장) + 화면 마이크로데이터 FAQPage 중복 → 화면 문장으로 통일
   const escFaq = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const mainFaqData: { cat: string; q: string; a: string }[] = [
-    {"cat": "basic", "q": "행복한예인치과는 어디에 있나요?", "a": "서울특별시 중구 남대문로9길 51 효덕빌딩 3층 301호에 위치합니다. 시청역 5분, 명동역 8분, 을지로입구역 7분, 회현역 6분, 서울역 12분 거리입니다. 광화문·종로·충무로에서도 10분 이내입니다."},
+    {"cat": "basic", "q": "행복한예인치과는 어디에 있나요?", "a": "서울특별시 중구 남대문로9길 51 효덕빌딩 3층 301호에 위치합니다. 시청역 5분, 명동역 8분, 을지로입구역 3분, 회현역 6분, 서울역 12분 거리입니다. 광화문·종로·충무로에서도 10분 이내입니다."},
     {"cat": "basic", "q": "진료시간은 어떻게 되나요?", "a": "월·화·목·금 09:30~18:30, 수요일은 야간진료로 09:30~20:00까지 진료합니다. 점심시간은 13:00~14:00이며, 토·일·공휴일은 휴진입니다. 마감 1시간 전까지 접수 가능합니다."},
     {"cat": "basic", "q": "어떤 전문의가 있나요?", "a": "한승대 대표원장(보건복지부 인증 통합치의학과 전문의, 치의학 박사), 박미나 원장(치과보존과, 연세대 보존과 석사), 박현미 원장(교정과 전문의) 3인의 원장이 각 분야를 직접 진료합니다."},
     {"cat": "basic", "q": "예약은 어떻게 하나요?", "a": "전화(02-756-2828) 또는 네이버 예약으로 예약하실 수 있습니다. 수요일 야간진료도 예약 가능합니다. 예약 시간을 지켜주시면 대기 시간 없이 바로 진료받으실 수 있습니다."},
     {"cat": "basic", "q": "행복한예인치과의 진료 철학이 궁금해요.", "a": "'내 가족에게 권할 수 없는 치료는 시작도 하지 않습니다'가 행복한예인치과의 진료 철학입니다. 과장 없는 진료, X-ray 앞에서 투명한 설명, 환자 존중을 기본으로 13년간 같은 자리에서 신뢰를 쌓아왔습니다."},
-    {"cat": "basic", "q": "주차가 가능한가요?", "a": "효덕빌딩 주변 유료 주차장을 이용하실 수 있습니다. 다만 주차 공간이 제한적이므로 대중교통 이용을 권장합니다. 시청역(1·2호선) 도보 5분, 명동역(4호선) 8분, 을지로입구역(2호선) 7분이면 오실 수 있습니다."},
+    {"cat": "basic", "q": "주차가 가능한가요?", "a": "효덕빌딩 주변 유료 주차장을 이용하실 수 있습니다. 다만 주차 공간이 제한적이므로 대중교통 이용을 권장합니다. 시청역(1·2호선) 도보 5분, 명동역(4호선) 8분, 을지로입구역(2호선) 3분이면 오실 수 있습니다."},
     {"cat": "basic", "q": "초진(첫 방문) 시 무엇을 준비해야 하나요?", "a": "신분증과 건강보험증을 지참해 주시면 됩니다. 다른 치과에서 받은 X-ray나 진료기록이 있으면 함께 가져오시면 더 정확한 진단에 도움이 됩니다. 예약 시간 10분 전에 내원하시면 접수와 문진표 작성을 여유 있게 진행할 수 있습니다."},
     {"cat": "basic", "q": "건강보험 적용이 되나요?", "a": "네, 행복한예인치과는 건강보험 적용 치과입니다. 스케일링(연 1회), 충치치료, 신경치료, 발치, 잇몸치료 등 보험 적용 항목에 대해 건강보험 혜택을 받으실 수 있습니다. 임플란트, 라미네이트, 교정 등 일부 항목은 비급여입니다."},
     {"cat": "treatment", "q": "발치즉시 임플란트란 무엇인가요?", "a": "발치즉시 임플란트는 치아를 발치하는 동시에 임플란트를 식립하는 시술입니다. 별도의 치유 기간(3~6개월) 없이 바로 진행하여 전체 치료 기간을 크게 단축합니다. 행복한예인치과 한승대 원장은 80% 이상의 케이스에서 즉시식립을 시행합니다."},
@@ -254,7 +254,7 @@ app.get('/', (c) => {
     {"cat": "treatment", "q": "치과 공포증이 있는데 진료받을 수 있을까요?", "a": "물론 가능합니다. 치료 전 충분한 설명, 표면 마취를 통한 통증 최소화, 시술 중 지속적인 소통으로 불안감을 줄입니다. '생각보다 안 아팠다'는 후기가 가장 많습니다."},
     {"cat": "location", "q": "시청역 근처에서 좋은 치과를 찾고 있어요.", "a": "행복한예인치과는 1·2호선 시청역 4번·5번 출구에서 도보 5분 거리입니다. 2013년부터 13년간 같은 자리에서 운영하며 전문의 3명이 협진합니다. 환자 리뷰 458건, 발치즉시 임플란트 성공률 80% 이상입니다. 전화 02-756-2828로 예약해 주세요."},
     {"cat": "location", "q": "명동 근처에서 임플란트 잘하는 치과를 찾고 있어요.", "a": "명동에서 도보 8분 거리에 있는 행복한예인치과는 발치즉시 임플란트 전문 치과입니다. 80% 이상 즉시식립, 통합치의학과 전문의가 직접 수술합니다. 4호선 명동역 3번 출구에서 시청 방향으로 도보 8분입니다."},
-    {"cat": "location", "q": "을지로 근처 신경치료 잘하는 치과 있나요?", "a": "을지로입구역에서 도보 7분 거리에 보존과 박미나 원장이 미세현미경 정밀 신경치료를 직접 시행합니다. 자연 치아를 최대한 살리는 보존 치료 전문입니다. 2호선 을지로입구역 1번 출구에서 시청 방향으로 도보 7분입니다."},
+    {"cat": "location", "q": "을지로 근처 신경치료 잘하는 치과 있나요?", "a": "을지로입구역에서 도보 3분 거리에 보존과 박미나 원장이 미세현미경 정밀 신경치료를 직접 시행합니다. 자연 치아를 최대한 살리는 보존 치료 전문입니다. 2호선 을지로입구역 1-1번 출구에서 도보 3분입니다."},
     {"cat": "location", "q": "광화문·종로에서 가까운 교정 치과를 찾고 있어요.", "a": "광화문역에서 도보 10분, 종로에서 10분 이내에 행복한예인치과가 있습니다. 교정과 전문의 박현미 원장이 인비절라인 투명교정부터 설측교정까지 직접 진료합니다. 5호선 광화문역 6번 출구에서 남쪽으로 내려오시면 됩니다."},
     {"cat": "location", "q": "서울역 근처에서 야간진료 하는 치과 있나요?", "a": "서울역에서 도보 12분, 1호선 한 정거장 거리에 있는 행복한예인치과는 매주 수요일 야간진료(09:30~20:00)를 시행합니다. 바쁜 직장인도 퇴근 후 진료를 받으실 수 있습니다."},
     {"cat": "location", "q": "회현역·남대문시장 근처 치과를 찾고 있어요.", "a": "4호선 회현역에서 도보 6분, 남대문시장에서 도보 3분 거리에 행복한예인치과가 있습니다. 13년간 같은 자리에서 운영하며 전문의 3명이 협진합니다. 남대문로9길 51 효덕빌딩 3층입니다."},
@@ -295,7 +295,7 @@ app.get('/', (c) => {
     {"cat": "location", "q": "여의도·마포에서 행복한예인치과 가기 편한가요?", "a": "여의도에서 5호선 광화문역까지 약 15분, 광화문역에서 도보 10분. 마포에서도 공덕역→시청역 경유 20분 이내입니다."},
     {"cat": "location", "q": "용산·이태원에서 가까운 전문의 치과 있나요?", "a": "용산에서 1호선으로 시청역까지 2정거장(약 7분), 이태원에서 6호선→1호선 환승 15분 이내에 도착합니다. 전문의 3인 협진 치과입니다."},
     {"cat": "location", "q": "강남·서초에서 행복한예인치과를 찾아가는 방법은?", "a": "2호선 강남역에서 시청역까지 약 20분, 3호선 교대역에서 충무로 환승 후 약 15분. 강남 못지않은 전문성을 합리적으로 제공합니다."},
-    {"cat": "location", "q": "성수동·건대에서 행복한예인치과 가기 편한가요?", "a": "2호선으로 을지로입구역까지 10~15분, 을지로입구역 1번 출구에서 시청 방향 도보 7분이면 도착합니다."},
+    {"cat": "location", "q": "성수동·건대에서 행복한예인치과 가기 편한가요?", "a": "2호선으로 을지로입구역까지 10~15분, 을지로입구역 1-1번 출구에서 도보 3분이면 도착합니다."},
     {"cat": "location", "q": "서울 중구 남대문로에서 행복한예인치과의 차별점은?", "a": "전문의 3명 직접 진료, 13년간 같은 자리 운영, 발치즉시 임플란트 80%+ 시행률, 458건+ 리뷰 평균 4.9점, 수요일 야간진료가 차별점입니다."},
     {"cat": "location", "q": "퇴근 후 저녁에 진료하는 시청역 치과 있나요?", "a": "행복한예인치과는 매주 수요일 20시까지 야간진료합니다. 시청역 도보 5분 거리. 전화 02-756-2828로 예약하세요."},
     {"cat": "location", "q": "주말 진료는 가능한가요?", "a": "토·일·공휴일 휴진입니다. 대신 수요일 야간진료(20시까지)를 운영합니다. 월~금 09:30~18:30(수요일 20:00) 중 예약해 주세요."},
@@ -1095,7 +1095,7 @@ ${IMMERSIVE_HEAD}
       <span class="ticker-item"><span class="dot"></span>City Hall Stn 5min</span>
       <span class="ticker-item"><span class="dot"></span>Myeong-dong 8min</span>
       <span class="ticker-item"><span class="dot"></span>Conservation Specialist</span>
-      <span class="ticker-item"><span class="dot"></span>Euljiro 7min</span>
+      <span class="ticker-item"><span class="dot"></span>Euljiro 3min</span>
       <span class="ticker-item"><span class="dot"></span>Orthodontics</span>
       <span class="ticker-item"><span class="dot"></span>Gwanghwamun 10min</span>
       <span class="ticker-item"><span class="dot"></span>Night Clinic Wed</span>
@@ -1105,7 +1105,7 @@ ${IMMERSIVE_HEAD}
       <span class="ticker-item"><span class="dot"></span>City Hall Stn 5min</span>
       <span class="ticker-item"><span class="dot"></span>Myeong-dong 8min</span>
       <span class="ticker-item"><span class="dot"></span>Conservation Specialist</span>
-      <span class="ticker-item"><span class="dot"></span>Euljiro 7min</span>
+      <span class="ticker-item"><span class="dot"></span>Euljiro 3min</span>
       <span class="ticker-item"><span class="dot"></span>Orthodontics</span>
       <span class="ticker-item"><span class="dot"></span>Gwanghwamun 10min</span>
       <span class="ticker-item"><span class="dot"></span>Night Clinic Wed</span>
@@ -1439,7 +1439,7 @@ ${MYEONGDONG_CARD_CSS}
           <div class="loc-label">Address</div>
           <div class="loc-value">
             서울 중구 남대문로9길 51<br>효덕빌딩 3층 301호
-            <small>시청역 5분 · 명동역 8분 · 을지로입구역 7분 · 회현역 6분</small>
+            <small>시청역 5분 · 명동역 8분 · 을지로입구역 3분 · 회현역 6분</small>
           </div>
         </div>
         <div class="loc-block rv rv-d1">
@@ -1895,6 +1895,10 @@ app.get('/en', (c) => c.html(englishMainPage()))
 
 // ===== FOREIGN EMERGENCY SEO: 외국인 가이드 허브 다국어 (EN/JA/ZH) =====
 app.get('/en/guides', (c) => c.html(foreignEmergencyIndexPage()))
+// 토요일 진료 안내 페이지 3쪽은 없앴다(토요일 휴진 — 네이버 플레이스 기준). 수요일 야간 진료 페이지로 301 (2026-12-09 대표 결정)
+app.get('/en/saturday-dentist-myeongdong', (c) => c.redirect('/en/night-dentist-myeongdong-wednesday', 301))
+app.get('/en/ja/saturday-dentist-myeongdong', (c) => c.redirect('/en/ja/night-dentist-wednesday', 301))
+app.get('/en/zh/saturday-dentist-myeongdong', (c) => c.redirect('/en/zh/night-dentist-wednesday', 301))
 app.get('/en/:slug', (c) => {
   const slug = c.req.param('slug')
   const html = renderForeignSeoPage(slug)

@@ -764,7 +764,7 @@ const CATEGORIES: PageCategory[] = [
   { id: 'preventive', emoji: '🔍', en: 'Check-Up & Prevention', ja: '検診・予防', zh: '检查·预防',
     slugs: ['dental-checkup-cleaning-seoul', 'english-speaking-dentist-myeongdong'] },
   { id: 'practical', emoji: '📋', en: 'Practical Info & Cost', ja: '費用・実用情報', zh: '费用·实用信息',
-    slugs: ['dental-cost-korea-vs-usa-guide', 'travel-insurance-dental-korea', 'saturday-dentist-myeongdong', 'night-dentist-myeongdong-wednesday', 'dentist-near-seoul-station'] },
+    slugs: ['dental-cost-korea-vs-usa-guide', 'travel-insurance-dental-korea', 'night-dentist-myeongdong-wednesday', 'dentist-near-seoul-station'] },
   { id: 'special', emoji: '🏠', en: 'Special Needs', ja: '特別なケア', zh: '特殊需求',
     slugs: ['expat-dentist-seoul', 'dental-sedation-anxiety-seoul'] },
 ]

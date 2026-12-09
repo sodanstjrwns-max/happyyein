@@ -366,43 +366,6 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
     ctaSubtext: 'English receipts · Diagnosis letter · X-ray copies included',
   },
 
-  // ===== 8. SATURDAY DENTIST =====
-  {
-    slug: 'saturday-dentist-myeongdong',
-    lang: 'en', heroEmoji: '📅',
-    title: 'Saturday Dentist Near Myeongdong? Closed Sat — Open Weekdays',
-    metaDesc: 'Happy Yein Dental near Myeongdong is closed on Saturdays, Sundays and public holidays. Open Mon, Tue, Thu, Fri 09:30–18:30 and Wednesdays until 20:00.',
-    h1: 'Saturday Dentist in Myeongdong? We Are Closed on Saturdays',
-    keywords: 'saturday dentist myeongdong, dentist hours myeongdong, weekday dentist seoul, wednesday night dentist seoul, dental clinic hours myeongdong',
-    introParagraph: `Looking for a dentist in Myeongdong on a Saturday? Please note that <strong>Happy Yein Dental Clinic is closed on Saturdays, Sundays and public holidays</strong>. We are open <strong>Monday, Tuesday, Thursday and Friday 09:30–18:30</strong>, and on <strong>Wednesdays until 20:00</strong> (night clinic). Lunch break is 13:00–14:00.`,
-    sections: [
-      { heading: '⏰ Our Full Schedule', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Day</th><th style="padding:10px 12px;text-align:left;">Hours</th><th style="padding:10px 12px;text-align:left;">Note</th></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Monday, Tuesday, Thursday, Friday</td><td style="padding:8px 12px;">09:30 – 18:30</td><td style="padding:8px 12px;">Regular hours</td></tr>
-<tr style="background:rgba(247,186,24,0.04);"><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);"><strong>Wednesday</strong></td><td style="padding:8px 12px;"><strong>09:30 – 20:00</strong></td><td style="padding:8px 12px;color:#F7BA18;font-weight:700;">🌙 Night hours!</td></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Saturday</td><td style="padding:8px 12px;">Closed</td><td style="padding:8px 12px;">—</td></tr>
-<tr><td style="padding:8px 12px;">Sunday & Holidays</td><td style="padding:8px 12px;">Closed</td><td style="padding:8px 12px;">—</td></tr>
-</table>
-<p>Lunch break: 13:00 – 14:00</p>` },
-      { heading: '🦷 Care Available on Weekdays & Wednesday Evenings', content: `<ul>
-<li>🚨 <strong>Emergency care</strong> — toothache, broken tooth, lost crown</li>
-<li>🔍 <strong>Check-up & cleaning</strong> — comprehensive exam with X-ray</li>
-<li>🦷 <strong>Fillings & restorations</strong> — composite fillings, temporary crowns</li>
-<li>✨ <strong>Teeth whitening</strong> — in-office whitening in 1 hour</li>
-<li>💊 <strong>Pain relief</strong> — medication and temporary treatment</li>
-</ul>` },
-      { heading: '📍 Myeongdong Location', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
-<p>🚇 Hoehyeon Station — 6 min walk | Next to Namdaemun Market & Myeongdong</p>
-<p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
-    ],
-    faq: [
-      { q: 'Are you open on Saturdays?', a: 'No. We are closed on Saturdays, Sundays and public holidays. We are open Monday, Tuesday, Thursday and Friday 09:30–18:30 and Wednesday 09:30–20:00, with a lunch break from 13:00 to 14:00.' },
-      { q: 'When can I visit if I am busy during the day?', a: 'Every Wednesday we run a night clinic until 20:00.' },
-      { q: 'What if I have a dental emergency on the weekend?', a: 'We are closed on Saturdays and Sundays. For weekend dental emergencies, Seoul has 24-hour emergency dental clinics. For follow-up care, call us on Monday.' }
-    ],
-    ctaText: 'Visit Us on a Weekday',
-    ctaSubtext: 'Mon·Tue·Thu·Fri 09:30–18:30 · Wed until 20:00 · Closed Sat & Sun',
-  },
 
   // ===== 9. WEDNESDAY NIGHT DENTIST =====
   {
@@ -521,13 +484,12 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 </li>
 <li style="color:#F7BA18;font-weight:700;">CALL US: <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;">${CLINIC_TEL}</a> — We'll prepare for your arrival</li>
 </ol>` },
-      { heading: '⏱️ Time Is Everything', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Time After Injury</th><th style="padding:10px 12px;text-align:left;">Success Rate</th></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);color:#F7BA18;font-weight:700;">Within 30 minutes</td><td style="padding:8px 12px;color:#4ade80;font-weight:700;">Up to 90% success</td></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">30-60 minutes</td><td style="padding:8px 12px;">50-70% success</td></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">1-2 hours (kept moist)</td><td style="padding:8px 12px;">20-40% success</td></tr>
-<tr><td style="padding:8px 12px;">Over 2 hours / dried out</td><td style="padding:8px 12px;color:#ff6b6b;">Very low chance</td></tr>
-</table>` },
+      { heading: '⏱️ Time Is Everything', content: `<ul>
+<li><strong>Within 30 minutes</strong> — the sooner the tooth is put back, the better the outlook</li>
+<li><strong>30–60 minutes</strong> — still worth coming in right away; keep the tooth moist</li>
+<li><strong>Over 1 hour or dried out</strong> — the outlook is poorer, but please have it checked</li>
+</ul>
+<p>Results depend on the tooth, the injury and how it was stored, and vary from person to person.</p>` },
       { heading: '🏥 Our Emergency Reimplantation Process', content: `<ol>
 <li><strong>Immediate assessment</strong> — check the tooth and socket condition</li>
 <li><strong>Cleaning</strong> — gently clean the tooth and socket</li>
@@ -541,7 +503,7 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;font-size:1.2rem;">${CLINIC_TEL}</a></p>` }
     ],
     faq: [
-      { q: 'Can a knocked-out adult tooth really be saved?', a: 'Yes! If the tooth is kept moist and reimplanted within 30-60 minutes, success rates are high. This is why acting fast is critical.' },
+      { q: 'Can a knocked-out adult tooth really be saved?', a: 'It can be, depending on the case. Keeping the tooth moist and getting it reimplanted quickly, ideally within 30-60 minutes, gives it a better chance. Results vary from person to person.' },
       { q: 'What if it\'s a baby tooth that was knocked out?', a: 'Baby teeth are NOT reimplanted. But you should still see a dentist to check for damage to the developing adult teeth underneath.' },
       { q: 'I can\'t find the tooth — what now?', a: 'Come in immediately anyway. We\'ll assess the socket, control bleeding, and discuss replacement options (temporary flipper, bridge, or future implant).' }
     ],
@@ -687,16 +649,16 @@ Tell driver: "회현역" (Hoehyeon-yeok)<br>
   {
     slug: 'dental-sedation-anxiety-seoul',
     lang: 'en', heroEmoji: '😌',
-    title: 'Dental Sedation for Nervous Patients — Painless Dentistry Seoul',
-    metaDesc: 'Dental anxiety? Scared of the dentist? Happy Yein Dental in Seoul offers sedation options for nervous patients. Painless dentistry with gentle care. English-speaking, foreigner-friendly.',
-    h1: 'Dental Anxiety & Sedation — Painless Dentistry in Seoul',
-    keywords: 'dental sedation seoul, painless dentist korea, dental anxiety korea, sedation dentistry myeongdong, scared of dentist seoul, gentle dental care korea foreigner',
+    title: 'Dental Sedation for Nervous Patients — Gentle Dentistry in Seoul',
+    metaDesc: 'Dental anxiety? Scared of the dentist? Happy Yein Dental in Seoul offers sedation options for nervous patients. Sedation options and gentle care, with individual differences in comfort. English-speaking, foreigner-friendly.',
+    h1: 'Dental Anxiety & Sedation — Gentle Dentistry in Seoul',
+    keywords: 'dental sedation seoul, gentle dentist korea, dental anxiety korea, sedation dentistry myeongdong, scared of dentist seoul, gentle dental care korea foreigner',
     introParagraph: `We get it — <strong>dental anxiety is real</strong>, and it doesn't take a vacation just because you're in Seoul. At <strong>Happy Yein Dental Clinic</strong>, we provide <strong>gentle, patient-centered care</strong> with sedation options for nervous patients. Our doctors are trained to work with anxious patients, and we take the time to explain everything in English before any treatment.`,
     sections: [
       { heading: '😌 Our Approach to Nervous Patients', content: `<ul>
 <li>🗣️ <strong>Full explanation before treatment</strong> — no surprises, everything in English</li>
 <li>🤝 <strong>Go at your pace</strong> — we stop whenever you need a break</li>
-<li>💉 <strong>Painless anesthesia technique</strong> — topical numbing gel before injection</li>
+<li>💉 <strong>Gentle anesthesia technique</strong> — topical numbing gel before injection</li>
 <li>🎧 <strong>Distractions available</strong> — music, TV, stress balls</li>
 <li>👨‍⚕️ <strong>Experienced, gentle doctors</strong> — trained in patient comfort techniques</li>
 </ul>` },
@@ -713,14 +675,6 @@ Anti-anxiety medication taken before your appointment. You'll be relaxed and dro
 <strong>IV Sedation (For extensive procedures)</strong><br>
 Conscious sedation via IV drip. You'll be deeply relaxed and may not remember the procedure. Available for implant surgery and complex extractions.
 </div>
-</div>` },
-      { heading: '🌟 Patient Reviews', content: `<div style="background:rgba(255,255,255,0.02);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);margin-bottom:12px;">
-<p style="font-style:italic;color:#B5B0A8;">"I haven't been to a dentist in 5 years because of my phobia. The doctors at Happy Yein were incredibly patient and gentle. Didn't feel a thing!"</p>
-<p style="font-size:0.8rem;color:#888;margin-top:8px;">— Michael, English teacher, Gangnam</p>
-</div>
-<div style="background:rgba(255,255,255,0.02);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);">
-<p style="font-style:italic;color:#B5B0A8;">"They explained every step before doing it. The numbing gel before the injection made a huge difference. Best dental experience I've ever had."</p>
-<p style="font-size:0.8rem;color:#888;margin-top:8px;">— Sarah, digital nomad, visiting from Australia</p>
 </div>` },
       { heading: '📍 Comfortable Clinic Environment', content: `<p><strong>3F Hyodeok Bldg, 51 Namdaemun-ro 9-gil, Jung-gu, Seoul</strong></p>
 <p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a> — Let us know about your dental anxiety when you call</p>` }

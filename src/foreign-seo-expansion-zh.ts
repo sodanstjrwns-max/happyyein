@@ -30,7 +30,7 @@ export const EXPANSION_ZH_PAGES: ForeignPage[] = [
 <li><strong>到院·挂号</strong> — 无需预约，疼痛患者优先</li>
 <li><strong>全景X光 + CT拍摄</strong> — 精确判断智齿位置（10分钟）</li>
 <li><strong>说明</strong> — 治疗方案和费用说明</li>
-<li><strong>局部麻醉</strong> — 手术过程无痛</li>
+<li><strong>局部麻醉</strong> — 手术在局部麻醉下进行</li>
 <li><strong>拔牙</strong> — 简单拔除: 15-30分钟 | 阻生齿手术: 30-60分钟</li>
 <li><strong>术后护理</strong> — 注意事项说明、止痛药·抗生素处方</li>
 </ol>` },
@@ -201,7 +201,7 @@ LED照射专业美白。<br>
     faq: [
       { q: '短期旅行能做种植牙吗？', a: '种植手术可以在第一天完成（1-2小时），但最终牙冠需等待3-6个月愈合后安装，因此需要来韩两次。即刻种植（当天装冠）在部分病例中可行，请咨询。' },
       { q: '推荐哪个品牌？', a: '大多数患者选择Osstem。高端需求可选Straumann或Nobel Biocare。医生会根据骨质条件推荐最适合的。' },
-      { q: '种植手术痛吗？', a: '局部麻醉下进行，术中无痛。术后2-3天轻微疼痛，处方药即可控制。' },
+      { q: '种植手术痛吗？', a: '手术在局部麻醉下进行，疼痛感受因人而异。术后2-3天轻微疼痛，处方药即可控制。' },
       { q: '可以做全口种植吗？', a: '可以。院长韩医生是全口修复专家，All-on-4和All-on-6方案均可提供。' }
     ],
     ctaText: '免费种植牙咨询',
@@ -293,42 +293,6 @@ LED照射专业美白。<br>
     priceRange: '₩30,000 – ₩400,000'
   },
 
-  // ===== 7. 周六牙医 (Saturday) =====
-  {
-    slug: 'zh/saturday-dentist-myeongdong',
-    lang: 'zh', heroEmoji: '📅',
-    title: '明洞牙科 周六休息｜平日至18:30·周三夜间至20:00',
-    metaDesc: '幸福艺人牙科周六、周日及节假日休息。诊疗时间为周一·二·四·五 09:30–18:30，周三夜间诊疗至20:00（午休13:00–14:00）。明洞地区，会贤站步行6分钟。',
-    h1: '明洞牙科 — 周六休息',
-    keywords: '周六 牙医 明洞, 明洞 牙科 营业时间, 周三 夜间 牙科 明洞, 首尔 牙科 平日',
-    introParagraph: `周六想在明洞看牙？请注意，幸福艺人牙科<strong>周六、周日及节假日休息</strong>。诊疗时间为<strong>周一·二·四·五 09:30〜18:30</strong>，<strong>周三夜间诊疗至20:00</strong>（午休 13:00〜14:00）。`,
-    sections: [
-      { heading: '⏰ 营业时间', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">日期</th><th style="padding:10px 12px;text-align:left;">时间</th><th style="padding:10px 12px;text-align:left;">备注</th></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">周一·二·四·五</td><td style="padding:8px 12px;">09:30 – 18:30</td><td style="padding:8px 12px;">正常营业</td></tr>
-<tr style="background:rgba(247,186,24,0.04);"><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);"><strong>周三</strong></td><td style="padding:8px 12px;"><strong>09:30 – 20:00</strong></td><td style="padding:8px 12px;color:#F7BA18;font-weight:700;">🌙 夜间营业！</td></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">周六</td><td style="padding:8px 12px;">休息</td><td style="padding:8px 12px;">—</td></tr>
-<tr><td style="padding:8px 12px;">周日·节假日</td><td style="padding:8px 12px;">休息</td><td style="padding:8px 12px;">—</td></tr>
-</table>
-<p>午休: 13:00 – 14:00</p>` },
-      { heading: '🦷 平日·周三夜间可处理项目', content: `<ul>
-<li>🚨 <strong>急诊</strong> — 牙痛·牙裂·脱冠</li>
-<li>🔍 <strong>检查·洁牙</strong></li>
-<li>🦷 <strong>补牙</strong></li>
-<li>✨ <strong>牙齿美白</strong> — 1小时完成</li>
-<li>💊 <strong>止痛处方</strong></li>
-</ul>` },
-      { heading: '📍 交通', content: `<p><strong>首尔市中区南大门路9街51号 孝德大厦3楼</strong></p>
-<p>🚇 会贤站 步行6分钟 | 紧邻南大门市场·明洞</p>
-<p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
-    ],
-    faq: [
-      { q: '周六营业吗？', a: '不营业。周六、周日及节假日休息。周一·二·四·五 09:30–18:30，周三 09:30–20:00（午休13:00–14:00）。' },
-      { q: '周末牙痛怎么办？', a: '我们周六、周日休息。紧急情况可去首尔24小时急诊牙科。' }
-    ],
-    ctaText: '平日·周三夜间来看牙',
-    ctaSubtext: '周一·二·四·五 09:30〜18:30 · 周三至20:00 · 周六日·节假日休息',
-  },
 
   // ===== 8. 周三夜间 (Wednesday Night) =====
   {

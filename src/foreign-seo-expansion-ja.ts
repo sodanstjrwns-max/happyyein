@@ -293,42 +293,6 @@ LED照射による本格的ホワイトニング。<br>
     priceRange: '₩30,000 – ₩400,000'
   },
 
-  // ===== 7. 土曜日の歯医者 (Saturday) =====
-  {
-    slug: 'ja/saturday-dentist-myeongdong',
-    lang: 'ja', heroEmoji: '📅',
-    title: '明洞の歯科 土曜日は休診｜平日18:30・水曜20時まで診療',
-    metaDesc: 'ハッピーイェイン歯科は土曜・日曜・祝日は休診です。診療は月・火・木・金 09:30〜18:30、水曜は20:00まで夜間診療（昼休み13:00〜14:00）。明洞エリア、会賢駅徒歩6分。',
-    h1: '明洞の歯科 — 土曜日は休診です',
-    keywords: '土曜日 歯医者 明洞, 明洞 歯科 診療時間, 明洞 歯科 休診日, 水曜 夜間 歯科 明洞, ソウル 歯医者 平日',
-    introParagraph: `土曜日に明洞で歯科をお探しの方へ。ハッピーイェイン歯科は<strong>土曜日・日曜日・祝日は休診</strong>です。診療は<strong>月・火・木・金 09:30〜18:30</strong>、<strong>水曜日は20:00まで夜間診療</strong>を行っています（昼休み 13:00〜14:00）。`,
-    sections: [
-      { heading: '⏰ 診療時間', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">曜日</th><th style="padding:10px 12px;text-align:left;">診療時間</th><th style="padding:10px 12px;text-align:left;">備考</th></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">月・火・木・金</td><td style="padding:8px 12px;">09:30 – 18:30</td><td style="padding:8px 12px;">通常診療</td></tr>
-<tr style="background:rgba(247,186,24,0.04);"><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);"><strong>水曜日</strong></td><td style="padding:8px 12px;"><strong>09:30 – 20:00</strong></td><td style="padding:8px 12px;color:#F7BA18;font-weight:700;">🌙 夜間診療！</td></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">土曜日</td><td style="padding:8px 12px;">休診</td><td style="padding:8px 12px;">—</td></tr>
-<tr><td style="padding:8px 12px;">日・祝日</td><td style="padding:8px 12px;">休診</td><td style="padding:8px 12px;">—</td></tr>
-</table>
-<p>昼休み: 13:00 – 14:00</p>` },
-      { heading: '🦷 平日・水曜夜間に対応可能な治療', content: `<ul>
-<li>🚨 <strong>応急処置</strong> — 歯痛・歯の破損・被せ物の脱離</li>
-<li>🔍 <strong>検診・クリーニング</strong> — 総合検診 + スケーリング</li>
-<li>🦷 <strong>詰め物・修復</strong> — コンポジット充填、仮歯</li>
-<li>✨ <strong>ホワイトニング</strong> — 1時間で完了</li>
-<li>💊 <strong>痛み止め処方</strong></li>
-</ul>` },
-      { heading: '📍 アクセス', content: `<p><strong>ソウル市中区南大門路9キル51 ヒョドクビル3F</strong></p>
-<p>🚇 会賢駅 徒歩6分 ｜ 南大門市場・明洞のすぐそば</p>
-<p>📞 <a href="tel:${CLINIC_TEL}" style="color:#F7BA18;font-weight:700;">${CLINIC_TEL}</a></p>` }
-    ],
-    faq: [
-      { q: '土曜日は診療していますか？', a: 'いいえ、土曜日・日曜日・祝日は休診です。月・火・木・金は09:30〜18:30、水曜日は09:30〜20:00に診療しています（昼休み13:00〜14:00）。' },
-      { q: '週末に歯が痛くなったら？', a: '土曜・日曜は休診です。緊急の場合はソウルの24時間救急歯科をご利用ください。' }
-    ],
-    ctaText: '平日・水曜夜間にご来院ください',
-    ctaSubtext: '月・火・木・金 09:30〜18:30 · 水曜 20:00まで · 土日祝 休診',
-  },
 
   // ===== 8. 水曜夜間 (Wednesday Night) =====
   {
