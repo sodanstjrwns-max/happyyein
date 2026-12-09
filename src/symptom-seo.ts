@@ -931,7 +931,7 @@ ${nav()}
       ${s.faq.map(f => `
         <div class="faq-item">
           <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
-            <h4>${f.q}</h4>
+            <h3>${f.q}</h3>
             <i class="fas fa-chevron-down"></i>
           </div>
           <div class="faq-a">
@@ -952,7 +952,7 @@ ${relatedSymptomData.length > 0 ? `
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;">
       ${relatedSymptomData.map(rs => `
         <a href="/symptoms/${rs.slug}" style="display:block;background:var(--dark-card);border:1px solid rgba(255,255,255,0.06);border-radius:16px;padding:24px;text-decoration:none;color:inherit;transition:all 0.4s;">
-          <h4 style="font-family:var(--font-kr);font-size:0.95rem;font-weight:600;margin-bottom:6px;color:var(--white);">${rs.symptom}</h4>
+          <h3 style="font-family:var(--font-kr);font-size:0.95rem;font-weight:600;margin-bottom:6px;color:var(--white);">${rs.symptom}</h3>
           <span style="font-family:var(--font-display);font-size:0.6rem;color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-weight:600;">View Guide →</span>
         </a>
       `).join('')}

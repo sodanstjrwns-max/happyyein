@@ -667,7 +667,7 @@ nav.scrolled{background:rgba(10,10,10,0.95);backdrop-filter:blur(40px);-webkit-b
 .faq-item{border-bottom:1px solid rgba(255,255,255,0.06);overflow:hidden;}
 .faq-q{display:flex;justify-content:space-between;align-items:center;padding:28px 0;cursor:pointer;transition:color 0.3s;}
 .faq-q:hover{color:var(--gold);}
-.faq-q h4{font-family:var(--font-kr);font-size:1rem;font-weight:500;}
+.faq-q h4,.faq-q h3{font-family:var(--font-kr);font-size:1rem;font-weight:500;}
 .faq-q i{color:var(--gold);transition:transform 0.3s;font-size:0.8rem;}
 .faq-q.open i{transform:rotate(180deg);}
 .faq-a{max-height:0;overflow:hidden;transition:all 0.4s ease;}
@@ -769,7 +769,7 @@ nav.scrolled{background:rgba(10,10,10,0.95);backdrop-filter:blur(40px);-webkit-b
 .exp-item:last-child{border-bottom:none;}
 .exp-item-icon{width:44px;height:44px;flex-shrink:0;border:1px solid rgba(247,186,24,0.2);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:0.9rem;transition:all 0.3s;}
 .exp-item:hover .exp-item-icon{background:rgba(247,186,24,0.1);border-color:var(--gold);}
-.exp-item h4{font-family:var(--font-display);font-size:0.85rem;font-weight:600;margin-bottom:4px;letter-spacing:1px;text-transform:uppercase;}
+.exp-item h4,.exp-item h3{font-family:var(--font-display);font-size:0.85rem;font-weight:600;margin-bottom:4px;letter-spacing:1px;text-transform:uppercase;}
 .exp-item p{font-family:var(--font-kr);font-size:0.8rem;color:var(--gray);font-weight:300;}
 
 /* ===== PHOTO MARQUEE ===== */
@@ -898,7 +898,7 @@ footer{padding:56px clamp(24px,4vw,60px);background:var(--black);color:var(--gra
   .exp-text h2{font-size:clamp(1.6rem,5vw,2rem);margin-bottom:20px;}
   .exp-text>p{font-size:0.82rem;margin-bottom:32px;}
   .exp-images-grid{height:300px;}
-  .exp-item h4{font-size:0.78rem;}
+  .exp-item h4,.exp-item h3{font-size:0.78rem;}
   /* PHOTO MARQUEE */
   .photo-marquee{padding:48px 0;}
   .photo-track img{height:140px;border-radius:12px;}
@@ -1368,28 +1368,28 @@ ${MYEONGDONG_CARD_CSS}
         <li class="exp-item rv rv-d1">
           <div class="exp-item-icon"><i class="fas fa-hand-sparkles"></i></div>
           <div>
-            <h4>Gentle Touch</h4>
+            <h3>Gentle Touch</h3>
             <p>마취 주사 전 도포마취 적용 — 바늘 들어가는 순간부터 다릅니다</p>
           </div>
         </li>
         <li class="exp-item rv rv-d2">
           <div class="exp-item-icon"><i class="fas fa-clock"></i></div>
           <div>
-            <h4>Time-Efficient</h4>
+            <h3>Time-Efficient</h3>
             <p>바쁜 직장인을 기준으로 설계된 진료 프로세스</p>
           </div>
         </li>
         <li class="exp-item rv rv-d2">
           <div class="exp-item-icon"><i class="fas fa-comments"></i></div>
           <div>
-            <h4>Clear Communication</h4>
+            <h3>Clear Communication</h3>
             <p>X-ray 앞에서 이해가 될 때까지 설명합니다</p>
           </div>
         </li>
         <li class="exp-item rv rv-d3">
           <div class="exp-item-icon"><i class="fas fa-shield-alt"></i></div>
           <div>
-            <h4>Aftercare</h4>
+            <h3>Aftercare</h3>
             <p>치료 후에도 꾸준한 관리와 사후 케어</p>
           </div>
         </li>
@@ -1486,7 +1486,7 @@ ${MYEONGDONG_CARD_CSS}
 
     <div class="faq-list" id="faqList">
 ${mainFaqData.map(f => `      <div class="faq-item rv" data-cat="${f.cat}">
-        <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}"><h4>${escFaq(f.q)}</h4><i class="fas fa-chevron-down"></i></div>
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this);}"><h3>${escFaq(f.q)}</h3><i class="fas fa-chevron-down"></i></div>
         <div class="faq-a"><p>${escFaq(f.a)}</p></div>
       </div>`).join('\n')}
     </div>

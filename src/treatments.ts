@@ -337,7 +337,7 @@ export function renderTreatmentPage(slug: string, related: { columns: RelatedPos
   const otherTreats = allTreatmentLinks.map(link =>
     `<a href="/treatments/${link.slug}" class="other-treat-link ${link.slug === slug ? 'current' : ''}">
       <span>${link.tag}</span>
-      <h4>${link.title}</h4>
+      <h3>${link.title}</h3>
     </a>`
   ).join('');
 
@@ -525,7 +525,7 @@ ${nav('treatments')}
     <div class="process-steps">
       ${t.process.map((p, i) => `
       <div class="process-card rv ${i > 0 ? 'rv-d' + Math.min(i, 4) : ''}">
-        <h4>${p.title}</h4>
+        <h3>${p.title}</h3>
         <p>${linkTerms(p.desc, t.slug)}</p>
       </div>`).join('')}
     </div>
@@ -541,7 +541,7 @@ ${nav('treatments')}
       ${t.faq.map((f, i) => `
       <div class="faq-item rv" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="treat-faq-${t.slug}-${i}" onclick="var o=this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');this.setAttribute('aria-expanded',o);" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
-          <h4 itemprop="name">${f.q}</h4>
+          <h3 itemprop="name">${f.q}</h3>
           <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </div>
         <div class="faq-a" id="treat-faq-${t.slug}-${i}" role="region" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">

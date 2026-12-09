@@ -69,8 +69,8 @@ export function englishMainPage(): string {
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=fav20261014">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=fav20261014">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=fav20261014">
-<title>Happy Yein Dental Clinic Seoul | English-Speaking Dentist near Myeongdong & City Hall</title>
-<meta name="description" content="English-speaking dental clinic in central Seoul — 5 min from City Hall Station, 8 min from Myeongdong. Implants, root canals, orthodontics by board-certified specialists. Wednesday night clinic. Call +82-2-756-2828.">
+<title>Happy Yein Dental Clinic Seoul | English Dentist near Myeongdong</title>
+<meta name="description" content="English-speaking dental clinic in central Seoul — 5 min from City Hall, 8 min from Myeongdong. Implants, root canals, orthodontics. Wednesday night clinic.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${SITE_DOMAIN}/en">
 <link rel="alternate" hreflang="ko" href="${SITE_DOMAIN}/">
@@ -85,6 +85,10 @@ export function englishMainPage(): string {
 <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
 <script type="application/ld+json">${jsonLd}</script>
 <script type="application/ld+json">${faqLd}</script>
+<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+  { "@type": "ListItem", "position": 1, "name": "행복한예인치과", "item": `${SITE_DOMAIN}/` },
+  { "@type": "ListItem", "position": 2, "name": "English", "item": `${SITE_DOMAIN}/en` }
+] })}</script>
 <style>
 :root{--gold:#F7BA18;--navy:#013C88;--dark:#0A0A0A;--white:#F5F2ED;--gray:#B5B0A8;}
 *{margin:0;padding:0;box-sizing:border-box;}

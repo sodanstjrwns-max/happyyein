@@ -128,28 +128,28 @@ ${nav('philosophy')}
       <div class="story-item rv">
         <div class="story-year">2013</div>
         <div class="story-text">
-          <h4>행복한예인치과 개원</h4>
+          <h3>행복한예인치과 개원</h3>
           <p>서울 중구 남대문로, 시청역·명동·을지로 직장인 밀집 지역에 문을 열었습니다. "내 가족에게 권할 수 있는 치료"라는 원칙으로 시작했습니다.</p>
         </div>
       </div>
       <div class="story-item rv rv-d1">
         <div class="story-year">2016</div>
         <div class="story-text">
-          <h4>전문의 협진 시스템 구축</h4>
+          <h3>전문의 협진 시스템 구축</h3>
           <p>보존과 담당 원장, 교정 전문의를 영입하여 분야별 전문의 협진 체계를 갖추었습니다.</p>
         </div>
       </div>
       <div class="story-item rv rv-d2">
         <div class="story-year">2019</div>
         <div class="story-text">
-          <h4>발치즉시 임플란트 80%+ 달성</h4>
+          <h3>발치즉시 임플란트 80%+ 달성</h3>
           <p>수천 건의 임플란트 경험을 바탕으로, 전체 케이스 중 80% 이상 즉시식립 시행.</p>
         </div>
       </div>
       <div class="story-item rv rv-d3">
         <div class="story-year">2026</div>
         <div class="story-text">
-          <h4>13년차, 같은 자리에서</h4>
+          <h3>13년차, 같은 자리에서</h3>
           <p>458건 이상의 환자 리뷰, 변함없는 자리에서 계속되는 신뢰. 앞으로도 같은 원칙으로 진료합니다.</p>
         </div>
       </div>
@@ -194,7 +194,7 @@ ${nav('philosophy')}
       ${philoFaq.map((f, i) => `
       <div class="faq-item rv" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="philo-faq-${i}" onclick="var o=this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');this.setAttribute('aria-expanded',o);" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
-          <h4 itemprop="name">${f.q}</h4>
+          <h3 itemprop="name">${f.q}</h3>
           <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </div>
         <div class="faq-a" id="philo-faq-${i}" role="region" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">${f.a}</p></div>
@@ -357,7 +357,7 @@ ${nav('doctors')}
         </div>
         <div class="doc-creds-grid rv rv-d2">
           <div class="doc-cred-section">
-            <h4>학력</h4>
+            <h3>학력</h3>
             <ul>
               <li>고려대학교 졸업</li>
               <li>경희대학교 치의학전문대학원 졸업</li>
@@ -365,7 +365,7 @@ ${nav('doctors')}
             </ul>
           </div>
           <div class="doc-cred-section">
-            <h4>경력 / 자격</h4>
+            <h3>경력 / 자격</h3>
             <ul>
               <li>보건복지부 인증 통합치의학과 전문의</li>
               <li>NYU Implant Institute Course 수료</li>
@@ -374,7 +374,7 @@ ${nav('doctors')}
             </ul>
           </div>
           <div class="doc-cred-section">
-            <h4>전문 분야</h4>
+            <h3>전문 분야</h3>
             <ul>
               <li>발치즉시 임플란트</li>
               <li>고난이도 임플란트 (상악동(위턱 공간) 거상술, 골이식(잇몸뼈 이식))</li>
@@ -459,17 +459,17 @@ ${nav('doctors')}
     <div class="team-approach-grid">
       <div class="team-approach-card rv">
         <div class="team-approach-icon"><i class="fas fa-users-medical"></i></div>
-        <h4>분야별 최적의 판단</h4>
+        <h3>분야별 최적의 판단</h3>
         <p>한 환자에게 임플란트가 필요할 수도, 보존치료가 가능할 수도, 교정이 선행되어야 할 수도 있습니다. 각 분야 전문의가 함께 논의하여 최적의 치료 방향을 결정합니다.</p>
       </div>
       <div class="team-approach-card rv rv-d1">
         <div class="team-approach-icon"><i class="fas fa-sync-alt"></i></div>
-        <h4>원스톱 치료</h4>
+        <h3>원스톱 치료</h3>
         <p>다른 병원을 전전하지 않아도 됩니다. 임플란트, 보존, 교정 모두 한 곳에서 해결. 환자의 시간과 비용을 절약합니다.</p>
       </div>
       <div class="team-approach-card rv rv-d2">
         <div class="team-approach-icon"><i class="fas fa-comments"></i></div>
-        <h4>통합적 시각</h4>
+        <h3>통합적 시각</h3>
         <p>부분만 보는 것이 아니라, 구강 전체를 통합적으로 바라봅니다. 현재 문제 해결과 미래 예방까지 고려한 치료 설계.</p>
       </div>
     </div>
@@ -485,7 +485,7 @@ ${nav('doctors')}
       ${docFaq.map((f, i) => `
       <div class="faq-item rv" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="doc-faq-${i}" onclick="var o=this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');this.setAttribute('aria-expanded',o);" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
-          <h4 itemprop="name">${f.q}</h4>
+          <h3 itemprop="name">${f.q}</h3>
           <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </div>
         <div class="faq-a" id="doc-faq-${i}" role="region" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">${f.a}</p></div>
@@ -649,7 +649,7 @@ ${nav('experience')}
       ${expFaq.map((f, i) => `
       <div class="faq-item rv" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="exp-faq-${i}" onclick="var o=this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');this.setAttribute('aria-expanded',o);" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
-          <h4 itemprop="name">${f.q}</h4>
+          <h3 itemprop="name">${f.q}</h3>
           <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </div>
         <div class="faq-a" id="exp-faq-${i}" role="region" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">${f.a}</p></div>
@@ -719,7 +719,7 @@ ${nav('location')}
         <div class="loc-info-card rv">
           <div class="loc-info-icon"><i class="fas fa-map-marker-alt"></i></div>
           <div>
-            <h4>Address</h4>
+            <div class="loc-h">Address</div>
             <p>서울 중구 남대문로9길 51<br>효덕빌딩 3층 301호</p>
             <span class="loc-detail">시청역 5분 · 명동역 8분 · 을지로입구역 7분 · 회현역 6분</span>
           </div>
@@ -727,7 +727,7 @@ ${nav('location')}
         <div class="loc-info-card rv rv-d1">
           <div class="loc-info-icon"><i class="fas fa-phone-alt"></i></div>
           <div>
-            <h4>Phone</h4>
+            <div class="loc-h">Phone</div>
             <p><a href="tel:02-756-2828" style="color:var(--gold-deep);font-weight:700;font-size:1.3rem;font-family:var(--font-mono);letter-spacing:2px;">02.756.2828</a></p>
             <span class="loc-detail">FAX 02-754-8188</span>
           </div>
@@ -735,7 +735,7 @@ ${nav('location')}
         <div class="loc-info-card rv rv-d2">
           <div class="loc-info-icon"><i class="fas fa-clock"></i></div>
           <div>
-            <h4>Hours</h4>
+            <div class="loc-h">Hours</div>
             <div class="loc-hours-grid">
               <span class="loc-day">Mon</span><span class="loc-time">09:30 - 18:30</span>
               <span class="loc-day">Tue</span><span class="loc-time">09:30 - 18:30</span>
@@ -761,7 +761,7 @@ ${nav('location')}
     <div class="dir-grid">
       <div class="dir-card rv">
         <div class="dir-icon"><i class="fas fa-subway"></i></div>
-        <h4>지하철</h4>
+        <h3>지하철</h3>
         <p><strong>1·2호선 시청역</strong> 4·5번 출구 도보 5분</p>
         <p><strong>4호선 명동역</strong> 3번 출구 도보 8분</p>
         <p><strong>2호선 을지로입구역</strong> 1번 출구 도보 7분</p>
@@ -772,12 +772,12 @@ ${nav('location')}
       </div>
       <div class="dir-card rv rv-d1">
         <div class="dir-icon"><i class="fas fa-bus"></i></div>
-        <h4>버스</h4>
+        <h3>버스</h3>
         <p><strong>남대문시장 정류장</strong> 하차<br>간선: 402, 405, 501, 507<br>지선: 7017, 7021</p>
       </div>
       <div class="dir-card rv rv-d2">
         <div class="dir-icon"><i class="fas fa-car"></i></div>
-        <h4>자가용</h4>
+        <h3>자가용</h3>
         <p><strong>효덕빌딩 주변 유료 주차장</strong> 이용<br>주차 공간이 제한적이오니<br>대중교통 이용을 권장합니다.</p>
       </div>
     </div>
@@ -823,7 +823,7 @@ ${nav('location')}
       ${locFaq.map((f, i) => `
       <div class="faq-item rv" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="loc-faq-${i}" onclick="var o=this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');this.setAttribute('aria-expanded',o);" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
-          <h4 itemprop="name">${f.q}</h4>
+          <h3 itemprop="name">${f.q}</h3>
           <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </div>
         <div class="faq-a" id="loc-faq-${i}" role="region" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">${f.a}</p></div>

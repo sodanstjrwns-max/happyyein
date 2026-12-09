@@ -360,13 +360,13 @@ ${nav()}
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:48px;">
       ${[page.optionA, page.optionB].map((opt, idx) => `
       <div style="padding:32px;border-radius:16px;background:var(--dark-card);border:1px solid ${idx === 0 ? 'rgba(247,186,24,0.2)' : 'rgba(255,255,255,0.06)'};">
-        <h3 style="font-family:var(--font-kr);font-size:1.1rem;font-weight:800;color:${idx === 0 ? 'var(--gold)' : 'var(--white)'};margin-bottom:20px;text-align:center;">${opt.name}</h3>
+        <h2 style="font-family:var(--font-kr);font-size:1.1rem;font-weight:800;color:${idx === 0 ? 'var(--gold)' : 'var(--white)'};margin-bottom:20px;text-align:center;">${opt.name}</h2>
         <div style="margin-bottom:20px;">
-          <h4 style="font-family:var(--font-kr);font-size:0.8rem;color:#4CAF50;margin-bottom:8px;font-weight:600;">✅ 장점</h4>
+          <h3 style="font-family:var(--font-kr);font-size:0.8rem;color:#4CAF50;margin-bottom:8px;font-weight:600;">✅ 장점</h3>
           <ul style="list-style:none;padding:0;">${opt.pros.map(p => `<li style="font-family:var(--font-kr);font-size:0.82rem;color:var(--gray-light);line-height:1.8;padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:#4CAF50;">+</span>${p}</li>`).join('')}</ul>
         </div>
         <div style="margin-bottom:20px;">
-          <h4 style="font-family:var(--font-kr);font-size:0.8rem;color:#FF7043;margin-bottom:8px;font-weight:600;">⚠️ 단점</h4>
+          <h3 style="font-family:var(--font-kr);font-size:0.8rem;color:#FF7043;margin-bottom:8px;font-weight:600;">⚠️ 단점</h3>
           <ul style="list-style:none;padding:0;">${opt.cons.map(c => `<li style="font-family:var(--font-kr);font-size:0.82rem;color:var(--gray);line-height:1.8;padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:#FF7043;">-</span>${c}</li>`).join('')}</ul>
         </div>
         <div style="padding:12px 16px;border-radius:10px;background:rgba(255,255,255,0.03);">
@@ -388,7 +388,7 @@ ${nav()}
     <div itemscope itemtype="https://schema.org/FAQPage" style="margin-bottom:48px;">
       ${page.faq.map(f => `
       <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question" style="padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.06);">
-        <h4 itemprop="name" style="font-family:var(--font-kr);font-size:0.95rem;font-weight:700;color:var(--white);margin-bottom:8px;">Q. ${f.q}</h4>
+        <h3 itemprop="name" style="font-family:var(--font-kr);font-size:0.95rem;font-weight:700;color:var(--white);margin-bottom:8px;">Q. ${f.q}</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" style="font-family:var(--font-kr);font-size:0.85rem;color:var(--gray);line-height:1.8;">${f.a}</p></div>
       </div>`).join('')}
     </div>

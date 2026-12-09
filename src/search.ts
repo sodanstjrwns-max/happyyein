@@ -206,7 +206,7 @@ export async function renderSearchPage(query: string, db: D1Database): Promise<s
   // 검색 결과 페이지는 noindex (thin content 방지), 검색 홈은 index
   return `${head({
     title: hasQuery ? `"${q}" 검색 결과` : '통합 검색 — 증상·비용·치료법 한번에 찾기',
-    description: hasQuery ? `행복한예인치과에서 "${q}" 검색 결과 ${total}건` : '행복한예인치과 통합 검색. 증상별 가이드, 치료비용, 치료 비교, 치과 용어 백과사전을 한 번에 검색하세요.',
+    description: hasQuery ? `행복한예인치과에서 "${q}" 검색 결과 ${total}건` : '행복한예인치과 통합 검색. 증상별 가이드, 치료비용, 치료 비교, 치과 용어 백과사전을 한 번에 검색하세요. 서울 중구 남대문로9길 51, 시청역·명동 행복한예인치과 홈페이지 안에서 찾습니다.',
     path: hasQuery ? `/search` : '/search',
     noindex: hasQuery,
     breadcrumbs: [{ name: '홈', url: '/' }, { name: '검색', url: '/search' }],

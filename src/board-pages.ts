@@ -620,10 +620,15 @@ export async function boardListPage(board: string, db: D1Database, page: number 
     ],
   }];
 
-  const title = `${catName ? catName + ' ' : ''}${cfg.name}${page > 1 ? ` (${page}페이지)` : ''}`;
-  const desc = catName
-    ? `행복한예인치과 ${catName} 관련 ${cfg.name === '블로그' ? '칼럼' : '치료 사례'} 모음${page > 1 ? ` ${page}페이지` : ''} — 시청역·명동 통합치의학과 전문의가 진료 과정과 주의사항을 설명합니다.`
-    : (page > 1 ? `${cfg.metaDesc} (${page}페이지)` : cfg.metaDesc);
+  // 검색 제목: 「블로그 | 병원명」(13자)·「공지사항 | 병원명」(14자)은 너무 짧아 목록 성격을 덧붙인다 (화면 제목은 그대로)
+  const listTitle = catName ? `${catName} ${cfg.name}` : board === 'blog' ? '치과 칼럼 블로그' : board === 'notice' ? '공지사항·병원 소식' : cfg.name;
+  const title = `${listTitle}${page > 1 ? ` (${page}페이지)` : ''}`;
+  // 검색 설명 80~150자: 분류 목록은 그 목록의 최근 글 제목, 전체 목록은 진료 분야를 덧붙인다
+  const firstTitle = posts[0]?.title ? String(posts[0].title).replace(/\s+/g, ' ').trim() : '';
+  let desc = catName
+    ? `행복한예인치과 ${catName} 관련 ${cfg.name === '블로그' ? '칼럼' : '치료 사례'} 모음${page > 1 ? ` ${page}페이지` : ''} — 시청역·명동 통합치의학과 전문의가 진료 과정과 주의사항을 설명합니다.${firstTitle ? ` 최근 글: ${firstTitle}.` : ''}`
+    : `${cfg.metaDesc}${board === 'blog' ? ' 시청역·명동 통합치의학과 전문의가 임플란트·보존·심미·교정 진료 과정과 주의사항을 설명합니다.' : ' 서울 중구 남대문로9길 51, 시청역·명동 행복한예인치과(02-756-2828).'}${page > 1 ? ` (${page}페이지)` : ''}`;
+  if (desc.length > 150) desc = desc.substring(0, 149).replace(/\s+\S*$/, '') + '…';
   const noindexFollow = countOk && (total === 0 || page > totalPages);
 
   // 게시물이 하나도 없는 목록은 얇은 페이지 — 글이 생길 때까지 noindex, follow (사이트맵에서도 제외)
@@ -777,6 +782,8 @@ export async function boardDetailPage(board: string, db: D1Database, postId: str
   else if (plain.length >= 50) pageDesc = plain;
   else if (board === 'before-after') pageDesc = `${postTitle} — ${caseAuto} 행복한예인치과(시청역·명동).`;
   else pageDesc = `${postTitle} — 행복한예인치과 ${cfg.name}.`;
+  // 80자가 안 되면 그 글의 진료 분야·게시일을 덧붙인다 (저장된 값만)
+  if (pageDesc.length < 80) pageDesc = `${pageDesc.replace(/\s+$/, '')} ${txName ? `${txName} ` : ''}${board === 'before-after' ? '치료 사례' : board === 'notice' ? '공지' : '칼럼'}, ${kstYmd(post.created_at)} 행복한예인치과(시청역·명동) 게시.`;
   if (pageDesc.length > 160) pageDesc = pageDesc.substring(0, 157).replace(/\s+\S*$/, '') + '…';
 
   // keywords 메타 (기존 유지)

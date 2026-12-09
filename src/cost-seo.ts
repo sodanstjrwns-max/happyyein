@@ -461,7 +461,7 @@ ${nav()}
       ${costPages.map(p => `
       <a href="/cost/${p.slug}" style="display:block;padding:32px;border-radius:16px;background:var(--dark-card);border:1px solid rgba(255,255,255,0.06);transition:all 0.3s;text-decoration:none;">
         <div style="font-family:var(--font-kr);font-size:0.7rem;color:var(--gold);text-transform:uppercase;letter-spacing:2px;margin-bottom:8px;">${p.treatment}</div>
-        <h3 style="font-family:var(--font-kr);font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:12px;">${p.treatment} 비용 안내</h3>
+        <h2 style="font-family:var(--font-kr);font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:12px;">${p.treatment} 비용 안내</h2>
         <p style="font-family:var(--font-kr);font-size:0.82rem;color:var(--gray);line-height:1.7;margin-bottom:16px;">${p.priceRange}</p>
         <div style="display:flex;align-items:center;gap:8px;">
           <span style="font-family:var(--font-kr);font-size:0.75rem;color:var(--gold);font-weight:600;">자세히 보기 →</span>
@@ -470,7 +470,7 @@ ${nav()}
     </div>
 
     <div style="margin-top:64px;padding:40px;border-radius:16px;background:rgba(247,186,24,0.06);border:1px solid rgba(247,186,24,0.15);text-align:center;">
-      <h3 style="font-family:var(--font-kr);font-size:1.1rem;font-weight:700;color:var(--gold);margin-bottom:12px;">💡 비용 상담은 무료입니다</h3>
+      <h2 style="font-family:var(--font-kr);font-size:1.1rem;font-weight:700;color:var(--gold);margin-bottom:12px;">💡 비용 상담은 무료입니다</h2>
       <p style="font-family:var(--font-kr);font-size:0.85rem;color:var(--gray);line-height:1.8;margin-bottom:24px;">
         CT 촬영 기반 정밀 진단 후, 환자 상태에 맞는 정확한 비용을 안내합니다.<br>
         과잉진료 없는 투명한 비용. 부담 없이 상담해 주세요.
@@ -625,7 +625,7 @@ ${nav()}
       <div style="display:flex;gap:20px;align-items:flex-start;padding:20px 0;${i < page.process.length - 1 ? 'border-bottom:1px solid rgba(255,255,255,0.06);' : ''}">
         <div style="min-width:36px;height:36px;border-radius:50%;background:rgba(247,186,24,0.15);display:flex;align-items:center;justify-content:center;font-family:var(--font-number);font-size:1rem;color:var(--gold);">${i + 1}</div>
         <div style="flex:1;">
-          <h4 style="font-family:var(--font-kr);font-size:0.95rem;font-weight:700;color:var(--white);margin-bottom:4px;">${s.step}</h4>
+          <h3 style="font-family:var(--font-kr);font-size:0.95rem;font-weight:700;color:var(--white);margin-bottom:4px;">${s.step}</h3>
           <p style="font-family:var(--font-kr);font-size:0.82rem;color:var(--gray);line-height:1.6;">${s.desc}</p>
         </div>
         <div style="padding:6px 14px;border-radius:20px;background:rgba(247,186,24,0.08);border:1px solid rgba(247,186,24,0.15);font-family:var(--font-kr);font-size:0.72rem;color:var(--gold);white-space:nowrap;">${s.cost}</div>
@@ -646,7 +646,7 @@ ${nav()}
     <div itemscope itemtype="https://schema.org/FAQPage" style="margin-bottom:48px;">
       ${page.faq.map(f => `
       <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question" style="padding:24px 0;border-bottom:1px solid rgba(255,255,255,0.06);">
-        <h4 itemprop="name" style="font-family:var(--font-kr);font-size:0.95rem;font-weight:700;color:var(--white);margin-bottom:8px;cursor:pointer;">Q. ${f.q}</h4>
+        <h3 itemprop="name" style="font-family:var(--font-kr);font-size:0.95rem;font-weight:700;color:var(--white);margin-bottom:8px;cursor:pointer;">Q. ${f.q}</h3>
         <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
           <p itemprop="text" style="font-family:var(--font-kr);font-size:0.85rem;color:var(--gray);line-height:1.8;">${f.a}</p>
         </div>

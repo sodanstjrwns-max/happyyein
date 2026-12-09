@@ -369,7 +369,7 @@ ${nav('encyclopedia')}
       ${terms.map(t => `
       <a href="/encyclopedia/${t.id}" class="enc-card rv" data-cat="${t.category}" data-term="${t.term}" data-en="${(t.termEn || '').toLowerCase()}" data-short="${t.short}">
         <div class="enc-card-cat"><i class="${CATEGORIES.find(c => c.id === t.category)?.icon || 'fas fa-tooth'}"></i> ${CATEGORIES.find(c => c.id === t.category)?.label || ''}</div>
-        <h3>${t.term}${t.termEn ? ` <small>${t.termEn}</small>` : ''}</h3>
+        <h2>${t.term}${t.termEn ? ` <small>${t.termEn}</small>` : ''}</h2>
         <p>${t.short}</p>
         ${t.treatmentLink ? `<span class="enc-card-link"><i class="fas fa-arrow-right"></i> 관련 진료</span>` : ''}
       </a>`).join('')}
@@ -390,7 +390,7 @@ ${nav('encyclopedia')}
       ${faqData.map((f, i) => `
       <div class="faq-item rv" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
         <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="enc-faq-${i}" onclick="var o=this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');this.setAttribute('aria-expanded',o);" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
-          <h4 itemprop="name">${f.q}</h4>
+          <h3 itemprop="name">${f.q}</h3>
           <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </div>
         <div class="faq-a" id="enc-faq-${i}" role="region" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">${f.a}</p></div>

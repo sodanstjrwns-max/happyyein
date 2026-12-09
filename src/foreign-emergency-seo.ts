@@ -35,6 +35,7 @@ export interface ForeignPage {
 }
 
 import { EXPANSION_EN_PAGES } from './foreign-seo-expansion-en'
+import { fitTitleTail, fitDescMax } from './meta-fit'
 import { EXPANSION_JA_PAGES } from './foreign-seo-expansion-ja'
 import { EXPANSION_ZH_PAGES } from './foreign-seo-expansion-zh'
 
@@ -468,6 +469,15 @@ export function renderForeignSeoPage(slug: string): string | null {
   const fullUrl = `${SITE_DOMAIN}/en/${page.slug.startsWith('ja/') || page.slug.startsWith('zh/') ? page.slug : page.slug}`
   const canonicalUrl = `${SITE_DOMAIN}/en/${page.slug}`
   const langCode = page.lang
+  // 검색용 제목·설명 길이 맞춤 — 화면(히어로 문구)은 page.metaDesc 그대로 쓴다.
+  // 65자 넘는 제목은 꼬리를 줄이고, 160자 넘는 설명은 문장 단위로 줄인다.
+  // 70자가 안 되는 일본어·중국어 설명에는 병원 주소·전화(사실 정보)를 덧붙인다.
+  const metaTitle = fitTitleTail(page.title)
+  let metaDescFit = fitDescMax(page.metaDesc)
+  if (metaDescFit.length < 70 && page.lang !== 'en') {
+    const sep = /[。.！!？?]$/.test(metaDescFit) ? '' : '。'
+    metaDescFit = `${metaDescFit}${sep}${CLINIC.address[page.lang]}、TEL ${CLINIC.intlTel}`
+  }
   const langLabel = langCode === 'en' ? 'English' : langCode === 'ja' ? '日本語' : '中文'
   const homeLabel = langCode === 'en' ? 'Home' : langCode === 'ja' ? 'ホーム' : '首页'
   const emergencyLabel = langCode === 'en' ? 'Emergency Dental' : langCode === 'ja' ? '緊急歯科' : '紧急牙科'
@@ -584,15 +594,15 @@ export function renderForeignSeoPage(slug: string): string | null {
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=fav20261014">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=fav20261014">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=fav20261014">
-<title>${page.title}</title>
-<meta name="description" content="${page.metaDesc}">
+<title>${metaTitle}</title>
+<meta name="description" content="${metaDescFit}">
 <meta name="keywords" content="${page.keywords}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${canonicalUrl}">
 ${hreflangTags}
 <meta property="og:type" content="article">
-<meta property="og:title" content="${page.title}">
-<meta property="og:description" content="${page.metaDesc}">
+<meta property="og:title" content="${metaTitle}">
+<meta property="og:description" content="${metaDescFit}">
 <meta property="og:url" content="${canonicalUrl}">
 <meta property="og:image" content="${SITE_DOMAIN}/static/img/dr-han-smile.jpg">
 <meta property="og:locale" content="${langCode === 'en' ? 'en_US' : langCode === 'ja' ? 'ja_JP' : 'zh_CN'}">
@@ -799,7 +809,7 @@ export function foreignEmergencyIndexPage(): string {
   const renderCategoryCards = (categories: ReturnType<typeof getCategoryPages>, langLabel: string) => {
     return categories.map(cat => `
       <div class="cat-section">
-        <div class="cat-label">${cat.emoji} ${langLabel === 'en' ? cat.en : langLabel === 'ja' ? cat.ja : cat.zh}</div>
+        <h2 class="cat-label">${cat.emoji} ${langLabel === 'en' ? cat.en : langLabel === 'ja' ? cat.ja : cat.zh}</h2>
         <div class="page-grid">
           ${cat.pages.map(p => `<a href="/en/${p.slug}" class="page-card"><h3>${p.heroEmoji} ${p.h1}</h3><p>${p.metaDesc.substring(0, 90)}...</p></a>`).join('')}
         </div>
@@ -817,8 +827,8 @@ export function foreignEmergencyIndexPage(): string {
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=fav20261014">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=fav20261014">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=fav20261014">
-<title>Dental Care for Tourists & Expats in Seoul — ${totalPages} Pages in EN/JA/ZH — Happy Yein Dental</title>
-<meta name="description" content="Complete dental care guide for foreigners in Seoul: ${enCount} English, ${jaCount} Japanese, ${zhCount} Chinese pages covering emergencies, cosmetic dentistry, implants, cost guides, and more. Walk-in welcome, Myeongdong.">
+<title>Dental Care for Tourists & Expats in Seoul — EN/JA/ZH Guides</title>
+<meta name="description" content="Dental care guides for foreigners in Seoul: ${enCount} English, ${jaCount} Japanese, ${zhCount} Chinese pages on emergencies, implants, whitening and costs. Myeongdong.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${SITE_DOMAIN}/en/guides">
 <link rel="alternate" hreflang="en" href="${SITE_DOMAIN}/en/guides">
@@ -850,6 +860,10 @@ export function foreignEmergencyIndexPage(): string {
     "availableLanguage": [{ "@type": "Language", "name": "Korean" }, { "@type": "Language", "name": "English" }],
     "medicalSpecialty": ["Dentistry", "Emergency Medicine"]
   }).replace(/</g, '\\u003c')}</script>
+<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+  { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_DOMAIN}/en` },
+  { "@type": "ListItem", "position": 2, "name": "Dental Care Guides", "item": `${SITE_DOMAIN}/en/guides` }
+] })}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:#0A0A0A;color:#F5F2ED;font-family:'Noto Sans KR',sans-serif;-webkit-font-smoothing:antialiased;}
