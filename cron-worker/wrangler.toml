@@ -2,8 +2,10 @@ name = "happyyein-cron"
 main = "index.js"
 compatibility_date = "2026-04-07"
 
+# 자동 업로드 종료 (2026-10-27 사용자 요청). 재개하려면 아래 줄 복구 후 재배포.
 [triggers]
-crons = ["0 22 * * *"]
+crons = []
+# crons = ["0 22 * * *"]
 
 [vars]
 BLOG_URL = "https://happyyein.kr/api/auto-blog/generate"

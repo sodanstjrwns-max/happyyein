@@ -616,6 +616,12 @@ function requireBlogSecret(env: Bindings, authHeader: string | undefined): boole
   return authHeader === `Bearer ${secret}`
 }
 
+// 자동 발행 종료(2026-10-27 예약 중지, 2026-12-25 대표 지시로 생성 주소까지 닫음). 다시 열려면 대표 확인 후 true 로 바꾼다.
+const AUTO_PUBLISH_ENABLED: boolean = false
+const closed = async (c: any, next: any) => AUTO_PUBLISH_ENABLED ? next() : c.json({ error: '자동 발행이 종료되었습니다.' }, 410)
+autoBlog.use('/generate', closed)
+autoBlog.use('/generate-batch', closed)
+
 // POST /api/auto-blog/generate — 수동 트리거 (1개 생성)
 autoBlog.post('/generate', async (c) => {
   // 인증: Admin JWT 또는 AUTO_BLOG_SECRET
@@ -713,6 +719,7 @@ autoBlog.get('/history', async (c) => {
 
 // ===== Cloudflare Cron Handler (Scheduled Event) =====
 export async function handleScheduled(env: Bindings): Promise<void> {
+  if (!AUTO_PUBLISH_ENABLED) return
   // D1에서 직접 실행
   const result = await generateAndSave(env.DB, env)
   console.log(`[Auto Blog] ${result.success ? '성공' : '실패'}: ${result.success ? result.title : result.error}`)
