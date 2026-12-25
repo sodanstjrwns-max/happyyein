@@ -22,8 +22,8 @@ type Opts = {
   isCrawler: (userAgent: string | null | undefined) => boolean
   /** 구글에만 가린 경로인가 (google-hide 의 isGoogleHiddenPath) */
   isHidden: (pathname: string) => boolean
-  /** 가린 날짜 YYYY-MM-DD — 정리용 사이트맵의 lastmod */
-  hiddenSince: string
+  /** 가린 날짜 YYYY-MM-DD — 정리용 사이트맵의 lastmod. 구역마다 다르면 경로를 받는 함수로 */
+  hiddenSince: string | ((pathname: string) => string)
 }
 
 const SITEMAP_RE = /^\/sitemap[^/]*\.xml$/
@@ -101,8 +101,9 @@ export function installGoogleSitemap(app: any, o: Opts): void {
         else if (hidden(loc)) out.add(loc)
       }
     }
+    const since = (l: string) => (typeof o.hiddenSince === 'string' ? o.hiddenSince : o.hiddenSince(pathOf(l)))
     const rows = [...out].sort().slice(0, 45000)
-    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.map((l) => `  <url><loc>${l}</loc><lastmod>${o.hiddenSince}</lastmod></url>`).join('\n')}\n</urlset>`
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.map((l) => `  <url><loc>${l}</loc><lastmod>${since(l)}</lastmod></url>`).join('\n')}\n</urlset>`
     return c.body(xml, 200, { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'X-Robots-Tag': 'noindex' })
   })
 }
