@@ -164,23 +164,17 @@ LED照射による本格的ホワイトニング。<br>
   {
     slug: 'ja/dental-implant-seoul',
     lang: 'ja', heroEmoji: '🔩',
-    title: 'ソウルでインプラント｜1本₩1,200,000〜・認定専門医｜ハッピーイェイン歯科',
-    metaDesc: 'ソウルでインプラント治療。Osstem・Straumann・Nobel Biocare対応。1本₩1,200,000〜。歯学博士・認定専門医が担当。明洞 会賢駅徒歩6分。',
+    title: 'ソウルでインプラント｜統合歯科認定専門医｜ハッピーイェイン歯科',
+    metaDesc: 'ソウルでインプラント治療。慶熙大学校歯学博士・統合歯科認定専門医が担当。費用はCT診断後に個別にご案内。明洞 会賢駅徒歩6分。',
     h1: 'ソウルでインプラント — 費用と治療の流れ',
     keywords: 'インプラント ソウル, 韓国 インプラント 費用, 明洞 インプラント, 韓国 歯科 インプラント ツーリズム',
-    introParagraph: `ハッピーイェイン歯科では、<strong>慶熙大学校歯学博士・統合歯科認定専門医</strong>がOsstem・Straumann・Nobel Biocareのインプラントシステムを使用して治療します。費用は下の表をご覧ください。`,
+    introParagraph: `ハッピーイェイン歯科では、<strong>慶熙大学校歯学博士・統合歯科認定専門医</strong>が診断から埋入まで担当します。費用はCTで骨の状態を確認してから個別にご案内します。`,
     sections: [
-      { heading: '💎 インプラント費用', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">システム</th><th style="padding:10px 12px;text-align:left;">費用（1本）</th><th style="padding:10px 12px;text-align:left;">日本円目安</th></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Osstem（韓国プレミアム）</td><td style="padding:8px 12px;">₩1,200,000〜1,500,000</td><td style="padding:8px 12px;">約132,000〜165,000円</td></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Straumann（スイス）</td><td style="padding:8px 12px;">₩1,800,000〜2,200,000</td><td style="padding:8px 12px;">約198,000〜242,000円</td></tr>
-<tr><td style="padding:8px 12px;">Nobel Biocare（スウェーデン）</td><td style="padding:8px 12px;">₩2,000,000〜2,500,000</td><td style="padding:8px 12px;">約220,000〜275,000円</td></tr>
-</table>
-<p><strong>費用に含まれるもの:</strong> インプラント体 + アバットメント + クラウン + CT撮影 + 全てのフォローアップ</p>` },
+      { heading: '💎 インプラント費用', content: `<p>インプラントの費用は、CTで骨の状態を確認したうえで、本数・部位・骨移植の有無に合わせて個別にご案内します。</p>
+<p>使用するインプラントの種類も、診察のあとで担当医がご説明します。</p>` },
       { heading: '🏆 なぜ韓国でインプラント？', content: `<ul>
-<li><strong>Osstemは韓国生まれ</strong> — 世界第3位のインプラントメーカー</li>
 <li><strong>最新技術</strong> — CTガイド手術、デジタルプランニング</li>
-<li><strong>認定専門医</strong> — 慶熙大学校・延世大学校で研鑽</li>
+<li><strong>統合歯科認定専門医</strong> — 慶熙大学校歯学博士の院長が担当</li>
 </ul>` },
       { heading: '📅 旅行者向けスケジュール', content: `<div style="display:grid;gap:12px;">
 <div style="background:rgba(247,186,24,0.04);padding:16px;border-radius:12px;border:1px solid rgba(247,186,24,0.12);">
@@ -198,13 +192,12 @@ LED照射による本格的ホワイトニング。<br>
     ],
     faq: [
       { q: '短期旅行でインプラントは可能ですか？', a: 'インプラント埋入手術は初日に可能です（1-2時間）。ただし最終的なクラウン装着は3-6ヶ月後の治癒後になるため、2回の訪韓が必要です。即時荷重（同日クラウン）が可能な場合もありますのでご相談ください。' },
-      { q: 'どのメーカーがおすすめですか？', a: '多くの患者様にはOsstemが品質とコストのバランスに優れています。より高級なケースではStraumannやNobel Biocareをご案内します。骨の状態により最適なものをお勧めします。' },
+      { q: 'どのインプラントを使いますか？', a: '骨の状態と治療計画に合わせて、診察のあとで担当医がご説明します。' },
       { q: '痛みはありますか？', a: '局所麻酔で施術中は痛みを感じません。術後2-3日は軽い痛みがありますが、処方薬で管理可能です。' },
-      { q: '全顎インプラントもできますか？', a: 'はい。院長のハン先生は全顎リハビリテーションの専門家です。All-on-4、All-on-6にも対応しています。' }
+      { q: '全顎インプラントもできますか？', a: 'お口全体の状態を診察してから、可能な方法と期間をご説明します。' }
     ],
     ctaText: 'インプラント無料相談',
-    ctaSubtext: 'CT撮影 · 治療計画 · 費用見積もり — 1回の来院で',
-    priceRange: '₩1,200,000 – ₩2,500,000'
+    ctaSubtext: 'CT撮影 · 治療計画 · 費用見積もり — 1回の来院で'
   },
 
   // ===== 5. 韓国 歯科治療費 ガイド (Cost Guide) =====
@@ -224,7 +217,7 @@ LED照射による本格的ホワイトニング。<br>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">コンポジット充填</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩80,000〜200,000</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">根管治療</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩200,000〜400,000</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">セラミッククラウン</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩400,000〜600,000</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">インプラント</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩1,200,000〜2,500,000</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">インプラント</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">CT診断後に個別案内</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">ホワイトニング</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩150,000〜300,000</td></tr>
 <tr><td style="padding:8px;">ラミネートベニア（1本）</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">₩500,000〜800,000</td></tr>
 </table>

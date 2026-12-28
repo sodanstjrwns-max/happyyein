@@ -176,23 +176,17 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
   {
     slug: 'dental-implant-seoul-korea',
     lang: 'en', heroEmoji: '🔩',
-    title: 'Dental Implants in Seoul, Korea — From ₩1,200,000 per Tooth',
-    metaDesc: 'Dental implants in Seoul, Korea from ₩1,200,000 ($900). Board-certified Integrated Dentistry specialist (PhD). Osstem, Straumann, Nobel Biocare available. Happy Yein Dental Myeongdong.',
-    h1: 'Dental Implants in Seoul — Implant Options & Fees',
+    title: 'Dental Implants in Seoul, Korea — Integrated Dentistry Specialist',
+    metaDesc: 'Dental implants in Seoul, Korea by a board-certified Integrated Dentistry specialist (PhD, Kyung Hee University). Fees are explained after a CT scan. Happy Yein Dental Myeongdong.',
+    h1: 'Dental Implants in Seoul — Fees & Treatment Steps',
     keywords: 'dental implant seoul, dental implant korea cost, tooth implant myeongdong, osstem implant korea, dental implant tourism korea',
-    introParagraph: `At <strong>Happy Yein Dental Clinic</strong>, our implant dentist, a board-certified specialist trained at <strong>Kyung Hee University</strong>, has placed thousands of implants. We use Osstem, Straumann and Nobel Biocare implant systems.`,
+    introParagraph: `At <strong>Happy Yein Dental Clinic</strong>, our implant dentist, a board-certified specialist trained at <strong>Kyung Hee University</strong>, handles your case from diagnosis to placement. Fees are explained after a CT scan of your bone.`,
     sections: [
-      { heading: '💎 Implant Options & Pricing', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">Implant System</th><th style="padding:10px 12px;text-align:left;">Cost per Tooth (KRW)</th><th style="padding:10px 12px;text-align:left;">Approx. USD</th></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Osstem (Korean premium)</td><td style="padding:8px 12px;">₩1,200,000 – ₩1,500,000</td><td style="padding:8px 12px;">$900 – $1,125</td></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Straumann (Swiss)</td><td style="padding:8px 12px;">₩1,800,000 – ₩2,200,000</td><td style="padding:8px 12px;">$1,350 – $1,650</td></tr>
-<tr><td style="padding:8px 12px;">Nobel Biocare (Swedish)</td><td style="padding:8px 12px;">₩2,000,000 – ₩2,500,000</td><td style="padding:8px 12px;">$1,500 – $1,875</td></tr>
-</table>
-<p><strong>Price includes:</strong> implant fixture + abutment + crown + CT scan + all follow-up visits.</p>` },
+      { heading: '💎 Implant Fees', content: `<p>Implant fees are explained individually after a CT scan of your bone, based on the number of implants, their location and whether a bone graft is needed.</p>
+<p>The implant system used is also explained by your dentist after the examination.</p>` },
       { heading: '🏆 Why Korea for Dental Implants?', content: `<ul>
-<li><strong>Osstem is Korean</strong> — the world's 3rd largest implant manufacturer, born here</li>
 <li><strong>Latest technology</strong> — CT-guided surgery, digital planning, immediate loading available</li>
-<li><strong>Board-certified specialists</strong> — trained at Kyung Hee University and Yonsei University</li>
+<li><strong>Board-certified specialist</strong> — Integrated Dentistry specialist with a PhD from Kyung Hee University</li>
 </ul>` },
       { heading: '📅 Treatment Timeline for Tourists', content: `<p>Implant treatment typically requires <strong>2 visits to Seoul</strong>:</p>
 <div style="display:grid;gap:12px;">
@@ -212,13 +206,12 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
     ],
     faq: [
       { q: 'Can I get a dental implant during a short trip to Seoul?', a: 'The implant placement (surgery) takes about 1-2 hours and can be done on day 1. However, the final crown is placed after 3-6 months of healing. Plan for 2 trips to Seoul, or ask about same-day immediate loading options.' },
-      { q: 'Which implant brand do you recommend?', a: 'Many patients choose Osstem. Straumann or Nobel Biocare are also available. Our doctors will recommend an option based on your bone condition and needs.' },
+      { q: 'Which implant system do you use?', a: 'Your dentist explains this after the examination, based on your bone condition and treatment plan.' },
       { q: 'Is dental implant surgery painful?', a: 'The surgery is done under local anesthesia — you won\'t feel pain during the procedure. Post-surgery discomfort is mild and managed with painkillers for 2-3 days.' },
-      { q: 'Do you offer full-mouth implant reconstruction?', a: 'Yes! Our director, Dr. Han, specializes in full-mouth rehabilitation. All-on-4 and All-on-6 solutions are available.' }
+      { q: 'Do you offer full-mouth implant reconstruction?', a: 'We examine your whole mouth first and then explain the possible options and timeline.' }
     ],
     ctaText: 'Get a Free Implant Consultation',
-    ctaSubtext: 'CT scan · Treatment plan · Cost estimate — in one visit',
-    priceRange: '₩1,200,000 – ₩2,500,000'
+    ctaSubtext: 'CT scan · Treatment plan · Cost estimate — in one visit'
   },
 
   // ===== 5. DENTAL VENEERS =====
@@ -281,7 +274,7 @@ Gradual whitening over 2 weeks. Great add-on to in-office treatment.<br>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Composite filling</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$60-150</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Root canal</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$150-300</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Porcelain crown</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$225-450</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Dental implant</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$900-1,875</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Dental implant</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">After CT exam</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Teeth whitening</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$112-225</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">Porcelain veneer (per tooth)</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$375-600</td></tr>
 <tr><td style="padding:8px;">Wisdom tooth extraction</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">$75-300</td></tr>

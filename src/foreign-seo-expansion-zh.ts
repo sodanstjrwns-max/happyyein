@@ -166,23 +166,17 @@ LED照射专业美白。<br>
   {
     slug: 'zh/dental-implant-seoul',
     lang: 'zh', heroEmoji: '🔩',
-    title: '首尔种植牙｜每颗₩1,200,000起·认证专科医生｜幸福艺人牙科',
-    metaDesc: '在首尔做种植牙。Osstem·Straumann·Nobel Biocare可选。每颗₩1,200,000起。认证专科医生（牙医学博士）。明洞 会贤站步行6分钟。',
+    title: '首尔种植牙｜综合牙科专科医生｜幸福艺人牙科',
+    metaDesc: '在首尔做种植牙。庆熙大学牙医学博士·综合牙科专科医生负责。费用在CT检查后单独告知。明洞 会贤站步行6分钟。',
     h1: '首尔种植牙 — 费用与治疗流程',
     keywords: '种植牙 首尔, 韩国 种植牙 费用, 明洞 种植牙, 韩国 牙科 种植旅游',
-    introParagraph: `幸福艺人牙科的种植牙医生为<strong>庆熙大学牙医学博士·认证综合牙科专科医生</strong>，已完成数千例种植手术。使用Osstem、Straumann、Nobel Biocare种植系统，费用请见下表。`,
+    introParagraph: `幸福艺人牙科的种植牙医生为<strong>庆熙大学牙医学博士·认证综合牙科专科医生</strong>，从诊断到植入亲自负责。费用在CT检查骨骼状况后单独告知。`,
     sections: [
-      { heading: '💎 种植牙费用', content: `<table style="width:100%;border-collapse:collapse;margin:16px 0;">
-<tr style="background:rgba(247,186,24,0.08);"><th style="padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.1);">系统</th><th style="padding:10px 12px;text-align:left;">每颗费用（韩元）</th><th style="padding:10px 12px;text-align:left;">人民币（约）</th></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Osstem（韩国高端）</td><td style="padding:8px 12px;">₩1,200,000〜1,500,000</td><td style="padding:8px 12px;">约6,000〜7,500元</td></tr>
-<tr><td style="padding:8px 12px;border-bottom:1px solid rgba(255,255,255,0.05);">Straumann（瑞士）</td><td style="padding:8px 12px;">₩1,800,000〜2,200,000</td><td style="padding:8px 12px;">约9,000〜11,000元</td></tr>
-<tr><td style="padding:8px 12px;">Nobel Biocare（瑞典）</td><td style="padding:8px 12px;">₩2,000,000〜2,500,000</td><td style="padding:8px 12px;">约10,000〜12,500元</td></tr>
-</table>
-<p><strong>费用包含：</strong>种植体 + 基台 + 牙冠 + CT拍摄 + 所有复诊</p>` },
+      { heading: '💎 种植牙费用', content: `<p>种植牙费用会在CT检查骨骼状况后，根据颗数、部位以及是否需要植骨单独告知。</p>
+<p>使用的种植体种类也会在检查后由主治医生说明。</p>` },
       { heading: '🏆 为什么选择韩国？', content: `<ul>
-<li><strong>Osstem是韩国品牌</strong> — 全球第三大种植牙制造商</li>
 <li><strong>最新技术</strong> — CT导航手术、数字化方案设计</li>
-<li><strong>认证专科医生</strong> — 庆熙大学·延世大学背景</li>
+<li><strong>综合牙科专科医生</strong> — 庆熙大学牙医学博士院长负责</li>
 </ul>` },
       { heading: '📅 游客治疗时间表', content: `<div style="display:grid;gap:12px;">
 <div style="background:rgba(247,186,24,0.04);padding:16px;border-radius:12px;border:1px solid rgba(247,186,24,0.12);">
@@ -200,13 +194,12 @@ LED照射专业美白。<br>
     ],
     faq: [
       { q: '短期旅行能做种植牙吗？', a: '种植手术可以在第一天完成（1-2小时），但最终牙冠需等待3-6个月愈合后安装，因此需要来韩两次。即刻种植（当天装冠）在部分病例中可行，请咨询。' },
-      { q: '推荐哪个品牌？', a: '大多数患者选择Osstem。高端需求可选Straumann或Nobel Biocare。医生会根据骨质条件推荐最适合的。' },
+      { q: '使用哪种种植体？', a: '会根据骨骼状况和治疗计划，在检查后由主治医生说明。' },
       { q: '种植手术痛吗？', a: '手术在局部麻醉下进行，疼痛感受因人而异。术后2-3天轻微疼痛，处方药即可控制。' },
-      { q: '可以做全口种植吗？', a: '可以。院长韩医生是全口修复专家，All-on-4和All-on-6方案均可提供。' }
+      { q: '可以做全口种植吗？', a: '检查整个口腔状况后，会说明可行的方法和所需时间。' }
     ],
     ctaText: '免费种植牙咨询',
-    ctaSubtext: 'CT拍摄 · 治疗方案 · 费用估算 — 一次到位',
-    priceRange: '₩1,200,000 – ₩2,500,000'
+    ctaSubtext: 'CT拍摄 · 治疗方案 · 费用估算 — 一次到位'
   },
 
   // ===== 5. 韩国牙科费用指南 (Cost Guide) =====
@@ -226,7 +219,7 @@ LED照射专业美白。<br>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">树脂补牙</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">400-1,000元</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">根管治疗</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">1,000-2,000元</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">全瓷牙冠</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">2,000-3,000元</td></tr>
-<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">种植牙</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">6,000-12,500元</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">种植牙</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">CT检查后单独告知</td></tr>
 <tr><td style="padding:8px;border-bottom:1px solid rgba(255,255,255,0.05);">牙齿美白</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">750-1,500元</td></tr>
 <tr><td style="padding:8px;">瓷贴面（每颗）</td><td style="padding:8px;text-align:center;color:#F7BA18;font-weight:700;">2,500-4,000元</td></tr>
 </table>
