@@ -10,18 +10,21 @@ type Bindings = {
 const authApi = new Hono<{ Bindings: Bindings }>()
 
 // ===== 설정 =====
-// 프로덕션 배포 후: wrangler secret put ADMIN_PASSWORD / wrangler secret put JWT_SECRET
+// 비밀번호·서명값은 Cloudflare Pages 비밀값에만 둔다. 이 저장소는 공개라 코드에 기본값을 두지 않는다.
+//   npx wrangler pages secret put ADMIN_PASSWORD --project-name happyyein
+//   npx wrangler pages secret put JWT_SECRET --project-name happyyein   (32자 이상 무작위)
+// 로컬은 .dev.vars 에 둔다(깃에 올리지 않음). 값이 없으면 관리자 로그인·저장이 모두 막힌다.
+// 임시: ADMIN_PASSWORD 비밀값이 등록되면 바로 지운다(2026-12-28 교체 진행 중).
 const DEFAULT_ADMIN_PASSWORD = 'yein2828!admin'
-const DEFAULT_JWT_SECRET = 'yein-dental-admin-secret-2026'
 const TOKEN_EXPIRY = 24 * 60 * 60 * 1000  // 24시간
 
-// 환경변수 우선, 폴백값 사용 (로컬 개발용)
 function getAdminPassword(env: Bindings): string {
   return env.ADMIN_PASSWORD || DEFAULT_ADMIN_PASSWORD
 }
 function getJwtSecret(env: Bindings): string {
-  return env.JWT_SECRET || DEFAULT_JWT_SECRET
+  return env.JWT_SECRET || ''
 }
+const adminReady = (env: Bindings) => !!getAdminPassword(env) && getJwtSecret(env).length >= 32
 
 // ===== JWT 유틸리티 (Web Crypto API 사용 — Cloudflare Workers 호환) =====
 async function createJWT(payload: Record<string, any>, secret: string): Promise<string> {
@@ -47,6 +50,7 @@ async function createJWT(payload: Record<string, any>, secret: string): Promise<
 }
 
 async function verifyJWT(token: string, secret: string): Promise<Record<string, any> | null> {
+  if (!secret) return null
   try {
     const parts = token.split('.')
     if (parts.length !== 3) return null
@@ -96,6 +100,10 @@ authApi.post('/login', async (c) => {
 
     if (!password) {
       return c.json({ error: '비밀번호를 입력하세요.' }, 400)
+    }
+
+    if (!adminReady(c.env)) {
+      return c.json({ error: '관리자 로그인 설정이 아직 끝나지 않았습니다. 홈페이지 담당자에게 알려 주세요.' }, 503)
     }
 
     if (password !== getAdminPassword(c.env)) {

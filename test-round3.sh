@@ -110,7 +110,7 @@ check "$([ "$R" = "401" ] && echo true || echo false)" "잘못된 토큰 차단 
 # 3. 관리자 로그인
 # =============================
 section "3. 관리자 로그인"
-ADMIN_R=$(curl -s "$BASE/api/auth/login" -X POST -H "Content-Type: application/json" -d '{"password":"yein2828!admin"}')
+ADMIN_R=$(curl -s "$BASE/api/auth/login" -X POST -H "Content-Type: application/json" -d "{\"password\":\"${ADMIN_PASSWORD:?ADMIN_PASSWORD 환경변수 필요}\"}")
 ADMIN_TK=$(echo "$ADMIN_R" | python3 -c "import sys,json; print(json.load(sys.stdin).get('token',''))" 2>/dev/null || echo "")
 check "$([ -n "$ADMIN_TK" ] && echo true || echo false)" "관리자 로그인 성공"
 

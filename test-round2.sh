@@ -127,7 +127,7 @@ echo ""
 # ============================================================
 echo "🔐 [3] 관리자 로그인"
 echo "────────────────────────────────"
-RES=$(curl -s -X POST "$BASE/api/auth/login" -H "Content-Type: application/json" -d '{"password":"yein2828!admin"}')
+RES=$(curl -s -X POST "$BASE/api/auth/login" -H "Content-Type: application/json" -d "{\"password\":\"${ADMIN_PASSWORD:?ADMIN_PASSWORD 환경변수 필요}\"}")
 ADMIN_TOKEN=$(echo "$RES" | python3 -c "import sys,json;print(json.load(sys.stdin).get('token',''))" 2>/dev/null)
 [ -n "$ADMIN_TOKEN" ] && check "관리자 로그인 성공" "true" "true" || check "관리자 로그인 성공" "true" "false"
 

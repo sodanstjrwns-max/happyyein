@@ -5,12 +5,15 @@ type Bindings = { DB: D1Database; USER_JWT_SECRET?: string }
 const userAuthApi = new Hono<{ Bindings: Bindings }>()
 
 // ===== 설정 =====
-// 프로덕션: wrangler secret put USER_JWT_SECRET
-const DEFAULT_USER_JWT_SECRET = 'yein-dental-user-secret-2026'
+// 회원 로그인 서명값은 Cloudflare Pages 비밀값에만 둔다. 이 저장소는 공개라 코드에 기본값을 두지 않는다.
+//   npx wrangler pages secret put USER_JWT_SECRET --project-name happyyein   (32자 이상 무작위)
+// 로컬은 .dev.vars. 값이 없으면 회원 가입·로그인·내 정보가 모두 막힌다.
 const TOKEN_EXPIRY = 7 * 24 * 60 * 60 * 1000  // 7일
 function getUserJwtSecret(env: Bindings): string {
-  return env.USER_JWT_SECRET || DEFAULT_USER_JWT_SECRET
+  return env.USER_JWT_SECRET || ''
 }
+const memberReady = (env: Bindings) => getUserJwtSecret(env).length >= 32
+const NOT_READY = '회원 기능 점검 중입니다. 잠시 뒤 다시 시도해 주세요.'
 
 // ===== JWT 유틸리티 (Web Crypto API) =====
 async function createJWT(payload: Record<string, any>, secret: string): Promise<string> {
@@ -26,6 +29,7 @@ async function createJWT(payload: Record<string, any>, secret: string): Promise<
 }
 
 async function verifyUserJWT(token: string, secret: string): Promise<Record<string, any> | null> {
+  if (!secret) return null
   try {
     const [eh, ep, es] = token.split('.')
     if (!eh || !ep || !es) return null
@@ -89,6 +93,7 @@ async function verifyPassword(password: string, stored: string): Promise<boolean
 // POST /api/user/register — 회원가입
 // ============================================================
 userAuthApi.post('/register', async (c) => {
+  if (!memberReady(c.env)) return c.json({ error: NOT_READY }, 503)
   try {
     const body = await c.req.json<{
       email: string
@@ -199,6 +204,7 @@ userAuthApi.post('/register', async (c) => {
 // POST /api/user/login — 로그인
 // ============================================================
 userAuthApi.post('/login', async (c) => {
+  if (!memberReady(c.env)) return c.json({ error: NOT_READY }, 503)
   try {
     const { email, password } = await c.req.json<{ email: string; password: string }>()
 

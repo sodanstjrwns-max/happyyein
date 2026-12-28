@@ -126,7 +126,7 @@ echo "🔐 [3/6] 관리자 로그인"
 echo "────────────────────────────────"
 RES=$(curl -s -X POST "$BASE/api/auth/login" \
   -H "Content-Type: application/json" \
-  -d '{"password":"yein2828!admin"}')
+  -d "{\"password\":\"${ADMIN_PASSWORD:?ADMIN_PASSWORD 환경변수 필요}\"}")
 ADMIN_TOKEN=$(echo "$RES" | python3 -c "import sys,json;print(json.load(sys.stdin).get('token',''))" 2>/dev/null)
 if [ -n "$ADMIN_TOKEN" ] && [ "$ADMIN_TOKEN" != "" ]; then
   check "관리자 로그인 성공" "true" "true"

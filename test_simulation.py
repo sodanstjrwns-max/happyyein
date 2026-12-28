@@ -124,7 +124,7 @@ if tokens:
 # 관리자 로그인 (게시판 포스팅용)
 # ============================================================
 section("3. 관리자 로그인")
-admin_r = requests.post(f"{BASE}/api/auth/login", json={"password": "yein2828!admin"})
+admin_r = requests.post(f"{BASE}/api/auth/login", json={"password": os.environ["ADMIN_PASSWORD"]})
 admin_token = admin_r.json().get("token", "") if admin_r.status_code == 200 else ""
 log(bool(admin_token), f"관리자 로그인 → HTTP {admin_r.status_code}")
 
